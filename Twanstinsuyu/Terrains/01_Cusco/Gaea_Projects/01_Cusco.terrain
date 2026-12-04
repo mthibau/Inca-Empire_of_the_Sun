@@ -1,0 +1,160 @@
+{
+  "$id": "1",
+  "Assets": {
+    "$id": "2",
+    "$values": [
+      {
+        "$id": "3",
+        "Terrain": {
+          "$id": "4",
+          "Id": "f466b471-6d99-473a-b91d-28babb7f1afe",
+          "Nodes": {
+            "$id": "5",
+            "933": {
+              "$id": "6",
+              "$type": "QuadSpinner.Gaea.Nodes.File, Gaea.Nodes",
+              "FileName": "E:\\Projeto - Github - Twantinsuyu\\Twanstinsuyu\\Terrains\\01_Cusco\\Heightmaps\\height16.tif",
+              "Id": 933,
+              "Name": "File",
+              "Position": {
+                "$id": "7",
+                "X": 26443.236,
+                "Y": 26171.291
+              },
+              "Ports": {
+                "$id": "8",
+                "$values": [
+                  {
+                    "$id": "9",
+                    "Name": "In",
+                    "Type": "PrimaryIn",
+                    "IsExporting": true,
+                    "Parent": {
+                      "$ref": "6"
+                    }
+                  },
+                  {
+                    "$id": "10",
+                    "Name": "Out",
+                    "Type": "PrimaryOut",
+                    "IsExporting": true,
+                    "Parent": {
+                      "$ref": "6"
+                    }
+                  }
+                ]
+              },
+              "Modifiers": {
+                "$id": "11",
+                "$values": []
+              }
+            }
+          },
+          "Groups": {
+            "$id": "12"
+          },
+          "Notes": {
+            "$id": "13"
+          },
+          "GraphTabs": {
+            "$id": "14",
+            "$values": [
+              {
+                "$id": "15",
+                "Name": "Graph 1",
+                "Color": "Brass",
+                "ZoomFactor": 1.0,
+                "ViewportLocation": {
+                  "$id": "16",
+                  "X": 26000.0,
+                  "Y": 26000.0
+                }
+              }
+            ]
+          },
+          "Width": 6000.0,
+          "Height": 2500.0,
+          "Ratio": 0.41666666,
+          "Regions": {
+            "$id": "17",
+            "$values": []
+          }
+        },
+        "Automation": {
+          "$id": "18",
+          "Bindings": {
+            "$id": "19",
+            "$values": []
+          },
+          "Expressions": {
+            "$id": "20"
+          },
+          "Variables": {
+            "$id": "21"
+          }
+        },
+        "BuildDefinition": {
+          "$id": "22",
+          "Type": "Standard",
+          "Destination": "<Builds>\\[Filename]\\[+++]",
+          "Resolution": 8192,
+          "BakeResolution": 2048,
+          "TileResolution": 1024,
+          "BucketResolution": 2048,
+          "NumberOfTiles": 8,
+          "EdgeBlending": 0.25,
+          "TileZeroIndex": true,
+          "TilePattern": "_y%Y%_x%X%",
+          "OrganizeFiles": "NodeSubFolder",
+          "PostBuildScript": "",
+          "ColorSpace": "sRGB"
+        },
+        "State": {
+          "$id": "23",
+          "BakeResolution": 2048,
+          "PreviewResolution": 4096,
+          "HDResolution": 4096,
+          "SelectedNode": 933,
+          "NodeBookmarks": {
+            "$id": "24",
+            "$values": []
+          },
+          "Viewport": {
+            "$id": "25",
+            "CameraPosition": {
+              "$id": "26",
+              "$values": []
+            },
+            "Camera": {
+              "$id": "27"
+            },
+            "RenderMode": "Realistic",
+            "AmbientOcclusion": true,
+            "Shadows": true
+          }
+        },
+        "BuildProfiles": {
+          "$id": "28"
+        }
+      }
+    ]
+  },
+  "Id": "ae05b62c",
+  "Branch": 1,
+  "Macros": {
+    "$id": "29",
+    "$values": []
+  },
+  "Metadata": {
+    "$id": "30",
+    "Name": "",
+    "Description": "",
+    "Version": "2.3.1.0",
+    "Edition": "Community",
+    "Owner": "",
+    "DateCreated": "2026-11-30 23:23:13Z",
+    "DateLastBuilt": "2026-11-30 23:23:13Z",
+    "DateLastSaved": "2026-12-04 18:42:14Z",
+    "ModifiedVersion": "2.3.1.0"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Templo do Sol",
+        "source": "V4 Monuments.csv",
+        "protection_radius_m": 150
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.267129,
+          -13.257536
+        ]
+      }
+    }
+  ]
+}

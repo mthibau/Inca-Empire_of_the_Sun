@@ -1,0 +1,73 @@
+{
+  "city": "03_Ollantaytambo",
+  "version": "4.1",
+  "source_dem": "03_Ollantaytambo_DEM.tif(2).tif",
+  "source_dem_bounds_wgs84": [
+    -72.30208334444444,
+    -13.285972211111119,
+    -72.22819445555555,
+    -13.214027766666675
+  ],
+  "source_dem_shape": [
+    259,
+    266
+  ],
+  "source_dem_crs": "EPSG:4326",
+  "crs": "EPSG:32718",
+  "bounds_utm_m": [
+    793373.8128512431,
+    8530595.343950246,
+    799373.8128512431,
+    8536595.343950246
+  ],
+  "center_lon_lat": [
+    -72.2651389,
+    -13.249999988888897
+  ],
+  "size_m": [
+    6000,
+    6000
+  ],
+  "pixel_m": 1.46484375,
+  "height_scale_m": 2500,
+  "north_up": true,
+  "freshwater_pct": 1.0262548923492432,
+  "ocean_pct": 0,
+  "hydro_features_used": 20,
+  "native_population": null,
+  "monuments": [
+    "Templo do Sol"
+  ],
+  "palette": "official V4",
+  "valid_dem_pixel_pct": 100.0,
+  "dem_valid_for_crop": true,
+  "context_8km_valid_pct": 99.27902221679688,
+  "status": "PROCESSED",
+  "height_origin_m": 2776.0,
+  "height_min_m": 2776.0,
+  "height_max_m": 4562.71533203125,
+  "relief_m": 1786.71533203125,
+  "max_abs_smoothing_m": 30.0,
+  "mean_abs_smoothing_m": 1.6884046848808105,
+  "slope_mean_before_deg": 31.721561431884766,
+  "slope_mean_after_deg": 31.30813980102539,
+  "dry_slope_le10_before_pct": 10.842744127645004,
+  "dry_slope_le10_after_pct": 10.521677555908534,
+  "buildable_km2": 3.0651168823242188,
+  "terrace_km2": 1.6342506408691406,
+  "biome_pct_dry_land": {
+    "Chala": 0.0,
+    "Yunga": 0.0,
+    "Quechua": 40.00000240890732,
+    "Suni": 29.999995784412192,
+    "Puna": 20.00000120445366,
+    "Janca": 10.00000060222683,
+    "Rupa_Rupa": 0.0,
+    "Omagua": 0.0
+  },
+  "temple_local_east_north_m": [
+    2775.057733269874,
+    2168.111777143553
+  ],
+  "temple_elevation_m": 2887.69775390625
+}

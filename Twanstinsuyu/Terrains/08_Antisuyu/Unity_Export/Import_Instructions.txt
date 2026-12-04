@@ -1,0 +1,1 @@
+RAW unsigned 16-bit little endian, 4096x4096, north-first rows; terrain 6000 x 2500 x 6000 m. Unity Terrain typically requires 4097 samples: resample on import or before use; verify vertical orientation. Elevation offset in Geographic_Data/Terrain_Statistics.json.
