@@ -1,0 +1,46 @@
+
+──────────────────────────────────────────────────────────────────────────────────────────  GAEA BUILD SWARM  2.3.1.0 ──
+
+                                                                                                                        
+          Filename:  │ E:/…/Tawantinsuyu/Terrains/01_Cusco/Gaea_Projects/01_Cusco_Biomes0.1.terrain                     
+    Build Location:  │ E:\Projeto - Github - Twantinsuyu\Twanstinsuyu\Terrains\01_Cusco\Unity_Export                    
+        Build Type:  │ Standard                                                                                         
+  Build Resolution:  │ 8192 × 8192                                                                                      
+     Build Profile:  │ None / Last Saved Settings                                                                       
+             Nodes:  │ 53 to build                                                                                      
+                     │ 01 to export                                                                                     
+                                                                                                                        
+
+──────────────────────────────────────────────────────────────────────────────────────────  GAEA BUILD SWARM  2.3.1.0 ──
+
+                                                                                                                        
+          Filename:  │ E:/…/Tawantinsuyu/Terrains/01_Cusco/Gaea_Projects/01_Cusco_Biomes0.1.terrain                     
+    Build Location:  │ E:\Projeto - Github - Twantinsuyu\Twanstinsuyu\Terrains\01_Cusco\Unity_Export                    
+        Build Type:  │ Standard                                                                                         
+  Build Resolution:  │ 8192 × 8192                                                                                      
+     Build Profile:  │ None / Last Saved Settings                                                                       
+             Nodes:  │ 53 to build                                                                                      
+                     │ 01 to export                                                                                     
+                                                                                                                        
+
+──────────────────────────────────────────────────────────────────────────────────────────────────────── Build Report ──
+
+              Build Results                             Statistics              
+                                                                                
+          Result: │ Success                      File │ 0:00:01.323             
+      Resolution: │ 8192                         Blur │ 0:00:00.466             
+      Node Count: │ 53                           File │ 0:00:01.429             
+      Start Time: │ 12/05/2026 11:20:17        Dilate │ 0:00:00.752             
+        End Time: │ 12/05/2026 11:21:09          Blur │ 0:00:00.522             
+        Duration: │ 00:00:52.1689870          Combine │ 0:00:00.387             
+  Non-Build Time: │ 00:00:04.2839870         Erosion2 │ 0:00:38.049             
+                                                 Blur │ 0:00:00.522             
+                                                 File │ 0:00:03.136             
+                                               Dilate │ 0:00:00.745             
+                                                Slope │ 0:00:00.382             
+                                                      │                         
+                                              Fastest │ File @ 0:00:00          
+                                              Slowest │ Erosion2 @ 0:00:38.049  
+                                                                                
+                                               * nodes that took <100ms are     
+                                                         excluded.              

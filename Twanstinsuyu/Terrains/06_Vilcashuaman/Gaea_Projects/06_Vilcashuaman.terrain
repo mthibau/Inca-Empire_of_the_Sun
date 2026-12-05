@@ -13,7 +13,7 @@
             "291": {
               "$id": "6",
               "$type": "QuadSpinner.Gaea.Nodes.File, Gaea.Nodes",
-              "FileName": "E:\\Projeto - Github - Twantinsuyu\\Twanstinsuyu\\Terrains\\06_Vilcashuaman\\Heightmaps\\height16.tif",
+              "FileName": "E:\\GitHub\\Tawantinsuyu\\Tawantinsuyu\\Twanstinsuyu\\Terrains\\06_Vilcashuaman\\Geographic_Data\\Heightmaps\\height16.tif",
               "Id": 291,
               "Name": "File",
               "Position": {

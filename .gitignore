@@ -1,0 +1,38 @@
+
+# TAWANTINSUYU - Empire of the Sun
+# Unity generated files
+
+**/[Ll]ibrary/
+**/[Tt]emp/
+**/[Oo]bj/
+**/[Ll]ogs/
+**/[Uu]ser[Ss]ettings/
+**/[Bb]uild/
+**/[Bb]uilds/
+**/[Mm]emoryCaptures/
+**/[Rr]ecordings/
+
+# IDE generated files
+
+.vs/
+.idea/
+.gradle/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.userprefs
+*.pidb
+*.suo
+*.booproj
+*.svd
+
+# Operating system files
+
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Unity crash reports
+
+sysinfo.txt

@@ -1,0 +1,76 @@
+
+──────────────────────────────────────────────────────────────────────────────────────────  GAEA BUILD SWARM  2.3.1.0 ──
+
+                                                                                                                        
+          Filename:  │ E:/…/Twanstinsuyu/Terrains/01_Cusco/Gaea_Projects/01_Cusco_Biomes0.1.terrain                     
+    Build Location:  │ E:\Projeto - Github - Twantinsuyu\Twanstinsuyu\Terrains\01_Cusco\Unity_Export                    
+        Build Type:  │ Standard                                                                                         
+  Build Resolution:  │ 8192 × 8192                                                                                      
+     Build Profile:  │ None / Last Saved Settings                                                                       
+             Nodes:  │ 53 to build                                                                                      
+                     │ 06 to export                                                                                     
+                                                                                                                        
+
+──────────────────────────────────────────────────────────────────────────────────────────  GAEA BUILD SWARM  2.3.1.0 ──
+
+                                                                                                                        
+          Filename:  │ E:/…/Twanstinsuyu/Terrains/01_Cusco/Gaea_Projects/01_Cusco_Biomes0.1.terrain                     
+    Build Location:  │ E:\Projeto - Github - Twantinsuyu\Twanstinsuyu\Terrains\01_Cusco\Unity_Export                    
+        Build Type:  │ Standard                                                                                         
+  Build Resolution:  │ 8192 × 8192                                                                                      
+     Build Profile:  │ None / Last Saved Settings                                                                       
+             Nodes:  │ 53 to build                                                                                      
+                     │ 06 to export                                                                                     
+                                                                                                                        
+
+──────────────────────────────────────────────────────────────────────────────────────────────────────── Build Report ──
+
+              Build Results                                     Statistics                     
+                                                                                               
+          Result: │ AlreadyBuilt                                File │ 0:00:01.445             
+      Resolution: │ 8192                                        Blur │ 0:00:00.442             
+      Node Count: │ 53                                          File │ 0:00:01.116             
+      Start Time: │ 12/05/2026 10:51:18                       Dilate │ 0:00:00.667             
+        End Time: │ 12/05/2026 10:53:40                         Blur │ 0:00:00.418             
+        Duration: │ 00:02:22.4998504                         Combine │ 0:00:00.236             
+  Non-Build Time: │ 00:01:16.5358504                        Erosion2 │ 0:00:36.287             
+                                                                Blur │ 0:00:00.396             
+                                                  01_Cusco_Heightmap │ 0:00:00.124             
+                                                                File │ 0:00:00.819             
+                                                                File │ 0:00:00.705             
+                                                                File │ 0:00:00.618             
+                                                             Combine │ 0:00:00.314             
+                                                             Combine │ 0:00:00.508             
+                                                                File │ 0:00:03.075             
+                                                              Dilate │ 0:00:00.671             
+                                                              Perlin │ 0:00:00.885             
+                                                                Tint │ 0:00:00.158             
+                                                   02_Cusco_ColorMap │ 0:00:00.419             
+                                             06_Cusco_VegetationMask │ 0:00:00.482             
+                                                  05_Cusco_WaterMask │ 0:00:00.435             
+                                                                Tint │ 0:00:00.613             
+                                                             Combine │ 0:00:00.399             
+                                                              Perlin │ 0:00:00.624             
+                                                                Tint │ 0:00:00.346             
+                                                             Combine │ 0:00:00.256             
+                                                              Perlin │ 0:00:00.729             
+                                                                Tint │ 0:00:00.142             
+                                                             Combine │ 0:00:00.499             
+                                                   03_Cusco_RockMask │ 0:00:00.321             
+                                                              Perlin │ 0:00:00.843             
+                                                                Tint │ 0:00:00.23              
+                                                                Tint │ 0:00:00.217             
+                                                              Perlin │ 0:00:00.892             
+                                                             Combine │ 0:00:00.492             
+                                                             Combine │ 0:00:01.304             
+                                                                Blur │ 0:00:01.74              
+                                                                Blur │ 0:00:01.645             
+                                                                Blur │ 0:00:01.61              
+                                                             Combine │ 0:00:01.069             
+                                                              Perlin │ 0:00:01.049             
+                                                                Tint │ 0:00:00.542             
+                                                                     │                         
+                                                             Fastest │ Tint @ 0:00:00          
+                                                             Slowest │ Erosion2 @ 0:00:36.287  
+                                                                                               
+                                                  * nodes that took <100ms are excluded.       
