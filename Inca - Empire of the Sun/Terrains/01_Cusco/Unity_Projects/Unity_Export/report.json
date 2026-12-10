@@ -1,0 +1,258 @@
+{
+  "$id": "1",
+  "Resolution": 8192,
+  "NodeCount": 56,
+  "Result": "Success",
+  "StartTime": "2026-12-10T17:29:01.9292853+09:00",
+  "EndTime": "2026-12-10T17:33:44.8742387+09:00",
+  "Duration": "00:04:42.9449534",
+  "SecondsTaken": {
+    "$id": "2",
+    "$values": [
+      {
+        "$id": "3",
+        "Item1": "File",
+        "Item2": "00:00:01.0970000"
+      },
+      {
+        "$id": "4",
+        "Item1": "Blur",
+        "Item2": "00:00:00.4650000"
+      },
+      {
+        "$id": "5",
+        "Item1": "File",
+        "Item2": "00:00:00.9480000"
+      },
+      {
+        "$id": "6",
+        "Item1": "Dilate",
+        "Item2": "00:00:00.8300000"
+      },
+      {
+        "$id": "7",
+        "Item1": "Blur",
+        "Item2": "00:00:00.4230000"
+      },
+      {
+        "$id": "8",
+        "Item1": "Combine",
+        "Item2": "00:00:00.0690000"
+      },
+      {
+        "$id": "9",
+        "Item1": "Erosion2",
+        "Item2": "00:00:40.8210000"
+      },
+      {
+        "$id": "10",
+        "Item1": "Blur",
+        "Item2": "00:00:00.4930000"
+      },
+      {
+        "$id": "11",
+        "Item1": "01_Cusco_Heightmap",
+        "Item2": "00:00:00.0630000"
+      },
+      {
+        "$id": "12",
+        "Item1": "File"
+      },
+      {
+        "$id": "13",
+        "Item1": "Tint"
+      },
+      {
+        "$id": "14",
+        "Item1": "File"
+      },
+      {
+        "$id": "15",
+        "Item1": "File"
+      },
+      {
+        "$id": "16",
+        "Item1": "Tint"
+      },
+      {
+        "$id": "17",
+        "Item1": "Tint"
+      },
+      {
+        "$id": "18",
+        "Item1": "Tint"
+      },
+      {
+        "$id": "19",
+        "Item1": "Combine"
+      },
+      {
+        "$id": "20",
+        "Item1": "Combine"
+      },
+      {
+        "$id": "21",
+        "Item1": "Combine"
+      },
+      {
+        "$id": "22",
+        "Item1": "File",
+        "Item2": "00:00:03.7470000"
+      },
+      {
+        "$id": "23",
+        "Item1": "Dilate",
+        "Item2": "00:00:00.8080000"
+      },
+      {
+        "$id": "24",
+        "Item1": "Combine"
+      },
+      {
+        "$id": "25",
+        "Item1": "Perlin"
+      },
+      {
+        "$id": "26",
+        "Item1": "Tint"
+      },
+      {
+        "$id": "27",
+        "Item1": "02_Cusco_ColorMap"
+      },
+      {
+        "$id": "28",
+        "Item1": "Combine Color Minus River"
+      },
+      {
+        "$id": "29",
+        "Item1": "05_Cusco_WaterMask",
+        "Item2": "00:00:00.4440000"
+      },
+      {
+        "$id": "30",
+        "Item1": "Tint"
+      },
+      {
+        "$id": "31",
+        "Item1": "Combine"
+      },
+      {
+        "$id": "32",
+        "Item1": "Perlin"
+      },
+      {
+        "$id": "33",
+        "Item1": "Tint"
+      },
+      {
+        "$id": "34",
+        "Item1": "Combine"
+      },
+      {
+        "$id": "35",
+        "Item1": "Perlin"
+      },
+      {
+        "$id": "36",
+        "Item1": "Tint"
+      },
+      {
+        "$id": "37",
+        "Item1": "Combine"
+      },
+      {
+        "$id": "38",
+        "Item1": "03_Cusco_RockMask"
+      },
+      {
+        "$id": "39",
+        "Item1": "Perlin"
+      },
+      {
+        "$id": "40",
+        "Item1": "Tint"
+      },
+      {
+        "$id": "41",
+        "Item1": "Tint"
+      },
+      {
+        "$id": "42",
+        "Item1": "Perlin"
+      },
+      {
+        "$id": "43",
+        "Item1": "Combine"
+      },
+      {
+        "$id": "44",
+        "Item1": "Combine"
+      },
+      {
+        "$id": "45",
+        "Item1": "Adjust"
+      },
+      {
+        "$id": "46",
+        "Item1": "04_Cusco_SoilMask"
+      },
+      {
+        "$id": "47",
+        "Item1": "Adjust"
+      },
+      {
+        "$id": "48",
+        "Item1": "Blur"
+      },
+      {
+        "$id": "49",
+        "Item1": "Blur"
+      },
+      {
+        "$id": "50",
+        "Item1": "Blur"
+      },
+      {
+        "$id": "51",
+        "Item1": "08_Cusco_Fullcolor"
+      },
+      {
+        "$id": "52",
+        "Item1": "Perlin"
+      },
+      {
+        "$id": "53",
+        "Item1": "Tint"
+      },
+      {
+        "$id": "54",
+        "Item1": "Slope"
+      },
+      {
+        "$id": "55",
+        "Item1": "06_Cusco_VegetationMask"
+      },
+      {
+        "$id": "56",
+        "Item1": "Cusco_Normals_Mask"
+      },
+      {
+        "$id": "57",
+        "Item1": " Cusco_AO_Out",
+        "Item2": "00:03:38.6800000"
+      },
+      {
+        "$id": "58",
+        "Item1": "Cusco_Riverbank_Out",
+        "Item2": "00:00:00.7230000"
+      }
+    ]
+  },
+  "FastestNode": {
+    "$ref": "12"
+  },
+  "SlowestNode": {
+    "$ref": "57"
+  }
+}

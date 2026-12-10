@@ -13,7 +13,7 @@
             "933": {
               "$id": "6",
               "$type": "QuadSpinner.Gaea.Nodes.File, Gaea.Nodes",
-              "FileName": "E:\\GitHub\\Tawantinsuyu\\Tawantinsuyu\\Terrains\\01_Cusco\\Geographic_Data\\Heightmaps\\height16.tif",
+              "FileName": "E:\\GitHub\\Inca - Empire of the Sun\\Inca - Empire of the Sun\\Terrains\\01_Cusco\\Geographic_Data\\Heightmaps\\height16.tif",
               "Id": 933,
               "Name": "File",
               "Position": {
@@ -99,7 +99,7 @@
             "266": {
               "$id": "19",
               "$type": "QuadSpinner.Gaea.Nodes.File, Gaea.Nodes",
-              "FileName": "E:\\GitHub\\Tawantinsuyu\\Tawantinsuyu\\Terrains\\01_Cusco\\Geographic_Data\\Water_Masks\\Freshwater_TIFF.tif",
+              "FileName": "E:\\GitHub\\Inca - Empire of the Sun\\Inca - Empire of the Sun\\Terrains\\01_Cusco\\Geographic_Data\\Water_Masks\\Freshwater_TIFF.tif",
               "Id": 266,
               "Name": "File",
               "Position": {
@@ -457,26 +457,15 @@
                 "X": 26901.746,
                 "Y": 25405.58
               },
-              "SaveDefinition": {
-                "$id": "69",
-                "Node": 675,
-                "Filename": "01_Cusco_Heightmap",
-                "Format": "EXR",
-                "IsEnabled": true,
-                "DisabledInProfiles": {
-                  "$id": "70",
-                  "$values": []
-                }
-              },
               "Ports": {
-                "$id": "71",
+                "$id": "69",
                 "$values": [
                   {
-                    "$id": "72",
+                    "$id": "70",
                     "Name": "In",
                     "Type": "PrimaryIn, Required",
                     "Record": {
-                      "$id": "73",
+                      "$id": "71",
                       "From": 133,
                       "To": 675,
                       "FromPort": "Out",
@@ -489,7 +478,7 @@
                     }
                   },
                   {
-                    "$id": "74",
+                    "$id": "72",
                     "Name": "Out",
                     "Type": "PrimaryOut",
                     "IsExporting": true,
@@ -498,11 +487,11 @@
                     }
                   },
                   {
-                    "$id": "75",
+                    "$id": "73",
                     "Name": "Input2",
                     "Type": "In",
                     "Record": {
-                      "$id": "76",
+                      "$id": "74",
                       "From": 278,
                       "To": 675,
                       "FromPort": "Out",
@@ -515,7 +504,7 @@
                     }
                   },
                   {
-                    "$id": "77",
+                    "$id": "75",
                     "Name": "Mask",
                     "Type": "In",
                     "IsExporting": true,
@@ -526,58 +515,58 @@
                 ]
               },
               "Modifiers": {
-                "$id": "78",
+                "$id": "76",
                 "$values": []
               }
             },
             "592": {
-              "$id": "79",
+              "$id": "77",
               "$type": "QuadSpinner.Gaea.Nodes.File, Gaea.Nodes",
-              "FileName": "E:\\GitHub\\Tawantinsuyu\\Tawantinsuyu\\Terrains\\01_Cusco\\Geographic_Data\\Biome_Masks\\Quechua_TIFF.tif",
+              "FileName": "E:\\GitHub\\Inca - Empire of the Sun\\Inca - Empire of the Sun\\Terrains\\01_Cusco\\Geographic_Data\\Biome_Masks\\Quechua_TIFF.tif",
               "IsRGB": true,
               "Id": 592,
               "Name": "File",
               "Position": {
-                "$id": "80",
+                "$id": "78",
                 "X": 25091.277,
                 "Y": 25744.62
               },
               "Ports": {
-                "$id": "81",
+                "$id": "79",
                 "$values": [
                   {
-                    "$id": "82",
+                    "$id": "80",
                     "Name": "In",
                     "Type": "PrimaryIn",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "79"
+                      "$ref": "77"
                     }
                   },
                   {
-                    "$id": "83",
+                    "$id": "81",
                     "Name": "Out",
                     "Type": "PrimaryOut",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "79"
+                      "$ref": "77"
                     }
                   }
                 ]
               },
               "Modifiers": {
-                "$id": "84",
+                "$id": "82",
                 "$values": []
               }
             },
             "734": {
-              "$id": "85",
+              "$id": "83",
               "$type": "QuadSpinner.Gaea.Nodes.Tint, Gaea.Nodes",
               "Start": {
-                "$id": "86"
+                "$id": "84"
               },
               "End": {
-                "$id": "87",
+                "$id": "85",
                 "R": 0.44520122,
                 "G": 0.7011019,
                 "B": 0.57758045
@@ -585,19 +574,19 @@
               "Id": 734,
               "Name": "Tint",
               "Position": {
-                "$id": "88",
+                "$id": "86",
                 "X": 27772.617,
                 "Y": 26333.334
               },
               "Ports": {
-                "$id": "89",
+                "$id": "87",
                 "$values": [
                   {
-                    "$id": "90",
+                    "$id": "88",
                     "Name": "In",
                     "Type": "PrimaryIn, Required",
                     "Record": {
-                      "$id": "91",
+                      "$id": "89",
                       "From": 514,
                       "To": 734,
                       "FromPort": "Out",
@@ -606,113 +595,113 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "85"
+                      "$ref": "83"
                     }
                   },
                   {
-                    "$id": "92",
+                    "$id": "90",
                     "Name": "Out",
                     "Type": "PrimaryOut",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "85"
+                      "$ref": "83"
                     }
                   }
                 ]
               },
               "Modifiers": {
-                "$id": "93",
+                "$id": "91",
                 "$values": []
               }
             },
             "705": {
-              "$id": "94",
+              "$id": "92",
               "$type": "QuadSpinner.Gaea.Nodes.File, Gaea.Nodes",
-              "FileName": "E:\\GitHub\\Tawantinsuyu\\Tawantinsuyu\\Terrains\\01_Cusco\\Geographic_Data\\Biome_Masks\\Suni_TIFF.tif",
+              "FileName": "E:\\GitHub\\Inca - Empire of the Sun\\Inca - Empire of the Sun\\Terrains\\01_Cusco\\Geographic_Data\\Biome_Masks\\Suni_TIFF.tif",
               "IsRGB": true,
               "Id": 705,
               "Name": "File",
               "Position": {
-                "$id": "95",
+                "$id": "93",
                 "X": 25091.277,
                 "Y": 26057.465
               },
               "Ports": {
-                "$id": "96",
+                "$id": "94",
                 "$values": [
                   {
-                    "$id": "97",
+                    "$id": "95",
                     "Name": "In",
                     "Type": "PrimaryIn",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "94"
+                      "$ref": "92"
                     }
                   },
                   {
-                    "$id": "98",
+                    "$id": "96",
                     "Name": "Out",
                     "Type": "PrimaryOut",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "94"
+                      "$ref": "92"
                     }
                   }
                 ]
               },
               "Modifiers": {
-                "$id": "99",
+                "$id": "97",
                 "$values": []
               }
             },
             "209": {
-              "$id": "100",
+              "$id": "98",
               "$type": "QuadSpinner.Gaea.Nodes.File, Gaea.Nodes",
-              "FileName": "E:\\GitHub\\Tawantinsuyu\\Tawantinsuyu\\Terrains\\01_Cusco\\Geographic_Data\\Biome_Masks\\Puna_TIFF.tif",
+              "FileName": "E:\\GitHub\\Inca - Empire of the Sun\\Inca - Empire of the Sun\\Terrains\\01_Cusco\\Geographic_Data\\Biome_Masks\\Puna_TIFF.tif",
               "IsRGB": true,
               "Id": 209,
               "Name": "File",
               "Position": {
-                "$id": "101",
-                "X": 25091.277,
+                "$id": "99",
+                "X": 25097.248,
                 "Y": 26429.844
               },
               "Ports": {
-                "$id": "102",
+                "$id": "100",
                 "$values": [
                   {
-                    "$id": "103",
+                    "$id": "101",
                     "Name": "In",
                     "Type": "PrimaryIn",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "100"
+                      "$ref": "98"
                     }
                   },
                   {
-                    "$id": "104",
+                    "$id": "102",
                     "Name": "Out",
                     "Type": "PrimaryOut",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "100"
+                      "$ref": "98"
                     }
                   }
                 ]
               },
               "Modifiers": {
-                "$id": "105",
+                "$id": "103",
                 "$values": []
               }
             },
             "374": {
-              "$id": "106",
+              "$id": "104",
               "$type": "QuadSpinner.Gaea.Nodes.Tint, Gaea.Nodes",
               "Start": {
-                "$id": "107"
+                "$id": "105"
               },
               "End": {
-                "$id": "108",
+                "$id": "106",
                 "R": 0.57112485,
                 "G": 0.6795425,
                 "B": 0.39675525
@@ -720,19 +709,19 @@
               "Id": 374,
               "Name": "Tint",
               "Position": {
-                "$id": "109",
+                "$id": "107",
                 "X": 25412.205,
                 "Y": 25662.014
               },
               "Ports": {
-                "$id": "110",
+                "$id": "108",
                 "$values": [
                   {
-                    "$id": "111",
+                    "$id": "109",
                     "Name": "In",
                     "Type": "PrimaryIn, Required",
                     "Record": {
-                      "$id": "112",
+                      "$id": "110",
                       "From": 592,
                       "To": 374,
                       "FromPort": "Out",
@@ -741,33 +730,33 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "106"
+                      "$ref": "104"
                     }
                   },
                   {
-                    "$id": "113",
+                    "$id": "111",
                     "Name": "Out",
                     "Type": "PrimaryOut",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "106"
+                      "$ref": "104"
                     }
                   }
                 ]
               },
               "Modifiers": {
-                "$id": "114",
+                "$id": "112",
                 "$values": []
               }
             },
             "560": {
-              "$id": "115",
+              "$id": "113",
               "$type": "QuadSpinner.Gaea.Nodes.Tint, Gaea.Nodes",
               "Start": {
-                "$id": "116"
+                "$id": "114"
               },
               "End": {
-                "$id": "117",
+                "$id": "115",
                 "R": 0.6444797,
                 "G": 0.63075715,
                 "B": 0.4178851
@@ -775,19 +764,19 @@
               "Id": 560,
               "Name": "Tint",
               "Position": {
-                "$id": "118",
+                "$id": "116",
                 "X": 25408.422,
                 "Y": 25953.072
               },
               "Ports": {
-                "$id": "119",
+                "$id": "117",
                 "$values": [
                   {
-                    "$id": "120",
+                    "$id": "118",
                     "Name": "In",
                     "Type": "PrimaryIn, Required",
                     "Record": {
-                      "$id": "121",
+                      "$id": "119",
                       "From": 705,
                       "To": 560,
                       "FromPort": "Out",
@@ -796,33 +785,33 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "115"
+                      "$ref": "113"
                     }
                   },
                   {
-                    "$id": "122",
+                    "$id": "120",
                     "Name": "Out",
                     "Type": "PrimaryOut",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "115"
+                      "$ref": "113"
                     }
                   }
                 ]
               },
               "Modifiers": {
-                "$id": "123",
+                "$id": "121",
                 "$values": []
               }
             },
             "906": {
-              "$id": "124",
+              "$id": "122",
               "$type": "QuadSpinner.Gaea.Nodes.Tint, Gaea.Nodes",
               "Start": {
-                "$id": "125"
+                "$id": "123"
               },
               "End": {
-                "$id": "126",
+                "$id": "124",
                 "R": 0.76815116,
                 "G": 0.7083758,
                 "B": 0.50888133
@@ -830,19 +819,19 @@
               "Id": 906,
               "Name": "Tint",
               "Position": {
-                "$id": "127",
+                "$id": "125",
                 "X": 25406.518,
                 "Y": 26310.41
               },
               "Ports": {
-                "$id": "128",
+                "$id": "126",
                 "$values": [
                   {
-                    "$id": "129",
+                    "$id": "127",
                     "Name": "In",
                     "Type": "PrimaryIn, Required",
                     "Record": {
-                      "$id": "130",
+                      "$id": "128",
                       "From": 209,
                       "To": 906,
                       "FromPort": "Out",
@@ -851,27 +840,27 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "124"
+                      "$ref": "122"
                     }
                   },
                   {
-                    "$id": "131",
+                    "$id": "129",
                     "Name": "Out",
                     "Type": "PrimaryOut",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "124"
+                      "$ref": "122"
                     }
                   }
                 ]
               },
               "Modifiers": {
-                "$id": "132",
+                "$id": "130",
                 "$values": []
               }
             },
             "908": {
-              "$id": "133",
+              "$id": "131",
               "$type": "QuadSpinner.Gaea.Nodes.Combine, Gaea.Nodes",
               "PortCount": 2,
               "Ratio": 1.0,
@@ -880,20 +869,20 @@
               "Name": "Combine",
               "NodeSize": "Small",
               "Position": {
-                "$id": "134",
+                "$id": "132",
                 "X": 26537.582,
                 "Y": 25760.62
               },
               "RenderIntentOverride": "Color",
               "Ports": {
-                "$id": "135",
+                "$id": "133",
                 "$values": [
                   {
-                    "$id": "136",
+                    "$id": "134",
                     "Name": "In",
                     "Type": "PrimaryIn, Required",
                     "Record": {
-                      "$id": "137",
+                      "$id": "135",
                       "From": 380,
                       "To": 908,
                       "FromPort": "Out",
@@ -902,24 +891,24 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "133"
+                      "$ref": "131"
                     }
                   },
                   {
-                    "$id": "138",
+                    "$id": "136",
                     "Name": "Out",
                     "Type": "PrimaryOut",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "133"
+                      "$ref": "131"
                     }
                   },
                   {
-                    "$id": "139",
+                    "$id": "137",
                     "Name": "Input2",
                     "Type": "In",
                     "Record": {
-                      "$id": "140",
+                      "$id": "138",
                       "From": 498,
                       "To": 908,
                       "FromPort": "Out",
@@ -928,27 +917,27 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "133"
+                      "$ref": "131"
                     }
                   },
                   {
-                    "$id": "141",
+                    "$id": "139",
                     "Name": "Mask",
                     "Type": "In",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "133"
+                      "$ref": "131"
                     }
                   }
                 ]
               },
               "Modifiers": {
-                "$id": "142",
+                "$id": "140",
                 "$values": []
               }
             },
             "378": {
-              "$id": "143",
+              "$id": "141",
               "$type": "QuadSpinner.Gaea.Nodes.Combine, Gaea.Nodes",
               "PortCount": 2,
               "Ratio": 1.0,
@@ -957,20 +946,20 @@
               "Name": "Combine",
               "NodeSize": "Small",
               "Position": {
-                "$id": "144",
+                "$id": "142",
                 "X": 26635.4,
                 "Y": 25961.072
               },
               "RenderIntentOverride": "Color",
               "Ports": {
-                "$id": "145",
+                "$id": "143",
                 "$values": [
                   {
-                    "$id": "146",
+                    "$id": "144",
                     "Name": "In",
                     "Type": "PrimaryIn, Required",
                     "Record": {
-                      "$id": "147",
+                      "$id": "145",
                       "From": 908,
                       "To": 378,
                       "FromPort": "Out",
@@ -979,24 +968,24 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "143"
+                      "$ref": "141"
                     }
                   },
                   {
-                    "$id": "148",
+                    "$id": "146",
                     "Name": "Out",
                     "Type": "PrimaryOut",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "143"
+                      "$ref": "141"
                     }
                   },
                   {
-                    "$id": "149",
+                    "$id": "147",
                     "Name": "Input2",
                     "Type": "In",
                     "Record": {
-                      "$id": "150",
+                      "$id": "148",
                       "From": 370,
                       "To": 378,
                       "FromPort": "Out",
@@ -1005,27 +994,27 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "143"
+                      "$ref": "141"
                     }
                   },
                   {
-                    "$id": "151",
+                    "$id": "149",
                     "Name": "Mask",
                     "Type": "In",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "143"
+                      "$ref": "141"
                     }
                   }
                 ]
               },
               "Modifiers": {
-                "$id": "152",
+                "$id": "150",
                 "$values": []
               }
             },
             "917": {
-              "$id": "153",
+              "$id": "151",
               "$type": "QuadSpinner.Gaea.Nodes.Combine, Gaea.Nodes",
               "PortCount": 2,
               "Ratio": 1.0,
@@ -1034,20 +1023,20 @@
               "Name": "Combine",
               "NodeSize": "Small",
               "Position": {
-                "$id": "154",
+                "$id": "152",
                 "X": 28036.846,
                 "Y": 26233.113
               },
               "RenderIntentOverride": "Color",
               "Ports": {
-                "$id": "155",
+                "$id": "153",
                 "$values": [
                   {
-                    "$id": "156",
+                    "$id": "154",
                     "Name": "In",
                     "Type": "PrimaryIn, Required",
                     "Record": {
-                      "$id": "157",
+                      "$id": "155",
                       "From": 450,
                       "To": 917,
                       "FromPort": "Out",
@@ -1056,24 +1045,24 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "153"
+                      "$ref": "151"
                     }
                   },
                   {
-                    "$id": "158",
+                    "$id": "156",
                     "Name": "Out",
                     "Type": "PrimaryOut",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "153"
+                      "$ref": "151"
                     }
                   },
                   {
-                    "$id": "159",
+                    "$id": "157",
                     "Name": "Input2",
                     "Type": "In",
                     "Record": {
-                      "$id": "160",
+                      "$id": "158",
                       "From": 734,
                       "To": 917,
                       "FromPort": "Out",
@@ -1082,84 +1071,84 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "153"
+                      "$ref": "151"
                     }
                   },
                   {
-                    "$id": "161",
+                    "$id": "159",
                     "Name": "Mask",
                     "Type": "In",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "153"
+                      "$ref": "151"
                     }
                   }
                 ]
               },
               "Modifiers": {
-                "$id": "162",
+                "$id": "160",
                 "$values": []
               }
             },
             "730": {
-              "$id": "163",
+              "$id": "161",
               "$type": "QuadSpinner.Gaea.Nodes.File, Gaea.Nodes",
-              "FileName": "E:\\GitHub\\Tawantinsuyu\\Tawantinsuyu\\Terrains\\01_Cusco\\Geographic_Data\\Water_Masks\\Freshwater_TIFF.tif",
+              "FileName": "E:\\GitHub\\Inca - Empire of the Sun\\Inca - Empire of the Sun\\Terrains\\01_Cusco\\Geographic_Data\\Water_Masks\\Freshwater_TIFF.tif",
               "IsRGB": true,
               "Id": 730,
               "Name": "File",
               "Position": {
-                "$id": "164",
+                "$id": "162",
                 "X": 25097.248,
-                "Y": 26636.73
+                "Y": 26819.527
               },
               "Ports": {
-                "$id": "165",
+                "$id": "163",
                 "$values": [
                   {
-                    "$id": "166",
+                    "$id": "164",
                     "Name": "In",
                     "Type": "PrimaryIn",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "163"
+                      "$ref": "161"
                     }
                   },
                   {
-                    "$id": "167",
+                    "$id": "165",
                     "Name": "Out",
                     "Type": "PrimaryOut",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "163"
+                      "$ref": "161"
                     }
                   }
                 ]
               },
               "Modifiers": {
-                "$id": "168",
+                "$id": "166",
                 "$values": []
               }
             },
             "514": {
-              "$id": "169",
+              "$id": "167",
               "$type": "QuadSpinner.Gaea.Nodes.Dilate, Gaea.Nodes",
               "Id": 514,
               "Name": "Dilate",
               "Position": {
-                "$id": "170",
-                "X": 25408.422,
+                "$id": "168",
+                "X": 25406.518,
                 "Y": 26636.73
               },
               "Ports": {
-                "$id": "171",
+                "$id": "169",
                 "$values": [
                   {
-                    "$id": "172",
+                    "$id": "170",
                     "Name": "In",
                     "Type": "PrimaryIn, Required",
                     "Record": {
-                      "$id": "173",
+                      "$id": "171",
                       "From": 730,
                       "To": 514,
                       "FromPort": "Out",
@@ -1168,27 +1157,27 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "169"
+                      "$ref": "167"
                     }
                   },
                   {
-                    "$id": "174",
+                    "$id": "172",
                     "Name": "Out",
                     "Type": "PrimaryOut",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "169"
+                      "$ref": "167"
                     }
                   }
                 ]
               },
               "Modifiers": {
-                "$id": "175",
+                "$id": "173",
                 "$values": []
               }
             },
             "450": {
-              "$id": "176",
+              "$id": "174",
               "$type": "QuadSpinner.Gaea.Nodes.Combine, Gaea.Nodes",
               "PortCount": 2,
               "Ratio": 1.0,
@@ -1197,20 +1186,20 @@
               "Name": "Combine",
               "NodeSize": "Small",
               "Position": {
-                "$id": "177",
+                "$id": "175",
                 "X": 27775.451,
                 "Y": 26233.113
               },
               "RenderIntentOverride": "Color",
               "Ports": {
-                "$id": "178",
+                "$id": "176",
                 "$values": [
                   {
-                    "$id": "179",
+                    "$id": "177",
                     "Name": "In",
                     "Type": "PrimaryIn, Required",
                     "Record": {
-                      "$id": "180",
+                      "$id": "178",
                       "From": 711,
                       "To": 450,
                       "FromPort": "Out",
@@ -1219,24 +1208,24 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "176"
+                      "$ref": "174"
                     }
                   },
                   {
-                    "$id": "181",
+                    "$id": "179",
                     "Name": "Out",
                     "Type": "PrimaryOut",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "176"
+                      "$ref": "174"
                     }
                   },
                   {
-                    "$id": "182",
+                    "$id": "180",
                     "Name": "Input2",
                     "Type": "In",
                     "Record": {
-                      "$id": "183",
+                      "$id": "181",
                       "From": 514,
                       "To": 450,
                       "FromPort": "Out",
@@ -1245,27 +1234,27 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "176"
+                      "$ref": "174"
                     }
                   },
                   {
-                    "$id": "184",
+                    "$id": "182",
                     "Name": "Mask",
                     "Type": "In",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "176"
+                      "$ref": "174"
                     }
                   }
                 ]
               },
               "Modifiers": {
-                "$id": "185",
+                "$id": "183",
                 "$values": []
               }
             },
             "401": {
-              "$id": "186",
+              "$id": "184",
               "$type": "QuadSpinner.Gaea.Nodes.Perlin, Gaea.Nodes",
               "Scale": 0.096842654,
               "Octaves": 6,
@@ -1273,46 +1262,46 @@
               "Id": 401,
               "Name": "Perlin",
               "Position": {
-                "$id": "187",
+                "$id": "185",
                 "X": 25097.248,
                 "Y": 25847.062
               },
               "Ports": {
-                "$id": "188",
+                "$id": "186",
                 "$values": [
                   {
-                    "$id": "189",
+                    "$id": "187",
                     "Name": "In",
                     "Type": "PrimaryIn",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "186"
+                      "$ref": "184"
                     }
                   },
                   {
-                    "$id": "190",
+                    "$id": "188",
                     "Name": "Out",
                     "Type": "PrimaryOut",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "186"
+                      "$ref": "184"
                     }
                   }
                 ]
               },
               "Modifiers": {
-                "$id": "191",
+                "$id": "189",
                 "$values": []
               }
             },
             "989": {
-              "$id": "192",
+              "$id": "190",
               "$type": "QuadSpinner.Gaea.Nodes.Tint, Gaea.Nodes",
               "Start": {
-                "$id": "193"
+                "$id": "191"
               },
               "End": {
-                "$id": "194",
+                "$id": "192",
                 "R": 0.44520122,
                 "G": 0.7011019,
                 "B": 0.57758045
@@ -1320,19 +1309,19 @@
               "Id": 989,
               "Name": "Tint",
               "Position": {
-                "$id": "195",
+                "$id": "193",
                 "X": 27772.617,
                 "Y": 26587.537
               },
               "Ports": {
-                "$id": "196",
+                "$id": "194",
                 "$values": [
                   {
-                    "$id": "197",
+                    "$id": "195",
                     "Name": "In",
                     "Type": "PrimaryIn, Required",
                     "Record": {
-                      "$id": "198",
+                      "$id": "196",
                       "From": 732,
                       "To": 989,
                       "FromPort": "Out",
@@ -1341,27 +1330,27 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "192"
+                      "$ref": "190"
                     }
                   },
                   {
-                    "$id": "199",
+                    "$id": "197",
                     "Name": "Out",
                     "Type": "PrimaryOut",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "192"
+                      "$ref": "190"
                     }
                   }
                 ]
               },
               "Modifiers": {
-                "$id": "200",
+                "$id": "198",
                 "$values": []
               }
             },
             "981": {
-              "$id": "201",
+              "$id": "199",
               "$type": "QuadSpinner.Gaea.Nodes.Combine, Gaea.Nodes",
               "PortCount": 2,
               "Ratio": 1.0,
@@ -1370,31 +1359,20 @@
               "Name": "02_Cusco_ColorMap",
               "NodeSize": "Small",
               "Position": {
-                "$id": "202",
+                "$id": "200",
                 "X": 28036.846,
                 "Y": 26487.316
               },
               "RenderIntentOverride": "Color",
-              "SaveDefinition": {
-                "$id": "203",
-                "Node": 981,
-                "Filename": "02_Cusco_ColorMap",
-                "Format": "EXR",
-                "IsEnabled": true,
-                "DisabledInProfiles": {
-                  "$id": "204",
-                  "$values": []
-                }
-              },
               "Ports": {
-                "$id": "205",
+                "$id": "201",
                 "$values": [
                   {
-                    "$id": "206",
+                    "$id": "202",
                     "Name": "In",
                     "Type": "PrimaryIn, Required",
                     "Record": {
-                      "$id": "207",
+                      "$id": "203",
                       "From": 623,
                       "To": 981,
                       "FromPort": "Out",
@@ -1403,24 +1381,24 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "201"
+                      "$ref": "199"
                     }
                   },
                   {
-                    "$id": "208",
+                    "$id": "204",
                     "Name": "Out",
                     "Type": "PrimaryOut",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "201"
+                      "$ref": "199"
                     }
                   },
                   {
-                    "$id": "209",
+                    "$id": "205",
                     "Name": "Input2",
                     "Type": "In",
                     "Record": {
-                      "$id": "210",
+                      "$id": "206",
                       "From": 989,
                       "To": 981,
                       "FromPort": "Out",
@@ -1429,27 +1407,27 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "201"
+                      "$ref": "199"
                     }
                   },
                   {
-                    "$id": "211",
+                    "$id": "207",
                     "Name": "Mask",
                     "Type": "In",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "201"
+                      "$ref": "199"
                     }
                   }
                 ]
               },
               "Modifiers": {
-                "$id": "212",
+                "$id": "208",
                 "$values": []
               }
             },
             "623": {
-              "$id": "213",
+              "$id": "209",
               "$type": "QuadSpinner.Gaea.Nodes.Combine, Gaea.Nodes",
               "PortCount": 2,
               "Ratio": 1.0,
@@ -1458,20 +1436,20 @@
               "Name": "Combine Color Minus River",
               "NodeSize": "Small",
               "Position": {
-                "$id": "214",
+                "$id": "210",
                 "X": 27775.451,
                 "Y": 26487.316
               },
               "RenderIntentOverride": "Color",
               "Ports": {
-                "$id": "215",
+                "$id": "211",
                 "$values": [
                   {
-                    "$id": "216",
+                    "$id": "212",
                     "Name": "In",
                     "Type": "PrimaryIn, Required",
                     "Record": {
-                      "$id": "217",
+                      "$id": "213",
                       "From": 711,
                       "To": 623,
                       "FromPort": "Out",
@@ -1480,24 +1458,24 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "213"
+                      "$ref": "209"
                     }
                   },
                   {
-                    "$id": "218",
+                    "$id": "214",
                     "Name": "Out",
                     "Type": "PrimaryOut",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "213"
+                      "$ref": "209"
                     }
                   },
                   {
-                    "$id": "219",
+                    "$id": "215",
                     "Name": "Input2",
                     "Type": "In",
                     "Record": {
-                      "$id": "220",
+                      "$id": "216",
                       "From": 732,
                       "To": 623,
                       "FromPort": "Out",
@@ -1506,56 +1484,45 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "213"
+                      "$ref": "209"
                     }
                   },
                   {
-                    "$id": "221",
+                    "$id": "217",
                     "Name": "Mask",
                     "Type": "In",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "213"
+                      "$ref": "209"
                     }
                   }
                 ]
               },
               "Modifiers": {
-                "$id": "222",
+                "$id": "218",
                 "$values": []
               }
             },
             "732": {
-              "$id": "223",
+              "$id": "219",
               "$type": "QuadSpinner.Gaea.Nodes.Blur, Gaea.Nodes",
               "Radius": 0.007,
               "Id": 732,
               "Name": "05_Cusco_WaterMask",
               "Position": {
-                "$id": "224",
+                "$id": "220",
                 "X": 26804.22,
                 "Y": 26587.537
               },
-              "SaveDefinition": {
-                "$id": "225",
-                "Node": 732,
-                "Filename": "05_Cusco_WaterMask",
-                "Format": "EXR",
-                "IsEnabled": true,
-                "DisabledInProfiles": {
-                  "$id": "226",
-                  "$values": []
-                }
-              },
               "Ports": {
-                "$id": "227",
+                "$id": "221",
                 "$values": [
                   {
-                    "$id": "228",
+                    "$id": "222",
                     "Name": "In",
                     "Type": "PrimaryIn, Required",
                     "Record": {
-                      "$id": "229",
+                      "$id": "223",
                       "From": 514,
                       "To": 732,
                       "FromPort": "Out",
@@ -1564,36 +1531,36 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "223"
+                      "$ref": "219"
                     }
                   },
                   {
-                    "$id": "230",
+                    "$id": "224",
                     "Name": "Out",
                     "Type": "PrimaryOut",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "223"
+                      "$ref": "219"
                     }
                   }
                 ]
               },
               "Modifiers": {
-                "$id": "231",
+                "$id": "225",
                 "$values": []
               }
             },
             "909": {
-              "$id": "232",
+              "$id": "226",
               "$type": "QuadSpinner.Gaea.Nodes.Tint, Gaea.Nodes",
               "Start": {
-                "$id": "233",
+                "$id": "227",
                 "R": 0.32314324,
                 "G": 0.40724024,
                 "B": 0.23074007
               },
               "End": {
-                "$id": "234",
+                "$id": "228",
                 "R": 0.6375969,
                 "G": 0.7083758,
                 "B": 0.4677838
@@ -1601,19 +1568,19 @@
               "Id": 909,
               "Name": "Tint",
               "Position": {
-                "$id": "235",
+                "$id": "229",
                 "X": 25412.205,
                 "Y": 25847.062
               },
               "Ports": {
-                "$id": "236",
+                "$id": "230",
                 "$values": [
                   {
-                    "$id": "237",
+                    "$id": "231",
                     "Name": "In",
                     "Type": "PrimaryIn, Required",
                     "Record": {
-                      "$id": "238",
+                      "$id": "232",
                       "From": 401,
                       "To": 909,
                       "FromPort": "Out",
@@ -1622,27 +1589,27 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "232"
+                      "$ref": "226"
                     }
                   },
                   {
-                    "$id": "239",
+                    "$id": "233",
                     "Name": "Out",
                     "Type": "PrimaryOut",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "232"
+                      "$ref": "226"
                     }
                   }
                 ]
               },
               "Modifiers": {
-                "$id": "240",
+                "$id": "234",
                 "$values": []
               }
             },
             "380": {
-              "$id": "241",
+              "$id": "235",
               "$type": "QuadSpinner.Gaea.Nodes.Combine, Gaea.Nodes",
               "PortCount": 2,
               "Ratio": 1.0,
@@ -1651,20 +1618,20 @@
               "Name": "Combine",
               "NodeSize": "Small",
               "Position": {
-                "$id": "242",
+                "$id": "236",
                 "X": 25761.885,
                 "Y": 25760.62
               },
               "RenderIntentOverride": "Color",
               "Ports": {
-                "$id": "243",
+                "$id": "237",
                 "$values": [
                   {
-                    "$id": "244",
+                    "$id": "238",
                     "Name": "In",
                     "Type": "PrimaryIn, Required",
                     "Record": {
-                      "$id": "245",
+                      "$id": "239",
                       "From": 345,
                       "To": 380,
                       "FromPort": "Out",
@@ -1673,24 +1640,24 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "241"
+                      "$ref": "235"
                     }
                   },
                   {
-                    "$id": "246",
+                    "$id": "240",
                     "Name": "Out",
                     "Type": "PrimaryOut",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "241"
+                      "$ref": "235"
                     }
                   },
                   {
-                    "$id": "247",
+                    "$id": "241",
                     "Name": "Input2",
                     "Type": "In",
                     "Record": {
-                      "$id": "248",
+                      "$id": "242",
                       "From": 909,
                       "To": 380,
                       "FromPort": "Out",
@@ -1699,16 +1666,57 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "241"
+                      "$ref": "235"
                     }
                   },
                   {
-                    "$id": "249",
+                    "$id": "243",
                     "Name": "Mask",
                     "Type": "In",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "241"
+                      "$ref": "235"
+                    }
+                  }
+                ]
+              },
+              "Modifiers": {
+                "$id": "244",
+                "$values": []
+              }
+            },
+            "828": {
+              "$id": "245",
+              "$type": "QuadSpinner.Gaea.Nodes.Perlin, Gaea.Nodes",
+              "Scale": 0.070832506,
+              "Octaves": 6,
+              "Seed": 47434,
+              "Id": 828,
+              "Name": "Perlin",
+              "Position": {
+                "$id": "246",
+                "X": 25091.277,
+                "Y": 26173.686
+              },
+              "Ports": {
+                "$id": "247",
+                "$values": [
+                  {
+                    "$id": "248",
+                    "Name": "In",
+                    "Type": "PrimaryIn",
+                    "IsExporting": true,
+                    "Parent": {
+                      "$ref": "245"
+                    }
+                  },
+                  {
+                    "$id": "249",
+                    "Name": "Out",
+                    "Type": "PrimaryOut",
+                    "IsExporting": true,
+                    "Parent": {
+                      "$ref": "245"
                     }
                   }
                 ]
@@ -1718,58 +1726,17 @@
                 "$values": []
               }
             },
-            "828": {
-              "$id": "251",
-              "$type": "QuadSpinner.Gaea.Nodes.Perlin, Gaea.Nodes",
-              "Scale": 0.070832506,
-              "Octaves": 6,
-              "Seed": 47434,
-              "Id": 828,
-              "Name": "Perlin",
-              "Position": {
-                "$id": "252",
-                "X": 25091.277,
-                "Y": 26173.686
-              },
-              "Ports": {
-                "$id": "253",
-                "$values": [
-                  {
-                    "$id": "254",
-                    "Name": "In",
-                    "Type": "PrimaryIn",
-                    "IsExporting": true,
-                    "Parent": {
-                      "$ref": "251"
-                    }
-                  },
-                  {
-                    "$id": "255",
-                    "Name": "Out",
-                    "Type": "PrimaryOut",
-                    "IsExporting": true,
-                    "Parent": {
-                      "$ref": "251"
-                    }
-                  }
-                ]
-              },
-              "Modifiers": {
-                "$id": "256",
-                "$values": []
-              }
-            },
             "447": {
-              "$id": "257",
+              "$id": "251",
               "$type": "QuadSpinner.Gaea.Nodes.Tint, Gaea.Nodes",
               "Start": {
-                "$id": "258",
+                "$id": "252",
                 "R": 0.4677838,
                 "G": 0.45078582,
                 "B": 0.2961383
               },
               "End": {
-                "$id": "259",
+                "$id": "253",
                 "R": 0.7083758,
                 "G": 0.6866853,
                 "B": 0.4677838
@@ -1777,19 +1744,19 @@
               "Id": 447,
               "Name": "Tint",
               "Position": {
-                "$id": "260",
+                "$id": "254",
                 "X": 25406.518,
                 "Y": 26173.686
               },
               "Ports": {
-                "$id": "261",
+                "$id": "255",
                 "$values": [
                   {
-                    "$id": "262",
+                    "$id": "256",
                     "Name": "In",
                     "Type": "PrimaryIn, Required",
                     "Record": {
-                      "$id": "263",
+                      "$id": "257",
                       "From": 828,
                       "To": 447,
                       "FromPort": "Out",
@@ -1798,27 +1765,27 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "257"
+                      "$ref": "251"
                     }
                   },
                   {
-                    "$id": "264",
+                    "$id": "258",
                     "Name": "Out",
                     "Type": "PrimaryOut",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "257"
+                      "$ref": "251"
                     }
                   }
                 ]
               },
               "Modifiers": {
-                "$id": "265",
+                "$id": "259",
                 "$values": []
               }
             },
             "498": {
-              "$id": "266",
+              "$id": "260",
               "$type": "QuadSpinner.Gaea.Nodes.Combine, Gaea.Nodes",
               "PortCount": 2,
               "Ratio": 1.0,
@@ -1827,20 +1794,20 @@
               "Name": "Combine",
               "NodeSize": "Small",
               "Position": {
-                "$id": "267",
+                "$id": "261",
                 "X": 25761.885,
                 "Y": 26073.465
               },
               "RenderIntentOverride": "Color",
               "Ports": {
-                "$id": "268",
+                "$id": "262",
                 "$values": [
                   {
-                    "$id": "269",
+                    "$id": "263",
                     "Name": "In",
                     "Type": "PrimaryIn, Required",
                     "Record": {
-                      "$id": "270",
+                      "$id": "264",
                       "From": 775,
                       "To": 498,
                       "FromPort": "Out",
@@ -1849,24 +1816,24 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "266"
+                      "$ref": "260"
                     }
                   },
                   {
-                    "$id": "271",
+                    "$id": "265",
                     "Name": "Out",
                     "Type": "PrimaryOut",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "266"
+                      "$ref": "260"
                     }
                   },
                   {
-                    "$id": "272",
+                    "$id": "266",
                     "Name": "Input2",
                     "Type": "In",
                     "Record": {
-                      "$id": "273",
+                      "$id": "267",
                       "From": 447,
                       "To": 498,
                       "FromPort": "Out",
@@ -1875,16 +1842,57 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "266"
+                      "$ref": "260"
                     }
                   },
                   {
-                    "$id": "274",
+                    "$id": "268",
                     "Name": "Mask",
                     "Type": "In",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "266"
+                      "$ref": "260"
+                    }
+                  }
+                ]
+              },
+              "Modifiers": {
+                "$id": "269",
+                "$values": []
+              }
+            },
+            "505": {
+              "$id": "270",
+              "$type": "QuadSpinner.Gaea.Nodes.Perlin, Gaea.Nodes",
+              "Scale": 0.04915738,
+              "Octaves": 6,
+              "Seed": 46325,
+              "Id": 505,
+              "Name": "Perlin",
+              "Position": {
+                "$id": "271",
+                "X": 25091.277,
+                "Y": 26525.715
+              },
+              "Ports": {
+                "$id": "272",
+                "$values": [
+                  {
+                    "$id": "273",
+                    "Name": "In",
+                    "Type": "PrimaryIn",
+                    "IsExporting": true,
+                    "Parent": {
+                      "$ref": "270"
+                    }
+                  },
+                  {
+                    "$id": "274",
+                    "Name": "Out",
+                    "Type": "PrimaryOut",
+                    "IsExporting": true,
+                    "Parent": {
+                      "$ref": "270"
                     }
                   }
                 ]
@@ -1894,58 +1902,17 @@
                 "$values": []
               }
             },
-            "505": {
-              "$id": "276",
-              "$type": "QuadSpinner.Gaea.Nodes.Perlin, Gaea.Nodes",
-              "Scale": 0.04915738,
-              "Octaves": 6,
-              "Seed": 46325,
-              "Id": 505,
-              "Name": "Perlin",
-              "Position": {
-                "$id": "277",
-                "X": 25091.277,
-                "Y": 26525.715
-              },
-              "Ports": {
-                "$id": "278",
-                "$values": [
-                  {
-                    "$id": "279",
-                    "Name": "In",
-                    "Type": "PrimaryIn",
-                    "IsExporting": true,
-                    "Parent": {
-                      "$ref": "276"
-                    }
-                  },
-                  {
-                    "$id": "280",
-                    "Name": "Out",
-                    "Type": "PrimaryOut",
-                    "IsExporting": true,
-                    "Parent": {
-                      "$ref": "276"
-                    }
-                  }
-                ]
-              },
-              "Modifiers": {
-                "$id": "281",
-                "$values": []
-              }
-            },
             "861": {
-              "$id": "282",
+              "$id": "276",
               "$type": "QuadSpinner.Gaea.Nodes.Tint, Gaea.Nodes",
               "Start": {
-                "$id": "283",
+                "$id": "277",
                 "R": 0.57112485,
                 "G": 0.5149177,
                 "B": 0.3467041
               },
               "End": {
-                "$id": "284",
+                "$id": "278",
                 "R": 0.791298,
                 "G": 0.73046076,
                 "B": 0.53327644
@@ -1953,19 +1920,19 @@
               "Id": 861,
               "Name": "Tint",
               "Position": {
-                "$id": "285",
+                "$id": "279",
                 "X": 25406.518,
                 "Y": 26525.715
               },
               "Ports": {
-                "$id": "286",
+                "$id": "280",
                 "$values": [
                   {
-                    "$id": "287",
+                    "$id": "281",
                     "Name": "In",
                     "Type": "PrimaryIn, Required",
                     "Record": {
-                      "$id": "288",
+                      "$id": "282",
                       "From": 505,
                       "To": 861,
                       "FromPort": "Out",
@@ -1974,27 +1941,27 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "282"
+                      "$ref": "276"
                     }
                   },
                   {
-                    "$id": "289",
+                    "$id": "283",
                     "Name": "Out",
                     "Type": "PrimaryOut",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "282"
+                      "$ref": "276"
                     }
                   }
                 ]
               },
               "Modifiers": {
-                "$id": "290",
+                "$id": "284",
                 "$values": []
               }
             },
             "370": {
-              "$id": "291",
+              "$id": "285",
               "$type": "QuadSpinner.Gaea.Nodes.Combine, Gaea.Nodes",
               "PortCount": 2,
               "Ratio": 1.0,
@@ -2003,20 +1970,20 @@
               "Name": "Combine",
               "NodeSize": "Small",
               "Position": {
-                "$id": "292",
+                "$id": "286",
                 "X": 25761.885,
                 "Y": 26445.844
               },
               "RenderIntentOverride": "Color",
               "Ports": {
-                "$id": "293",
+                "$id": "287",
                 "$values": [
                   {
-                    "$id": "294",
+                    "$id": "288",
                     "Name": "In",
                     "Type": "PrimaryIn, Required",
                     "Record": {
-                      "$id": "295",
+                      "$id": "289",
                       "From": 843,
                       "To": 370,
                       "FromPort": "Out",
@@ -2025,24 +1992,24 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "291"
+                      "$ref": "285"
                     }
                   },
                   {
-                    "$id": "296",
+                    "$id": "290",
                     "Name": "Out",
                     "Type": "PrimaryOut",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "291"
+                      "$ref": "285"
                     }
                   },
                   {
-                    "$id": "297",
+                    "$id": "291",
                     "Name": "Input2",
                     "Type": "In",
                     "Record": {
-                      "$id": "298",
+                      "$id": "292",
                       "From": 861,
                       "To": 370,
                       "FromPort": "Out",
@@ -2051,30 +2018,30 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "291"
+                      "$ref": "285"
                     }
                   },
                   {
-                    "$id": "299",
+                    "$id": "293",
                     "Name": "Mask",
                     "Type": "In",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "291"
+                      "$ref": "285"
                     }
                   }
                 ]
               },
               "Modifiers": {
-                "$id": "300",
+                "$id": "294",
                 "$values": []
               }
             },
             "386": {
-              "$id": "301",
+              "$id": "295",
               "$type": "QuadSpinner.Gaea.Nodes.Slope, Gaea.Nodes",
               "Range": {
-                "$id": "302",
+                "$id": "296",
                 "X": 35.41047,
                 "Y": 90.0
               },
@@ -2082,30 +2049,19 @@
               "Id": 386,
               "Name": "03_Cusco_RockMask",
               "Position": {
-                "$id": "303",
+                "$id": "297",
                 "X": 27034.22,
                 "Y": 25389.58
               },
-              "SaveDefinition": {
-                "$id": "304",
-                "Node": 386,
-                "Filename": "03_Cusco_RockMask",
-                "Format": "EXR",
-                "IsEnabled": true,
-                "DisabledInProfiles": {
-                  "$id": "305",
-                  "$values": []
-                }
-              },
               "Ports": {
-                "$id": "306",
+                "$id": "298",
                 "$values": [
                   {
-                    "$id": "307",
+                    "$id": "299",
                     "Name": "In",
                     "Type": "PrimaryIn, Required",
                     "Record": {
-                      "$id": "308",
+                      "$id": "300",
                       "From": 675,
                       "To": 386,
                       "FromPort": "Out",
@@ -2114,75 +2070,75 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "301"
+                      "$ref": "295"
                     }
                   },
                   {
-                    "$id": "309",
+                    "$id": "301",
                     "Name": "Out",
                     "Type": "PrimaryOut",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "301"
+                      "$ref": "295"
                     }
                   }
                 ]
               },
               "Modifiers": {
-                "$id": "310",
+                "$id": "302",
                 "$values": []
               }
             },
             "682": {
-              "$id": "311",
+              "$id": "303",
               "$type": "QuadSpinner.Gaea.Nodes.Perlin, Gaea.Nodes",
               "Seed": 9187,
               "Id": 682,
               "Name": "Perlin",
               "Position": {
-                "$id": "312",
+                "$id": "304",
                 "X": 26711.205,
                 "Y": 26155.676
               },
               "Ports": {
-                "$id": "313",
+                "$id": "305",
                 "$values": [
                   {
-                    "$id": "314",
+                    "$id": "306",
                     "Name": "In",
                     "Type": "PrimaryIn",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "311"
+                      "$ref": "303"
                     }
                   },
                   {
-                    "$id": "315",
+                    "$id": "307",
                     "Name": "Out",
                     "Type": "PrimaryOut",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "311"
+                      "$ref": "303"
                     }
                   }
                 ]
               },
               "Modifiers": {
-                "$id": "316",
+                "$id": "308",
                 "$values": []
               }
             },
             "365": {
-              "$id": "317",
+              "$id": "309",
               "$type": "QuadSpinner.Gaea.Nodes.Tint, Gaea.Nodes",
               "Start": {
-                "$id": "318",
+                "$id": "310",
                 "R": 0.2961383,
                 "G": 0.2961383,
                 "B": 0.2501583
               },
               "End": {
-                "$id": "319",
+                "$id": "311",
                 "R": 0.57758045,
                 "G": 0.57112485,
                 "B": 0.50888133
@@ -2190,19 +2146,19 @@
               "Id": 365,
               "Name": "Tint",
               "Position": {
-                "$id": "320",
+                "$id": "312",
                 "X": 27038.646,
                 "Y": 26155.9
               },
               "Ports": {
-                "$id": "321",
+                "$id": "313",
                 "$values": [
                   {
-                    "$id": "322",
+                    "$id": "314",
                     "Name": "In",
                     "Type": "PrimaryIn, Required",
                     "Record": {
-                      "$id": "323",
+                      "$id": "315",
                       "From": 682,
                       "To": 365,
                       "FromPort": "Out",
@@ -2211,36 +2167,36 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "317"
+                      "$ref": "309"
                     }
                   },
                   {
-                    "$id": "324",
+                    "$id": "316",
                     "Name": "Out",
                     "Type": "PrimaryOut",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "317"
+                      "$ref": "309"
                     }
                   }
                 ]
               },
               "Modifiers": {
-                "$id": "325",
+                "$id": "317",
                 "$values": []
               }
             },
             "304": {
-              "$id": "326",
+              "$id": "318",
               "$type": "QuadSpinner.Gaea.Nodes.Tint, Gaea.Nodes",
               "Start": {
-                "$id": "327",
+                "$id": "319",
                 "R": 0.50888133,
                 "G": 0.29177067,
                 "B": 0.20863687
               },
               "End": {
-                "$id": "328",
+                "$id": "320",
                 "R": 0.76815116,
                 "G": 0.60382736,
                 "B": 0.39675525
@@ -2248,19 +2204,19 @@
               "Id": 304,
               "Name": "Tint",
               "Position": {
-                "$id": "329",
+                "$id": "321",
                 "X": 26929.537,
                 "Y": 25152.166
               },
               "Ports": {
-                "$id": "330",
+                "$id": "322",
                 "$values": [
                   {
-                    "$id": "331",
+                    "$id": "323",
                     "Name": "In",
                     "Type": "PrimaryIn, Required",
                     "Record": {
-                      "$id": "332",
+                      "$id": "324",
                       "From": 859,
                       "To": 304,
                       "FromPort": "Out",
@@ -2269,66 +2225,66 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "326"
+                      "$ref": "318"
                     }
                   },
                   {
-                    "$id": "333",
+                    "$id": "325",
                     "Name": "Out",
                     "Type": "PrimaryOut",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "326"
+                      "$ref": "318"
                     }
                   }
                 ]
               },
               "Modifiers": {
-                "$id": "334",
+                "$id": "326",
                 "$values": []
               }
             },
             "859": {
-              "$id": "335",
+              "$id": "327",
               "$type": "QuadSpinner.Gaea.Nodes.Perlin, Gaea.Nodes",
               "Seed": 18233,
               "Id": 859,
               "Name": "Perlin",
               "Position": {
-                "$id": "336",
+                "$id": "328",
                 "X": 26550.441,
                 "Y": 25152.166
               },
               "Ports": {
-                "$id": "337",
+                "$id": "329",
                 "$values": [
                   {
-                    "$id": "338",
+                    "$id": "330",
                     "Name": "In",
                     "Type": "PrimaryIn",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "335"
+                      "$ref": "327"
                     }
                   },
                   {
-                    "$id": "339",
+                    "$id": "331",
                     "Name": "Out",
                     "Type": "PrimaryOut",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "335"
+                      "$ref": "327"
                     }
                   }
                 ]
               },
               "Modifiers": {
-                "$id": "340",
+                "$id": "332",
                 "$values": []
               }
             },
             "228": {
-              "$id": "341",
+              "$id": "333",
               "$type": "QuadSpinner.Gaea.Nodes.Combine, Gaea.Nodes",
               "PortCount": 2,
               "Ratio": 1.0,
@@ -2336,20 +2292,20 @@
               "Name": "Combine",
               "NodeSize": "Small",
               "Position": {
-                "$id": "342",
+                "$id": "334",
                 "X": 27305.521,
                 "Y": 25670.014
               },
               "RenderIntentOverride": "Color",
               "Ports": {
-                "$id": "343",
+                "$id": "335",
                 "$values": [
                   {
-                    "$id": "344",
+                    "$id": "336",
                     "Name": "In",
                     "Type": "PrimaryIn, Required",
                     "Record": {
-                      "$id": "345",
+                      "$id": "337",
                       "From": 378,
                       "To": 228,
                       "FromPort": "Out",
@@ -2358,24 +2314,24 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "341"
+                      "$ref": "333"
                     }
                   },
                   {
-                    "$id": "346",
+                    "$id": "338",
                     "Name": "Out",
                     "Type": "PrimaryOut",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "341"
+                      "$ref": "333"
                     }
                   },
                   {
-                    "$id": "347",
+                    "$id": "339",
                     "Name": "Input2",
                     "Type": "In",
                     "Record": {
-                      "$id": "348",
+                      "$id": "340",
                       "From": 365,
                       "To": 228,
                       "FromPort": "Out",
@@ -2384,15 +2340,15 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "341"
+                      "$ref": "333"
                     }
                   },
                   {
-                    "$id": "349",
+                    "$id": "341",
                     "Name": "Mask",
                     "Type": "In",
                     "Record": {
-                      "$id": "350",
+                      "$id": "342",
                       "From": 386,
                       "To": 228,
                       "FromPort": "Out",
@@ -2401,18 +2357,18 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "341"
+                      "$ref": "333"
                     }
                   }
                 ]
               },
               "Modifiers": {
-                "$id": "351",
+                "$id": "343",
                 "$values": []
               }
             },
             "714": {
-              "$id": "352",
+              "$id": "344",
               "$type": "QuadSpinner.Gaea.Nodes.Combine, Gaea.Nodes",
               "PortCount": 2,
               "Ratio": 1.0,
@@ -2420,20 +2376,20 @@
               "Name": "Combine",
               "NodeSize": "Small",
               "Position": {
-                "$id": "353",
+                "$id": "345",
                 "X": 27549.865,
                 "Y": 25251.066
               },
               "RenderIntentOverride": "Color",
               "Ports": {
-                "$id": "354",
+                "$id": "346",
                 "$values": [
                   {
-                    "$id": "355",
+                    "$id": "347",
                     "Name": "In",
                     "Type": "PrimaryIn, Required",
                     "Record": {
-                      "$id": "356",
+                      "$id": "348",
                       "From": 228,
                       "To": 714,
                       "FromPort": "Out",
@@ -2442,24 +2398,24 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "352"
+                      "$ref": "344"
                     }
                   },
                   {
-                    "$id": "357",
+                    "$id": "349",
                     "Name": "Out",
                     "Type": "PrimaryOut",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "352"
+                      "$ref": "344"
                     }
                   },
                   {
-                    "$id": "358",
+                    "$id": "350",
                     "Name": "Input2",
                     "Type": "In",
                     "Record": {
-                      "$id": "359",
+                      "$id": "351",
                       "From": 304,
                       "To": 714,
                       "FromPort": "Out",
@@ -2468,15 +2424,15 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "352"
+                      "$ref": "344"
                     }
                   },
                   {
-                    "$id": "360",
+                    "$id": "352",
                     "Name": "Mask",
                     "Type": "In",
                     "Record": {
-                      "$id": "361",
+                      "$id": "353",
                       "From": 171,
                       "To": 714,
                       "FromPort": "Out",
@@ -2485,18 +2441,18 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "352"
+                      "$ref": "344"
                     }
                   }
                 ]
               },
               "Modifiers": {
-                "$id": "362",
+                "$id": "354",
                 "$values": []
               }
             },
             "281": {
-              "$id": "363",
+              "$id": "355",
               "$type": "QuadSpinner.Gaea.Nodes.Adjust, Gaea.Nodes",
               "Multiply": 1.498478,
               "Autolevel": true,
@@ -2504,19 +2460,19 @@
               "Name": "Adjust",
               "NodeSize": "Small",
               "Position": {
-                "$id": "364",
+                "$id": "356",
                 "X": 26901.746,
                 "Y": 25327.066
               },
               "Ports": {
-                "$id": "365",
+                "$id": "357",
                 "$values": [
                   {
-                    "$id": "366",
+                    "$id": "358",
                     "Name": "In",
                     "Type": "PrimaryIn, Required",
                     "Record": {
-                      "$id": "367",
+                      "$id": "359",
                       "From": 133,
                       "To": 281,
                       "FromPort": "Deposits",
@@ -2525,27 +2481,27 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "363"
+                      "$ref": "355"
                     }
                   },
                   {
-                    "$id": "368",
+                    "$id": "360",
                     "Name": "Out",
                     "Type": "PrimaryOut",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "363"
+                      "$ref": "355"
                     }
                   }
                 ]
               },
               "Modifiers": {
-                "$id": "369",
+                "$id": "361",
                 "$values": []
               }
             },
             "171": {
-              "$id": "370",
+              "$id": "362",
               "$type": "QuadSpinner.Gaea.Nodes.Combine, Gaea.Nodes",
               "PortCount": 2,
               "Ratio": 1.0,
@@ -2554,21 +2510,84 @@
               "Name": "04_Cusco_SoilMask",
               "NodeSize": "Small",
               "Position": {
-                "$id": "371",
+                "$id": "363",
                 "X": 27159.537,
                 "Y": 25297.066
               },
               "RenderIntentOverride": "Mask",
-              "SaveDefinition": {
-                "$id": "372",
-                "Node": 171,
-                "Filename": "04_Cusco_SoilMask",
-                "Format": "EXR",
-                "IsEnabled": true,
-                "DisabledInProfiles": {
-                  "$id": "373",
-                  "$values": []
-                }
+              "Ports": {
+                "$id": "364",
+                "$values": [
+                  {
+                    "$id": "365",
+                    "Name": "In",
+                    "Type": "PrimaryIn, Required",
+                    "Record": {
+                      "$id": "366",
+                      "From": 803,
+                      "To": 171,
+                      "FromPort": "Out",
+                      "ToPort": "In",
+                      "IsValid": true
+                    },
+                    "IsExporting": true,
+                    "Parent": {
+                      "$ref": "362"
+                    }
+                  },
+                  {
+                    "$id": "367",
+                    "Name": "Out",
+                    "Type": "PrimaryOut",
+                    "IsExporting": true,
+                    "Parent": {
+                      "$ref": "362"
+                    }
+                  },
+                  {
+                    "$id": "368",
+                    "Name": "Input2",
+                    "Type": "In",
+                    "Record": {
+                      "$id": "369",
+                      "From": 281,
+                      "To": 171,
+                      "FromPort": "Out",
+                      "ToPort": "Input2",
+                      "IsValid": true
+                    },
+                    "IsExporting": true,
+                    "Parent": {
+                      "$ref": "362"
+                    }
+                  },
+                  {
+                    "$id": "370",
+                    "Name": "Mask",
+                    "Type": "In",
+                    "IsExporting": true,
+                    "Parent": {
+                      "$ref": "362"
+                    }
+                  }
+                ]
+              },
+              "Modifiers": {
+                "$id": "371",
+                "$values": []
+              }
+            },
+            "803": {
+              "$id": "372",
+              "$type": "QuadSpinner.Gaea.Nodes.Adjust, Gaea.Nodes",
+              "Multiply": 2.018629,
+              "Id": 803,
+              "Name": "Adjust",
+              "NodeSize": "Small",
+              "Position": {
+                "$id": "373",
+                "X": 26901.746,
+                "Y": 25267.066
               },
               "Ports": {
                 "$id": "374",
@@ -2579,80 +2598,6 @@
                     "Type": "PrimaryIn, Required",
                     "Record": {
                       "$id": "376",
-                      "From": 803,
-                      "To": 171,
-                      "FromPort": "Out",
-                      "ToPort": "In",
-                      "IsValid": true
-                    },
-                    "IsExporting": true,
-                    "Parent": {
-                      "$ref": "370"
-                    }
-                  },
-                  {
-                    "$id": "377",
-                    "Name": "Out",
-                    "Type": "PrimaryOut",
-                    "IsExporting": true,
-                    "Parent": {
-                      "$ref": "370"
-                    }
-                  },
-                  {
-                    "$id": "378",
-                    "Name": "Input2",
-                    "Type": "In",
-                    "Record": {
-                      "$id": "379",
-                      "From": 281,
-                      "To": 171,
-                      "FromPort": "Out",
-                      "ToPort": "Input2",
-                      "IsValid": true
-                    },
-                    "IsExporting": true,
-                    "Parent": {
-                      "$ref": "370"
-                    }
-                  },
-                  {
-                    "$id": "380",
-                    "Name": "Mask",
-                    "Type": "In",
-                    "IsExporting": true,
-                    "Parent": {
-                      "$ref": "370"
-                    }
-                  }
-                ]
-              },
-              "Modifiers": {
-                "$id": "381",
-                "$values": []
-              }
-            },
-            "803": {
-              "$id": "382",
-              "$type": "QuadSpinner.Gaea.Nodes.Adjust, Gaea.Nodes",
-              "Multiply": 2.018629,
-              "Id": 803,
-              "Name": "Adjust",
-              "NodeSize": "Small",
-              "Position": {
-                "$id": "383",
-                "X": 26901.746,
-                "Y": 25267.066
-              },
-              "Ports": {
-                "$id": "384",
-                "$values": [
-                  {
-                    "$id": "385",
-                    "Name": "In",
-                    "Type": "PrimaryIn, Required",
-                    "Record": {
-                      "$id": "386",
                       "From": 133,
                       "To": 803,
                       "FromPort": "Wear",
@@ -2661,45 +2606,45 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "382"
+                      "$ref": "372"
                     }
                   },
                   {
-                    "$id": "387",
+                    "$id": "377",
                     "Name": "Out",
                     "Type": "PrimaryOut",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "382"
+                      "$ref": "372"
                     }
                   }
                 ]
               },
               "Modifiers": {
-                "$id": "388",
+                "$id": "378",
                 "$values": []
               }
             },
             "345": {
-              "$id": "389",
+              "$id": "379",
               "$type": "QuadSpinner.Gaea.Nodes.Blur, Gaea.Nodes",
               "Radius": 0.007,
               "Id": 345,
               "Name": "Blur",
               "Position": {
-                "$id": "390",
+                "$id": "380",
                 "X": 25408.422,
                 "Y": 25760.62
               },
               "Ports": {
-                "$id": "391",
+                "$id": "381",
                 "$values": [
                   {
-                    "$id": "392",
+                    "$id": "382",
                     "Name": "In",
                     "Type": "PrimaryIn, Required",
                     "Record": {
-                      "$id": "393",
+                      "$id": "383",
                       "From": 592,
                       "To": 345,
                       "FromPort": "Out",
@@ -2708,45 +2653,45 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "389"
+                      "$ref": "379"
                     }
                   },
                   {
-                    "$id": "394",
+                    "$id": "384",
                     "Name": "Out",
                     "Type": "PrimaryOut",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "389"
+                      "$ref": "379"
                     }
                   }
                 ]
               },
               "Modifiers": {
-                "$id": "395",
+                "$id": "385",
                 "$values": []
               }
             },
             "775": {
-              "$id": "396",
+              "$id": "386",
               "$type": "QuadSpinner.Gaea.Nodes.Blur, Gaea.Nodes",
               "Radius": 0.007,
               "Id": 775,
               "Name": "Blur",
               "Position": {
-                "$id": "397",
+                "$id": "387",
                 "X": 25406.518,
                 "Y": 26057.465
               },
               "Ports": {
-                "$id": "398",
+                "$id": "388",
                 "$values": [
                   {
-                    "$id": "399",
+                    "$id": "389",
                     "Name": "In",
                     "Type": "PrimaryIn, Required",
                     "Record": {
-                      "$id": "400",
+                      "$id": "390",
                       "From": 705,
                       "To": 775,
                       "FromPort": "Out",
@@ -2755,45 +2700,45 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "396"
+                      "$ref": "386"
                     }
                   },
                   {
-                    "$id": "401",
+                    "$id": "391",
                     "Name": "Out",
                     "Type": "PrimaryOut",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "396"
+                      "$ref": "386"
                     }
                   }
                 ]
               },
               "Modifiers": {
-                "$id": "402",
+                "$id": "392",
                 "$values": []
               }
             },
             "843": {
-              "$id": "403",
+              "$id": "393",
               "$type": "QuadSpinner.Gaea.Nodes.Blur, Gaea.Nodes",
               "Radius": 0.007,
               "Id": 843,
               "Name": "Blur",
               "Position": {
-                "$id": "404",
+                "$id": "394",
                 "X": 25406.518,
                 "Y": 26429.844
               },
               "Ports": {
-                "$id": "405",
+                "$id": "395",
                 "$values": [
                   {
-                    "$id": "406",
+                    "$id": "396",
                     "Name": "In",
                     "Type": "PrimaryIn, Required",
                     "Record": {
-                      "$id": "407",
+                      "$id": "397",
                       "From": 209,
                       "To": 843,
                       "FromPort": "Out",
@@ -2802,16 +2747,93 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "403"
+                      "$ref": "393"
                     }
                   },
                   {
-                    "$id": "408",
+                    "$id": "398",
                     "Name": "Out",
                     "Type": "PrimaryOut",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "403"
+                      "$ref": "393"
+                    }
+                  }
+                ]
+              },
+              "Modifiers": {
+                "$id": "399",
+                "$values": []
+              }
+            },
+            "711": {
+              "$id": "400",
+              "$type": "QuadSpinner.Gaea.Nodes.Combine, Gaea.Nodes",
+              "PortCount": 2,
+              "Ratio": 0.30422845,
+              "Mode": "Multiply",
+              "Id": 711,
+              "Name": "08_Cusco_Fullcolor",
+              "NodeSize": "Small",
+              "Position": {
+                "$id": "401",
+                "X": 27664.537,
+                "Y": 26073.465
+              },
+              "RenderIntentOverride": "Color",
+              "Ports": {
+                "$id": "402",
+                "$values": [
+                  {
+                    "$id": "403",
+                    "Name": "In",
+                    "Type": "PrimaryIn, Required",
+                    "Record": {
+                      "$id": "404",
+                      "From": 714,
+                      "To": 711,
+                      "FromPort": "Out",
+                      "ToPort": "In",
+                      "IsValid": true
+                    },
+                    "IsExporting": true,
+                    "Parent": {
+                      "$ref": "400"
+                    }
+                  },
+                  {
+                    "$id": "405",
+                    "Name": "Out",
+                    "Type": "PrimaryOut",
+                    "IsExporting": true,
+                    "Parent": {
+                      "$ref": "400"
+                    }
+                  },
+                  {
+                    "$id": "406",
+                    "Name": "Input2",
+                    "Type": "In",
+                    "Record": {
+                      "$id": "407",
+                      "From": 117,
+                      "To": 711,
+                      "FromPort": "Out",
+                      "ToPort": "Input2",
+                      "IsValid": true
+                    },
+                    "IsExporting": true,
+                    "Parent": {
+                      "$ref": "400"
+                    }
+                  },
+                  {
+                    "$id": "408",
+                    "Name": "Mask",
+                    "Type": "In",
+                    "IsExporting": true,
+                    "Parent": {
+                      "$ref": "400"
                     }
                   }
                 ]
@@ -2821,127 +2843,50 @@
                 "$values": []
               }
             },
-            "711": {
+            "203": {
               "$id": "410",
-              "$type": "QuadSpinner.Gaea.Nodes.Combine, Gaea.Nodes",
-              "PortCount": 2,
-              "Ratio": 0.30422845,
-              "Mode": "Multiply",
-              "Id": 711,
-              "Name": "Combine",
-              "NodeSize": "Small",
+              "$type": "QuadSpinner.Gaea.Nodes.Perlin, Gaea.Nodes",
+              "Seed": 49014,
+              "Id": 203,
+              "Name": "Perlin",
               "Position": {
                 "$id": "411",
-                "X": 27669.857,
-                "Y": 26055.064
+                "X": 26711.205,
+                "Y": 26273.354
               },
-              "RenderIntentOverride": "Color",
               "Ports": {
                 "$id": "412",
                 "$values": [
                   {
                     "$id": "413",
                     "Name": "In",
-                    "Type": "PrimaryIn, Required",
-                    "Record": {
-                      "$id": "414",
-                      "From": 714,
-                      "To": 711,
-                      "FromPort": "Out",
-                      "ToPort": "In",
-                      "IsValid": true
-                    },
-                    "IsExporting": true,
-                    "Parent": {
-                      "$ref": "410"
-                    }
-                  },
-                  {
-                    "$id": "415",
-                    "Name": "Out",
-                    "Type": "PrimaryOut",
-                    "IsExporting": true,
-                    "Parent": {
-                      "$ref": "410"
-                    }
-                  },
-                  {
-                    "$id": "416",
-                    "Name": "Input2",
-                    "Type": "In",
-                    "Record": {
-                      "$id": "417",
-                      "From": 117,
-                      "To": 711,
-                      "FromPort": "Out",
-                      "ToPort": "Input2",
-                      "IsValid": true
-                    },
-                    "IsExporting": true,
-                    "Parent": {
-                      "$ref": "410"
-                    }
-                  },
-                  {
-                    "$id": "418",
-                    "Name": "Mask",
-                    "Type": "In",
-                    "IsExporting": true,
-                    "Parent": {
-                      "$ref": "410"
-                    }
-                  }
-                ]
-              },
-              "Modifiers": {
-                "$id": "419",
-                "$values": []
-              }
-            },
-            "203": {
-              "$id": "420",
-              "$type": "QuadSpinner.Gaea.Nodes.Perlin, Gaea.Nodes",
-              "Seed": 49014,
-              "Id": 203,
-              "Name": "Perlin",
-              "Position": {
-                "$id": "421",
-                "X": 26711.205,
-                "Y": 26273.354
-              },
-              "Ports": {
-                "$id": "422",
-                "$values": [
-                  {
-                    "$id": "423",
-                    "Name": "In",
                     "Type": "PrimaryIn",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "420"
+                      "$ref": "410"
                     }
                   },
                   {
-                    "$id": "424",
+                    "$id": "414",
                     "Name": "Out",
                     "Type": "PrimaryOut",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "420"
+                      "$ref": "410"
                     }
                   }
                 ]
               },
               "Modifiers": {
-                "$id": "425",
+                "$id": "415",
                 "$values": []
               }
             },
             "117": {
-              "$id": "426",
+              "$id": "416",
               "$type": "QuadSpinner.Gaea.Nodes.Tint, Gaea.Nodes",
               "Start": {
-                "$id": "427",
+                "$id": "417",
                 "R": 0.7230551,
                 "G": 0.7230551,
                 "B": 0.7230551
@@ -2949,19 +2894,19 @@
               "Id": 117,
               "Name": "Tint",
               "Position": {
-                "$id": "428",
+                "$id": "418",
                 "X": 27038.646,
                 "Y": 26273.354
               },
               "Ports": {
-                "$id": "429",
+                "$id": "419",
                 "$values": [
                   {
-                    "$id": "430",
+                    "$id": "420",
                     "Name": "In",
                     "Type": "PrimaryIn, Required",
                     "Record": {
-                      "$id": "431",
+                      "$id": "421",
                       "From": 203,
                       "To": 117,
                       "FromPort": "Out",
@@ -2970,49 +2915,49 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "426"
+                      "$ref": "416"
                     }
                   },
                   {
-                    "$id": "432",
+                    "$id": "422",
                     "Name": "Out",
                     "Type": "PrimaryOut",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "426"
+                      "$ref": "416"
                     }
                   }
                 ]
               },
               "Modifiers": {
-                "$id": "433",
+                "$id": "423",
                 "$values": []
               }
             },
             "663": {
-              "$id": "434",
+              "$id": "424",
               "$type": "QuadSpinner.Gaea.Nodes.Slope, Gaea.Nodes",
               "Range": {
-                "$id": "435",
+                "$id": "425",
                 "Y": 19.992695
               },
               "Falloff": 5.0511284,
               "Id": 663,
               "Name": "Slope",
               "Position": {
-                "$id": "436",
+                "$id": "426",
                 "X": 27034.22,
                 "Y": 25483.293
               },
               "Ports": {
-                "$id": "437",
+                "$id": "427",
                 "$values": [
                   {
-                    "$id": "438",
+                    "$id": "428",
                     "Name": "In",
                     "Type": "PrimaryIn, Required",
                     "Record": {
-                      "$id": "439",
+                      "$id": "429",
                       "From": 675,
                       "To": 663,
                       "FromPort": "Out",
@@ -3021,16 +2966,93 @@
                     },
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "434"
+                      "$ref": "424"
                     }
                   },
                   {
-                    "$id": "440",
+                    "$id": "430",
                     "Name": "Out",
                     "Type": "PrimaryOut",
                     "IsExporting": true,
                     "Parent": {
-                      "$ref": "434"
+                      "$ref": "424"
+                    }
+                  }
+                ]
+              },
+              "Modifiers": {
+                "$id": "431",
+                "$values": []
+              }
+            },
+            "976": {
+              "$id": "432",
+              "$type": "QuadSpinner.Gaea.Nodes.Combine, Gaea.Nodes",
+              "PortCount": 2,
+              "Ratio": 1.0,
+              "Mode": "Subtract",
+              "Id": 976,
+              "Name": "06_Cusco_VegetationMask",
+              "NodeSize": "Small",
+              "Position": {
+                "$id": "433",
+                "X": 27549.865,
+                "Y": 25670.014
+              },
+              "RenderIntentOverride": "Mask",
+              "Ports": {
+                "$id": "434",
+                "$values": [
+                  {
+                    "$id": "435",
+                    "Name": "In",
+                    "Type": "PrimaryIn, Required",
+                    "Record": {
+                      "$id": "436",
+                      "From": 663,
+                      "To": 976,
+                      "FromPort": "Out",
+                      "ToPort": "In",
+                      "IsValid": true
+                    },
+                    "IsExporting": true,
+                    "Parent": {
+                      "$ref": "432"
+                    }
+                  },
+                  {
+                    "$id": "437",
+                    "Name": "Out",
+                    "Type": "PrimaryOut",
+                    "IsExporting": true,
+                    "Parent": {
+                      "$ref": "432"
+                    }
+                  },
+                  {
+                    "$id": "438",
+                    "Name": "Input2",
+                    "Type": "In",
+                    "Record": {
+                      "$id": "439",
+                      "From": 514,
+                      "To": 976,
+                      "FromPort": "Out",
+                      "ToPort": "Input2",
+                      "IsValid": true
+                    },
+                    "IsExporting": true,
+                    "Parent": {
+                      "$ref": "432"
+                    }
+                  },
+                  {
+                    "$id": "440",
+                    "Name": "Mask",
+                    "Type": "In",
+                    "IsExporting": true,
+                    "Parent": {
+                      "$ref": "432"
                     }
                   }
                 ]
@@ -3040,43 +3062,29 @@
                 "$values": []
               }
             },
-            "976": {
+            "748": {
               "$id": "442",
-              "$type": "QuadSpinner.Gaea.Nodes.Combine, Gaea.Nodes",
-              "PortCount": 2,
-              "Ratio": 1.0,
-              "Mode": "Subtract",
-              "Id": 976,
-              "Name": "06_Cusco_VegetationMask",
-              "NodeSize": "Small",
+              "$type": "QuadSpinner.Gaea.Nodes.Normals, Gaea.Nodes",
+              "Type": "Detail",
+              "UpAxis": "ZUp",
+              "Id": 748,
+              "Name": "Cusco_Normals_Mask",
               "Position": {
                 "$id": "443",
-                "X": 27549.865,
-                "Y": 25670.014
-              },
-              "RenderIntentOverride": "Mask",
-              "SaveDefinition": {
-                "$id": "444",
-                "Node": 976,
-                "Filename": "06_Cusco_VegetationMask",
-                "Format": "EXR",
-                "IsEnabled": true,
-                "DisabledInProfiles": {
-                  "$id": "445",
-                  "$values": []
-                }
+                "X": 27034.22,
+                "Y": 25590.418
               },
               "Ports": {
-                "$id": "446",
+                "$id": "444",
                 "$values": [
                   {
-                    "$id": "447",
+                    "$id": "445",
                     "Name": "In",
                     "Type": "PrimaryIn, Required",
                     "Record": {
-                      "$id": "448",
-                      "From": 663,
-                      "To": 976,
+                      "$id": "446",
+                      "From": 675,
+                      "To": 748,
                       "FromPort": "Out",
                       "ToPort": "In",
                       "IsValid": true
@@ -3087,35 +3095,9 @@
                     }
                   },
                   {
-                    "$id": "449",
+                    "$id": "447",
                     "Name": "Out",
                     "Type": "PrimaryOut",
-                    "IsExporting": true,
-                    "Parent": {
-                      "$ref": "442"
-                    }
-                  },
-                  {
-                    "$id": "450",
-                    "Name": "Input2",
-                    "Type": "In",
-                    "Record": {
-                      "$id": "451",
-                      "From": 514,
-                      "To": 976,
-                      "FromPort": "Out",
-                      "ToPort": "Input2",
-                      "IsValid": true
-                    },
-                    "IsExporting": true,
-                    "Parent": {
-                      "$ref": "442"
-                    }
-                  },
-                  {
-                    "$id": "452",
-                    "Name": "Mask",
-                    "Type": "In",
                     "IsExporting": true,
                     "Parent": {
                       "$ref": "442"
@@ -3124,29 +3106,175 @@
                 ]
               },
               "Modifiers": {
+                "$id": "448",
+                "$values": []
+              }
+            },
+            "633": {
+              "$id": "449",
+              "$type": "QuadSpinner.Gaea.Nodes.AO, Gaea.Nodes",
+              "Quality": "Ultra",
+              "Id": 633,
+              "Name": " Cusco_AO_Out",
+              "Position": {
+                "$id": "450",
+                "X": 27034.22,
+                "Y": 25670.014
+              },
+              "SaveDefinition": {
+                "$id": "451",
+                "Node": 633,
+                "Filename": " Cusco_AO_Out",
+                "Format": "PNG16",
+                "IsEnabled": true,
+                "DisabledInProfiles": {
+                  "$id": "452",
+                  "$values": []
+                }
+              },
+              "Ports": {
                 "$id": "453",
+                "$values": [
+                  {
+                    "$id": "454",
+                    "Name": "In",
+                    "Type": "PrimaryIn, Required",
+                    "Record": {
+                      "$id": "455",
+                      "From": 675,
+                      "To": 633,
+                      "FromPort": "Out",
+                      "ToPort": "In",
+                      "IsValid": true
+                    },
+                    "IsExporting": true,
+                    "Parent": {
+                      "$ref": "449"
+                    }
+                  },
+                  {
+                    "$id": "456",
+                    "Name": "Out",
+                    "Type": "PrimaryOut",
+                    "IsExporting": true,
+                    "Parent": {
+                      "$ref": "449"
+                    }
+                  }
+                ]
+              },
+              "Modifiers": {
+                "$id": "457",
+                "$values": []
+              }
+            },
+            "295": {
+              "$id": "458",
+              "$type": "QuadSpinner.Gaea.Nodes.Combine, Gaea.Nodes",
+              "PortCount": 2,
+              "Ratio": 1.0,
+              "Mode": "Subtract",
+              "Id": 295,
+              "Name": "Cusco_Riverbank_Out",
+              "NodeSize": "Small",
+              "Position": {
+                "$id": "459",
+                "X": 27117.22,
+                "Y": 26835.527
+              },
+              "RenderIntentOverride": "Color",
+              "SaveDefinition": {
+                "$id": "460",
+                "Node": 295,
+                "Filename": "Cusco_Riverbank_Out",
+                "Format": "PNG16",
+                "IsEnabled": true,
+                "DisabledInProfiles": {
+                  "$id": "461",
+                  "$values": []
+                }
+              },
+              "Ports": {
+                "$id": "462",
+                "$values": [
+                  {
+                    "$id": "463",
+                    "Name": "In",
+                    "Type": "PrimaryIn, Required",
+                    "Record": {
+                      "$id": "464",
+                      "From": 732,
+                      "To": 295,
+                      "FromPort": "Out",
+                      "ToPort": "In",
+                      "IsValid": true
+                    },
+                    "IsExporting": true,
+                    "Parent": {
+                      "$ref": "458"
+                    }
+                  },
+                  {
+                    "$id": "465",
+                    "Name": "Out",
+                    "Type": "PrimaryOut",
+                    "IsExporting": true,
+                    "Parent": {
+                      "$ref": "458"
+                    }
+                  },
+                  {
+                    "$id": "466",
+                    "Name": "Input2",
+                    "Type": "In",
+                    "Record": {
+                      "$id": "467",
+                      "From": 730,
+                      "To": 295,
+                      "FromPort": "Out",
+                      "ToPort": "Input2",
+                      "IsValid": true
+                    },
+                    "IsExporting": true,
+                    "Parent": {
+                      "$ref": "458"
+                    }
+                  },
+                  {
+                    "$id": "468",
+                    "Name": "Mask",
+                    "Type": "In",
+                    "IsExporting": true,
+                    "Parent": {
+                      "$ref": "458"
+                    }
+                  }
+                ]
+              },
+              "Modifiers": {
+                "$id": "469",
                 "$values": []
               }
             }
           },
           "Groups": {
-            "$id": "454"
+            "$id": "470"
           },
           "Notes": {
-            "$id": "455"
+            "$id": "471"
           },
           "GraphTabs": {
-            "$id": "456",
+            "$id": "472",
             "$values": [
               {
-                "$id": "457",
+                "$id": "473",
                 "Name": "Graph 1",
                 "Color": "Brass",
-                "ZoomFactor": 0.1250000000000001,
+                "ZoomFactor": 0.3149802624737186,
                 "ViewportLocation": {
-                  "$id": "458",
-                  "X": 21297.125,
-                  "Y": 23881.355
+                  "$id": "474",
+                  "X": 24316.668,
+                  "Y": 25990.459
                 }
               }
             ]
@@ -3155,27 +3283,27 @@
           "Height": 2500.0,
           "Ratio": 0.41666666,
           "Regions": {
-            "$id": "459",
+            "$id": "475",
             "$values": []
           }
         },
         "Automation": {
-          "$id": "460",
+          "$id": "476",
           "Bindings": {
-            "$id": "461",
+            "$id": "477",
             "$values": []
           },
           "Expressions": {
-            "$id": "462"
+            "$id": "478"
           },
           "Variables": {
-            "$id": "463"
+            "$id": "479"
           }
         },
         "BuildDefinition": {
-          "$id": "464",
+          "$id": "480",
           "Type": "Standard",
-          "Destination": "E:\\GitHub\\Tawantinsuyu\\Tawantinsuyu\\Twanstinsuyu\\Terrains\\01_Cusco\\Unity_Projects\\Unity_Export",
+          "Destination": "E:\\GitHub\\Inca - Empire of the Sun\\Inca - Empire of the Sun\\Terrains\\01_Cusco\\Unity_Projects\\Unity_Export",
           "Resolution": 8192,
           "BakeResolution": 2048,
           "TileResolution": 1024,
@@ -3190,23 +3318,23 @@
           "ColorSpace": "sRGB"
         },
         "State": {
-          "$id": "465",
+          "$id": "481",
           "BakeResolution": 2048,
-          "PreviewResolution": 512,
+          "PreviewResolution": 4096,
           "HDResolution": 4096,
-          "SelectedNode": 976,
+          "SelectedNode": 295,
           "NodeBookmarks": {
-            "$id": "466",
+            "$id": "482",
             "$values": []
           },
           "Viewport": {
-            "$id": "467",
+            "$id": "483",
             "CameraPosition": {
-              "$id": "468",
+              "$id": "484",
               "$values": []
             },
             "Camera": {
-              "$id": "469"
+              "$id": "485"
             },
             "RenderMode": "Realistic",
             "AmbientOcclusion": true,
@@ -3215,7 +3343,7 @@
           "UnderlayNode": 675
         },
         "BuildProfiles": {
-          "$id": "470"
+          "$id": "486"
         }
       }
     ]
@@ -3223,11 +3351,11 @@
   "Id": "ae05b62c",
   "Branch": 1,
   "Macros": {
-    "$id": "471",
+    "$id": "487",
     "$values": []
   },
   "Metadata": {
-    "$id": "472",
+    "$id": "488",
     "Name": "",
     "Description": "",
     "Version": "2.3.1.0",
@@ -3235,7 +3363,12 @@
     "Owner": "",
     "DateCreated": "2026-11-30 23:23:13Z",
     "DateLastBuilt": "2026-11-30 23:23:13Z",
-    "DateLastSaved": "2026-12-05 15:49:29Z",
-    "ModifiedVersion": "2.3.1.0"
+    "DateLastSaved": "2026-12-10 17:28:59Z",
+    "ModifiedVersion": "2.3.1.0",
+    "_LastFriendlyName": "MacroName",
+    "_LastAuthor": "YourName",
+    "_LastDescription": "Describe your macro here. It will show up in the Toolbox tooltip.",
+    "_LastURL": "https://quadspinner.com",
+    "_LastVersion": "1.0"
   }
 }

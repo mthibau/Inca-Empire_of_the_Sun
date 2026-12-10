@@ -1,0 +1,2 @@
+INCA - Empire of the Sun
+Cusco PBR provisional maps from supplied 2048 RGB color map. No additional flip. x0_y0 bottom left, x1_y0 bottom right, x0_y1 top left, x1_y1 top right. Normal: tangent-space approximate high-frequency luminance gradients, +Y convention. Mask RGBA: metallic 0, AO 255 (neutral), height 128 (neutral), smoothness estimated 0.10-0.20. Import normal as Normal map (Create from grayscale OFF), mask as Default, sRGB OFF, alpha from input, alpha is transparency OFF. No actual DEM or AO supplied.

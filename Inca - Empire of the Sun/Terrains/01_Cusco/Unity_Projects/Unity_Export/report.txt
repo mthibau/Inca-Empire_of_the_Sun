@@ -1,0 +1,48 @@
+
+──────────────────────────────────────────────────────────────────────────────────────────  GAEA BUILD SWARM  2.3.1.0 ──
+
+                                                                                                                        
+          Filename:  │ E:/…/Inca - Empire of the Sun/Terrains/01_Cusco/Gaea_Projects/01_Cusco_Biomes.terrain            
+    Build Location:  │ E:\GitHub\Inca - Empire of the Sun\Inca - Empire of the                                          
+                     │ Sun\Terrains\01_Cusco\Unity_Projects\Unity_Export                                                
+        Build Type:  │ Standard                                                                                         
+  Build Resolution:  │ 8192 × 8192                                                                                      
+     Build Profile:  │ None / Last Saved Settings                                                                       
+             Nodes:  │ 56 to build                                                                                      
+                     │ 02 to export                                                                                     
+                                                                                                                        
+
+──────────────────────────────────────────────────────────────────────────────────────────  GAEA BUILD SWARM  2.3.1.0 ──
+
+                                                                                                                        
+          Filename:  │ E:/…/Inca - Empire of the Sun/Terrains/01_Cusco/Gaea_Projects/01_Cusco_Biomes.terrain            
+    Build Location:  │ E:\GitHub\Inca - Empire of the Sun\Inca - Empire of the                                          
+                     │ Sun\Terrains\01_Cusco\Unity_Projects\Unity_Export                                                
+        Build Type:  │ Standard                                                                                         
+  Build Resolution:  │ 8192 × 8192                                                                                      
+     Build Profile:  │ None / Last Saved Settings                                                                       
+             Nodes:  │ 56 to build                                                                                      
+                     │ 02 to export                                                                                     
+                                                                                                                        
+
+──────────────────────────────────────────────────────────────────────────────────────────────────────── Build Report ──
+
+              Build Results                                     Statistics                     
+                                                                                               
+          Result: │ Success                                 File │ 0:00:01.097                 
+      Resolution: │ 8192                                    Blur │ 0:00:00.465                 
+      Node Count: │ 56                                      File │ 0:00:00.948                 
+      Start Time: │ 12/10/2026 17:29:01                   Dilate │ 0:00:00.83                  
+        End Time: │ 12/10/2026 17:33:44                     Blur │ 0:00:00.423                 
+        Duration: │ 00:04:42.9449534                    Erosion2 │ 0:00:40.821                 
+  Non-Build Time: │ 00:00:13.3339533                        Blur │ 0:00:00.493                 
+                                                            File │ 0:00:03.747                 
+                                                          Dilate │ 0:00:00.808                 
+                                              05_Cusco_WaterMask │ 0:00:00.444                 
+                                                    Cusco_AO_Out │ 0:03:38.68                  
+                                             Cusco_Riverbank_Out │ 0:00:00.723                 
+                                                                 │                             
+                                                         Fastest │ File @ 0:00:00              
+                                                         Slowest │  Cusco_AO_Out @ 0:03:38.68  
+                                                                                               
+                                                  * nodes that took <100ms are excluded.       
