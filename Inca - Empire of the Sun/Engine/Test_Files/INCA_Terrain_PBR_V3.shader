@@ -1,32 +1,182 @@
-Shader "INCA/Terrain PBR V2"
+Shader "INCA/Terrain PBR V3"
 {
     Properties
     {
+        [Header(INCA V6 Global Biome Masks)]
         _INCAQuechuaMask("Quechua Mask", 2D) = "black" {}
         _INCASuniMask("Suni Mask", 2D) = "black" {}
         _INCAPunaMask("Puna Mask", 2D) = "black" {}
+        _INCAJancaMask("Janca Mask", 2D) = "black" {}
+        _INCAYungaMask("Yunga Mask", 2D) = "black" {}
+        _INCARupaRupaMask("Rupa Rupa Mask", 2D) = "black" {}
+        _INCAChalaMask("Chala Mask", 2D) = "black" {}
+        _INCAOmaguaMask("Omagua Mask", 2D) = "black" {}
         _INCAMapOrigin("Map Origin XZ", Vector) = (0,0,0,0)
         _INCAMapSize("Map Size XZ", Vector) = (6000,6000,0,0)
         _INCAFlipX("Mask Flip X", Range(0,1)) = 0
         _INCAFlipZ("Mask Flip Z", Range(0,1)) = 0
         _INCAColor("PBR Color Influence", Range(0,1)) = 0.2
         _INCADetail("Micro Detail Strength", Range(0,1)) = 0.65
-        _INCANormal("PBR Normal Strength", Range(0,2)) = 0.8
+        _INCANormal("PBR Normal Strength", Range(0,2)) = 1
         _INCAMacroNormal("Gaea Normal Strength", Range(0,1)) = 0.25
         _INCAAO("AO Strength", Range(0,1)) = 0.35
         _INCAFade("Detail Fade Distance (m)", Float) = 300
-        _INCAQuechuaDiffuse("Quechua Diffuse", 2D) = "gray" {}
-        _INCAQuechuaNormal("Quechua Normal", 2D) = "bump" {}
-        _INCAQuechuaRoughness("Quechua Roughness", 2D) = "white" {}
-        _INCAQuechuaSize("Quechua Repeat Size (m)", Float) = 5
-        _INCASuniDiffuse("Suni Diffuse", 2D) = "gray" {}
-        _INCASuniNormal("Suni Normal", 2D) = "bump" {}
-        _INCASuniRoughness("Suni Roughness", 2D) = "white" {}
-        _INCASuniSize("Suni Repeat Size (m)", Float) = 5
-        _INCAPunaDiffuse("Puna Diffuse", 2D) = "gray" {}
-        _INCAPunaNormal("Puna Normal", 2D) = "bump" {}
-        _INCAPunaRoughness("Puna Roughness", 2D) = "white" {}
-        _INCAPunaSize("Puna Repeat Size (m)", Float) = 5
+        [Header(Biome Transitions)]
+        _INCABiomeBlend("Biome Blend Width (m)", Range(0,150)) = 30
+        _INCAEdgeVariation("Biome Edge Variation (m)", Range(0,50)) = 10
+        _INCAEdgeSize("Biome Variation Size (m)", Float) = 85
+        [Header(Anti Tiling)]
+        _INCAAntiTiling("Anti Tiling Strength", Range(0,1)) = 0.85
+        _INCAPatchSize("Variation Patch Size (m)", Float) = 18
+        _INCASecondaryScale("Secondary Texture Scale", Range(1,3)) = 1.63
+        [Header(Continuous Material Distribution)]
+        [HideInInspector] _INCAMaterialPatch("Material Patch Size (m)", Range(5,200)) = 45
+        [HideInInspector] _INCAMaterialBlend("Material Blend Width (m)", Range(0.1,30)) = 7
+        [HideInInspector] _INCAMaterialWarp("Material Edge Variation (m)", Range(0,25)) = 4
+        _INCAV6VariationSize("Material Variation Size (m)", Range(2,100)) = 14
+        _INCAV6VariationAmount("Material Variation Amount", Range(0,0.95)) = 0.75
+        _INCAV6VariationWarp("Material Variation Warp (m)", Range(0,10)) = 2.5
+        _INCAV6Luminance("PBR Luminance Detail", Range(0,1)) = 0.65
+        [Enum(Off,0,Biomes,1,Materials,2)] _INCAPreview("Distribution Preview", Float) = 0
+        [Header(Quechua Material Percentages)]
+        _INCAQLeafy("Leafy Grass (%)", Range(0,100)) = 45
+        _INCAQSparse("Sparse Grass (%)", Range(0,100)) = 25
+        _INCAQAerial("Aerial Rocks 02 (%)", Range(0,100)) = 15
+        _INCAQRocky("Rocky Terrain 02 (%)", Range(0,100)) = 5
+        _INCAQDry("Dry Ground 01 (%)", Range(0,100)) = 10
+        _INCAQDryRocks("Dry Ground Rocks (%)", Range(0,100)) = 0
+        _INCAQGroundRocks("Rocks Ground 01 (%)", Range(0,100)) = 0
+        [Header(Suni Material Percentages)]
+        _INCASLeafy("Leafy Grass (%)", Range(0,100)) = 0
+        _INCASSparse("Sparse Grass (%)", Range(0,100)) = 35
+        _INCASAerial("Aerial Rocks 02 (%)", Range(0,100)) = 25
+        _INCASRocky("Rocky Terrain 02 (%)", Range(0,100)) = 15
+        _INCASDry("Dry Ground 01 (%)", Range(0,100)) = 5
+        _INCASDryRocks("Dry Ground Rocks (%)", Range(0,100)) = 20
+        _INCASGroundRocks("Rocks Ground 01 (%)", Range(0,100)) = 0
+        [Header(Puna Material Percentages)]
+        _INCAPLeafy("Leafy Grass (%)", Range(0,100)) = 0
+        _INCAPSparse("Sparse Grass (%)", Range(0,100)) = 35
+        _INCAPAerial("Aerial Rocks 02 (%)", Range(0,100)) = 0
+        _INCAPRocky("Rocky Terrain 02 (%)", Range(0,100)) = 15
+        _INCAPDry("Dry Ground 01 (%)", Range(0,100)) = 5
+        _INCAPDryRocks("Dry Ground Rocks (%)", Range(0,100)) = 25
+        _INCAPGroundRocks("Rocks Ground 01 (%)", Range(0,100)) = 20
+        [Header(Leafy Grass)]
+        [NoScaleOffset] _INCAQuechuaDiffuse("Leafy Grass Diffuse", 2D) = "gray" {}
+        [Normal][NoScaleOffset] _INCAQuechuaNormal("Leafy Grass Normal", 2D) = "bump" {}
+        [NoScaleOffset] _INCAQuechuaRoughness("Leafy Grass Roughness", 2D) = "white" {}
+        _INCAQuechuaSize("Leafy Grass Repeat Size (m)", Float) = 2
+        _INCAQuechuaNormalStrength("Leafy Grass Normal Strength", Range(0,2)) = 0.7
+        [Header(Sparse Grass)]
+        [NoScaleOffset] _INCASuniDiffuse("Sparse Grass Diffuse", 2D) = "gray" {}
+        [Normal][NoScaleOffset] _INCASuniNormal("Sparse Grass Normal", 2D) = "bump" {}
+        [NoScaleOffset] _INCASuniRoughness("Sparse Grass Roughness", 2D) = "white" {}
+        _INCASuniSize("Sparse Grass Repeat Size (m)", Float) = 3
+        _INCASuniNormalStrength("Sparse Grass Normal Strength", Range(0,2)) = 0.8
+        [Header(Aerial Rocks 02)]
+        [NoScaleOffset] _INCAAerialRocksDiffuse("Aerial Rocks 02 Diffuse", 2D) = "gray" {}
+        [Normal][NoScaleOffset] _INCAAerialRocksNormal("Aerial Rocks 02 Normal", 2D) = "bump" {}
+        [NoScaleOffset] _INCAAerialRocksRoughness("Aerial Rocks 02 Roughness", 2D) = "white" {}
+        _INCAAerialRocksSize("Aerial Rocks 02 Repeat Size (m)", Float) = 5
+        _INCAAerialRocksNormalStrength("Aerial Rocks 02 Normal Strength", Range(0,2)) = 1
+        [Header(Rocky Terrain 02)]
+        [NoScaleOffset] _INCARockyTerrainDiffuse("Rocky Terrain 02 Diffuse", 2D) = "gray" {}
+        [Normal][NoScaleOffset] _INCARockyTerrainNormal("Rocky Terrain 02 Normal", 2D) = "bump" {}
+        [NoScaleOffset] _INCARockyTerrainRoughness("Rocky Terrain 02 Roughness", 2D) = "white" {}
+        _INCARockyTerrainSize("Rocky Terrain 02 Repeat Size (m)", Float) = 6
+        _INCARockyTerrainNormalStrength("Rocky Terrain 02 Normal Strength", Range(0,2)) = 1
+        [Header(Dry Ground 01)]
+        [NoScaleOffset] _INCADryGroundDiffuse("Dry Ground 01 Diffuse", 2D) = "gray" {}
+        [Normal][NoScaleOffset] _INCADryGroundNormal("Dry Ground 01 Normal", 2D) = "bump" {}
+        [NoScaleOffset] _INCADryGroundRoughness("Dry Ground 01 Roughness", 2D) = "white" {}
+        _INCADryGroundSize("Dry Ground 01 Repeat Size (m)", Float) = 2
+        _INCADryGroundNormalStrength("Dry Ground 01 Normal Strength", Range(0,2)) = 0.5
+        [Header(Dry Ground Rocks)]
+        [NoScaleOffset] _INCAPunaDiffuse("Dry Ground Rocks Diffuse", 2D) = "gray" {}
+        [Normal][NoScaleOffset] _INCAPunaNormal("Dry Ground Rocks Normal", 2D) = "bump" {}
+        [NoScaleOffset] _INCAPunaRoughness("Dry Ground Rocks Roughness", 2D) = "white" {}
+        _INCAPunaSize("Dry Ground Rocks Repeat Size (m)", Float) = 3
+        _INCAPunaNormalStrength("Dry Ground Rocks Normal Strength", Range(0,2)) = 0.8
+        [Header(Rocks Ground 01)]
+        [NoScaleOffset] _INCARocksGroundDiffuse("Rocks Ground 01 Diffuse", 2D) = "gray" {}
+        [Normal][NoScaleOffset] _INCARocksGroundNormal("Rocks Ground 01 Normal", 2D) = "bump" {}
+        [NoScaleOffset] _INCARocksGroundRoughness("Rocks Ground 01 Roughness", 2D) = "white" {}
+        _INCARocksGroundSize("Rocks Ground 01 Repeat Size (m)", Float) = 3
+        _INCARocksGroundNormalStrength("Rocks Ground 01 Normal Strength", Range(0,2)) = 1
+
+        [Header(Janca Material Percentages)]
+        _INCAJRocky("Rocky Terrain 02 (%)", Range(0,100)) = 20
+        _INCAJRockyBase("Rocky Terrain (%)", Range(0,100)) = 25
+        _INCAJRockGround02("Rock Ground 02 (%)", Range(0,100)) = 15
+        _INCAJSnow("Snow 01 (%)", Range(0,100)) = 40
+        [Header(Yunga Material Percentages)]
+        _INCAYSparse("Sparse Grass (%)", Range(0,100)) = 10
+        _INCAYAerial("Aerial Rocks 02 (%)", Range(0,100)) = 20
+        _INCAYDryRocks("Dry Ground Rocks (%)", Range(0,100)) = 35
+        _INCAYRedMud("Red Mud Stones (%)", Range(0,100)) = 35
+        [Header(Rupa Rupa Material Percentages)]
+        _INCARMudForest("Mud Forest (%)", Range(0,100)) = 25
+        _INCARLeaves03("Forest Leaves 03 (%)", Range(0,100)) = 35
+        _INCARLeaves04("Forest Leaves 04 (%)", Range(0,100)) = 25
+        _INCARDryLeaves("Dry Decay Leaves (%)", Range(0,100)) = 15
+        [Header(Chala Material Percentages)]
+        _INCACDry("Dry Ground 01 (%)", Range(0,100)) = 55
+        _INCACDryRocks("Dry Ground Rocks (%)", Range(0,100)) = 30
+        _INCACRockGround02("Rock Ground 02 (%)", Range(0,100)) = 15
+        [Header(Omagua Material Percentages)]
+        _INCAOMudForest("Mud Forest (%)", Range(0,100)) = 45
+        _INCAOLeaves03("Forest Leaves 03 (%)", Range(0,100)) = 15
+        _INCAOLeaves04("Forest Leaves 04 (%)", Range(0,100)) = 30
+        _INCAODryLeaves("Dry Decay Leaves (%)", Range(0,100)) = 10
+        [Header(Rocky Terrain)]
+        [NoScaleOffset] _INCARockyTerrainBaseDiffuse("Rocky Terrain Diffuse", 2D) = "gray" {}
+        [Normal][NoScaleOffset] _INCARockyTerrainBaseNormal("Rocky Terrain Normal", 2D) = "bump" {}
+        [NoScaleOffset] _INCARockyTerrainBaseRoughness("Rocky Terrain Roughness", 2D) = "white" {}
+        _INCARockyTerrainBaseSize("Rocky Terrain Repeat Size (m)", Float) = 7
+        _INCARockyTerrainBaseNormalStrength("Rocky Terrain Normal Strength", Range(0,2)) = 1
+        [Header(Rock Ground 02)]
+        [NoScaleOffset] _INCARockGround02Diffuse("Rock Ground 02 Diffuse", 2D) = "gray" {}
+        [Normal][NoScaleOffset] _INCARockGround02Normal("Rock Ground 02 Normal", 2D) = "bump" {}
+        [NoScaleOffset] _INCARockGround02Roughness("Rock Ground 02 Roughness", 2D) = "white" {}
+        _INCARockGround02Size("Rock Ground 02 Repeat Size (m)", Float) = 4
+        _INCARockGround02NormalStrength("Rock Ground 02 Normal Strength", Range(0,2)) = 1
+        [Header(Snow 01)]
+        [NoScaleOffset] _INCASnowDiffuse("Snow 01 Diffuse", 2D) = "gray" {}
+        [Normal][NoScaleOffset] _INCASnowNormal("Snow 01 Normal", 2D) = "bump" {}
+        [NoScaleOffset] _INCASnowRoughness("Snow 01 Roughness", 2D) = "white" {}
+        _INCASnowSize("Snow 01 Repeat Size (m)", Float) = 4
+        _INCASnowNormalStrength("Snow 01 Normal Strength", Range(0,2)) = 0.65
+        [Header(Red Mud Stones)]
+        [NoScaleOffset] _INCARedMudDiffuse("Red Mud Stones Diffuse", 2D) = "gray" {}
+        [Normal][NoScaleOffset] _INCARedMudNormal("Red Mud Stones Normal", 2D) = "bump" {}
+        [NoScaleOffset] _INCARedMudRoughness("Red Mud Stones Roughness", 2D) = "white" {}
+        _INCARedMudSize("Red Mud Stones Repeat Size (m)", Float) = 3
+        _INCARedMudNormalStrength("Red Mud Stones Normal Strength", Range(0,2)) = 0.85
+        [Header(Mud Forest)]
+        [NoScaleOffset] _INCAMudForestDiffuse("Mud Forest Diffuse", 2D) = "gray" {}
+        [Normal][NoScaleOffset] _INCAMudForestNormal("Mud Forest Normal", 2D) = "bump" {}
+        [NoScaleOffset] _INCAMudForestRoughness("Mud Forest Roughness", 2D) = "white" {}
+        _INCAMudForestSize("Mud Forest Repeat Size (m)", Float) = 2.5
+        _INCAMudForestNormalStrength("Mud Forest Normal Strength", Range(0,2)) = 0.7
+        [Header(Forest Leaves 03)]
+        [NoScaleOffset] _INCAForestLeaves03Diffuse("Forest Leaves 03 Diffuse", 2D) = "gray" {}
+        [Normal][NoScaleOffset] _INCAForestLeaves03Normal("Forest Leaves 03 Normal", 2D) = "bump" {}
+        [NoScaleOffset] _INCAForestLeaves03Roughness("Forest Leaves 03 Roughness", 2D) = "white" {}
+        _INCAForestLeaves03Size("Forest Leaves 03 Repeat Size (m)", Float) = 2
+        _INCAForestLeaves03NormalStrength("Forest Leaves 03 Normal Strength", Range(0,2)) = 0.65
+        [Header(Forest Leaves 04)]
+        [NoScaleOffset] _INCAForestLeaves04Diffuse("Forest Leaves 04 Diffuse", 2D) = "gray" {}
+        [Normal][NoScaleOffset] _INCAForestLeaves04Normal("Forest Leaves 04 Normal", 2D) = "bump" {}
+        [NoScaleOffset] _INCAForestLeaves04Roughness("Forest Leaves 04 Roughness", 2D) = "white" {}
+        _INCAForestLeaves04Size("Forest Leaves 04 Repeat Size (m)", Float) = 2
+        _INCAForestLeaves04NormalStrength("Forest Leaves 04 Normal Strength", Range(0,2)) = 0.65
+        [Header(Dry Decay Leaves)]
+        [NoScaleOffset] _INCADryDecayLeavesDiffuse("Dry Decay Leaves Diffuse", 2D) = "gray" {}
+        [Normal][NoScaleOffset] _INCADryDecayLeavesNormal("Dry Decay Leaves Normal", 2D) = "bump" {}
+        [NoScaleOffset] _INCADryDecayLeavesRoughness("Dry Decay Leaves Roughness", 2D) = "white" {}
+        _INCADryDecayLeavesSize("Dry Decay Leaves Repeat Size (m)", Float) = 2
+        _INCADryDecayLeavesNormalStrength("Dry Decay Leaves Normal Strength", Range(0,2)) = 0.65
 
         [HideInInspector] [ToggleUI] _EnableHeightBlend("EnableHeightBlend", Float) = 0.0
         _HeightTransition("Height Transition", Range(0, 1.0)) = 0.0
@@ -81,7 +231,7 @@ Shader "INCA/Terrain PBR V2"
             Name "ForwardLit"
             Tags { "LightMode" = "UniversalForward" }
             HLSLPROGRAM
-            #pragma target 3.0
+            #pragma target 4.5
 
             #pragma vertex SplatmapVert
             #pragma fragment SplatmapFragment
@@ -137,8 +287,9 @@ Shader "INCA/Terrain PBR V2"
             #define SKIP_SHADOWS_LIGHT_INDEX_CHECK 1
             #endif
 
-            #include "INCA_TerrainLitInput.hlsl"
-            #include "INCA_TerrainLitPasses.hlsl"
+            #define INCA_PBR_V3_SURFACE 1
+            #include "INCA_TerrainLitInput_V3.hlsl"
+            #include "INCA_TerrainLitPasses_V3.hlsl"
             ENDHLSL
         }
 
@@ -165,8 +316,8 @@ Shader "INCA/Terrain PBR V2"
             // This is used during shadow map generation to differentiate between directional and punctual light shadows, as they use different formulas to apply Normal Bias
             #pragma multi_compile_vertex _ _CASTING_PUNCTUAL_LIGHT_SHADOW
 
-            #include "INCA_TerrainLitInput.hlsl"
-            #include "INCA_TerrainLitPasses.hlsl"
+            #include "INCA_TerrainLitInput_V3.hlsl"
+            #include "INCA_TerrainLitPasses_V3.hlsl"
             ENDHLSL
         }
 
@@ -229,8 +380,9 @@ Shader "INCA/Terrain PBR V2"
             #define SKIP_SHADOWS_LIGHT_INDEX_CHECK 1
             #endif
 
-            #include "INCA_TerrainLitInput.hlsl"
-            #include "INCA_TerrainLitPasses.hlsl"
+            #define INCA_PBR_V3_SURFACE 1
+            #include "INCA_TerrainLitInput_V3.hlsl"
+            #include "INCA_TerrainLitPasses_V3.hlsl"
             #include_with_pragmas "Packages/com.unity.render-pipelines.universal/ShaderLibrary/GBufferOutputFormat.hlsl"
             ENDHLSL
         }
@@ -252,8 +404,8 @@ Shader "INCA/Terrain PBR V2"
             #pragma multi_compile_instancing
             #pragma instancing_options assumeuniformscaling nomatrices nolightprobe nolightmap
 
-            #include "INCA_TerrainLitInput.hlsl"
-            #include "INCA_TerrainLitPasses.hlsl"
+            #include "INCA_TerrainLitInput_V3.hlsl"
+            #include "INCA_TerrainLitPasses_V3.hlsl"
             ENDHLSL
         }
 
@@ -278,7 +430,7 @@ Shader "INCA/Terrain PBR V2"
             #pragma multi_compile_instancing
             #pragma instancing_options assumeuniformscaling nomatrices nolightprobe nolightmap
 
-            #include "INCA_TerrainLitInput.hlsl"
+            #include "INCA_TerrainLitInput_V3.hlsl"
             #include "Packages/com.unity.render-pipelines.universal/Shaders/Terrain/TerrainLitDepthNormalsPass.hlsl"
             ENDHLSL
         }
@@ -298,8 +450,8 @@ Shader "INCA/Terrain PBR V2"
             #pragma instancing_options assumeuniformscaling nomatrices nolightprobe nolightmap
 
             #define SCENESELECTIONPASS
-            #include "INCA_TerrainLitInput.hlsl"
-            #include "INCA_TerrainLitPasses.hlsl"
+            #include "INCA_TerrainLitInput_V3.hlsl"
+            #include "INCA_TerrainLitPasses_V3.hlsl"
             ENDHLSL
         }
 
@@ -321,7 +473,7 @@ Shader "INCA/Terrain PBR V2"
             #define _METALLICSPECGLOSSMAP 1
             #define _SMOOTHNESS_TEXTURE_ALBEDO_CHANNEL_A 1
 
-            #include "INCA_TerrainLitInput.hlsl"
+            #include "INCA_TerrainLitInput_V3.hlsl"
             #include "Packages/com.unity.render-pipelines.universal/Shaders/Terrain/TerrainLitMetaPass.hlsl"
 
             ENDHLSL

@@ -1,0 +1,110 @@
+INCA — Terrain PBR V6B — recuperação de Roughness
+Base: V6 Diagnóstico A que funcionou (Unity 6.6, URP 17.6.0, DX12).
+
+O QUE MUDA
+Somente o acesso aos oito mapas de roughness removidos no diagnóstico A.
+Foram adicionadas duas texturas RGBA, sem keywords novas, sem C# e sem
+mudanças nos passes ou na lógica de cor/distribuição.
+Contagem de propriedades de textura explícitas: 60 -> 62 (V6 original 68).
+Unity contou 67 na versão original; é razoável esperar 61 para V6B, mas
+somente o Editor confirmará a contagem efetiva e a estabilidade.
+Os sete materiais originais de Cusco continuam com os próprios mapas
+de Roughness. As oito novas rugosidades são lidas em canais independentes,
+cada uma com seu próprio UV e escala, não uma média dos quatro materiais.
+As oito máscaras continuam independentes.
+
+INSTALAÇÃO — primeiro teste sem ativar os novos mapas
+1. Saia do Play Mode. Confirme/salve os valores aprovados no material:
+   PBR Color Influence 0.9, Micro Detail Strength 1, PBR Normal Strength 1,
+   Gaea Normal Strength 0.7, AO Strength 0.8, Detail Fade Distance 400 m,
+   Biome Blend Width 30 m, Edge Variation 10 m, Biome Variation Size 85 m.
+   Não modifique outros valores que você já ajustou.
+2. Salve a cena. Faça commit/cópia da configuração estável do Diagnóstico A.
+3. Feche Unity. Substitua APENAS os três .shader/.hlsl em sua pasta atual
+   Assets/13_PBR_Textures/Terrain_PBR. Preserve os .meta originais.
+4. Abra Unity, aguarde a importação e limpe o Console uma vez.
+   O shader mantém o nome INCA/Terrain PBR V3.
+5. O Inspector mostra a seção Packed Roughness Maps V6B.
+   Ambos os Influence ficam em 0 por padrão; todos os Roughness Offset = 0.
+   A rugosidade dos oito conjuntos adicionais continua sendo 0.85 e o
+   resultado em Cusco deve permanecer equivalente ao Diagnóstico A.
+6. Verifique Scene antes de Play Mode. Se houver erros recorrentes, não
+   continue. Feche Unity e restaure os três arquivos do Diagnóstico A.
+
+GERAR OS DOIS PNGs (fora de Assets)
+Abra INCA_Roughness_Packer.html em Chrome/Edge. Não precisa de serviço
+externo, C# nem plugins. Selecione os arquivos Roughness originais:
+Grupo A:
+ R - Rocky Terrain
+ G - Rock Ground 02
+ B - Snow 01
+ A - Red Mud Stones
+Grupo B:
+ R - Mud Forest
+ G - Forest Leaves 03
+ B - Forest Leaves 04
+ A - Dry Decay Leaves
+O utilitário aceita imagens opacas PNG/JPG/WebP em até 4096x4096.
+Use dimensões idênticas dentro de cada grupo. Não envie mapas Diffuse,
+Normal, Displacement ou Smoothness. Campos vazios recebem 217/255
+(aprox. 0.85). Selecione o grupo, gere e clique em Salvar PNG.
+O app preserva os 4 canais independentes inclusive alfa; o código de
+empacotamento/PNG foi testado com Node e imagens sintéticas (leitura
+de bitmap simulada), mas o teste de UI no navegador não foi possível
+neste ambiente por falta do executável Chromium.
+
+IMPORTAÇÃO UNITY
+Coloque apenas INCA_Roughness_A.png e INCA_Roughness_B.png em Assets,
+junto às texturas PBR. Selecione ambos e configure:
+ Texture Type: Default
+ sRGB (Color Texture): OFF
+ Alpha Source: Input Texture Alpha
+ Alpha Is Transparency: OFF
+ Wrap Mode: Repeat
+ Filter Mode: Trilinear
+ Generate Mip Maps: ON
+ Preserve Coverage: OFF (se existir)
+ Max Size: 4096 para fontes 4K
+ Compression: None (primeiro teste; BC7 pode ser avaliado depois)
+Apply. Esses são dados de material, não uma imagem visual.
+Alfa deve ser mantido como dado mesmo se o PNG parecer parcialmente
+transparente no visualizador.
+No material, atribua os PNGs aos campos Packed Roughness A/B (RGBA).
+Aumente cada Influence de 0 para 1 somente se o grupo estiver preenchido.
+O Roughness Offset de cada material permite ajuste independente:
+positivo = mais rugoso; negativo = mais polido, zero = valor original
+do mapa. Com Influence 0, ajusta a constante 0.85.
+Os sete materiais originais continuam com seus mapas antigos.
+Esta parte da atualização não precisa de alteração dos biomas de Cusco.
+
+DIAGNÓSTICO DA DIVISA (independente do roughness)
+Antes ou após V6B, salve os valores aprovados e não os sobrescreva.
+Verifique em Edit Mode os quatro terrains:
+  Cusco_X0_Z0, Cusco_X1_Z0, Cusco_X0_Z1, Cusco_X1_Z1.
+  Mesmo asset de material, Grouping ID = 0 (se todo Cusco estiver nesse
+  grupo), Auto Connect ligado, configurações Draw Instanced, altura, escala
+  e Base Map Dist. consistentes. Cada Terrain Layer original permanece.
+  Use Reconnect se necessário (não use ferramentas de pintura/altura).
+Compare o mesmo enquadramento no Game:
+  1) Distribution Preview = Biomes e depois Materials. Faça captura.
+  2) Volte para Off. Micro Detail Strength = 0. Faça captura.
+  3) Mantendo detail 0, teste Gaea Normal Strength = 0. Faça captura.
+  4) Mantendo detail 0 e Gaea Normal 0, AO Strength = 0. Faça captura.
+  Restaure os valores 1 / 0.7 / 0.8 aprovados e Preview Off.
+Se a linha desaparecer em (2), investigue PBR/material, basemap/fade.
+Se desaparecer em (3), investigue normais Gaea/iluminação.
+Se desaparecer em (4), investigue mapas AO.
+Se persistir em todos os testes com materiais iguais, investigue cores
+originais dos tiles, geometria/normais de malha e bordas de mipmap.
+Não use saturação global ou blur de todos os biomas para esconder a linha.
+Se for confirmada diferença entre cores macro de quadrante, a solução
+candidata é utilizar um mapa de cor Gaea global alinhado por world XZ,
+preservando heightmaps/geom e os canais de detalhe. Isso é uma etapa
+separada e depende do diagnóstico. V6B não elimina automaticamente a linha.
+
+VALIDAÇÃO LOCAL
+Contagem estática, invariância de passes, expansão de 15 macros por cpp
+e PNG RGBA com valores exatos inclusive alfa zero verificados.
+Não tivemos Unity nem compilador DX12 neste ambiente. O primeiro teste
+preserva os valores do Diagnóstico A mas não garante a estabilidade
+de todas as variantes da GPU. A rotina IncaV6Variation não foi alterada.

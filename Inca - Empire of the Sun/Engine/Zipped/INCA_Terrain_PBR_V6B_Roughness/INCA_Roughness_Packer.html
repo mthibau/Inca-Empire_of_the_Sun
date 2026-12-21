@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>INCA · Roughness Packer</title><style>
+:root{color-scheme:dark;font-family:system-ui,sans-serif;background:#171918;color:#e4e4db}body{max-width:960px;margin:42px auto;padding:0 24px}h1{font-size:30px;letter-spacing:-.7px;margin:0 0 8px;color:#dfc38c}p{line-height:1.55;color:#b9bdb5}section{border:1px solid #42483f;background:#222622;margin:24px 0;padding:24px;border-radius:12px}h2{font-size:19px;margin:0 0 18px}.field{display:grid;grid-template-columns:40px minmax(125px,1fr) 1.6fr;align-items:center;gap:12px;margin:14px 0}.channel{display:inline-grid;place-items:center;font-weight:700;border-radius:6px;width:32px;height:32px;color:white}.r{background:#a84f48}.g{background:#46794d}.b{background:#4c6ea6}.a{background:#72776e}input{width:100%;font-size:13px}button,a.download{border:0;border-radius:7px;padding:12px 17px;background:#d9b77b;color:#211b11;font-weight:700;font-size:14px;cursor:pointer;text-decoration:none;display:inline-block}button:disabled{opacity:.5;cursor:wait}a[hidden]{display:none}.actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:22px}.status{min-height:24px;color:#bfc7b5;font-size:14px;margin-top:12px}.status.error{color:#f4a49b}@media(max-width:600px){.field{grid-template-columns:32px 1fr}.field input{grid-column:2}section{padding:16px}}
+</style></head><body>
+<h1>INCA — Roughness Packer</h1>
+<p>Combine quatro mapas de rugosidade em um PNG RGBA, com os canais independentes. Selecione PNG ou JPG em escala de cinza, de dimensões idênticas dentro de cada grupo. Campos vazios recebem rugosidade 0,85. Nenhum arquivo sai do computador.</p>
+<main id="groups"></main>
+<p>Importe os PNGs na Unity como Default, sRGB desligado, Alpha Source: Input Texture Alpha, Alpha Is Transparency desligado, Repeat, Trilinear e Mip Maps. Para o primeiro teste, use Compression: None e Max Size suficiente para manter a resolução.</p>
+<script>
+'use strict';
+const configs=[
+ {id:'A',names:['Rocky Terrain','Rock Ground 02','Snow 01','Red Mud Stones']},
+ {id:'B',names:['Mud Forest','Forest Leaves 03','Forest Leaves 04','Dry Decay Leaves']}
+];
+const table=new Uint32Array(256);
+for(let i=0;i<256;i++){let x=i;for(let j=0;j<8;j++)x=(x>>>1)^((x&1)?0xedb88320:0);table[i]=x>>>0;}
+function u32(n){const b=new Uint8Array(4);new DataView(b.buffer).setUint32(0,n);return b;}
+function pngChunk(type,data){let crc=0xffffffff;const t=new TextEncoder().encode(type);for(const x of t)crc=table[(crc^x)&255]^(crc>>>8);for(const x of data)crc=table[(crc^x)&255]^(crc>>>8);return [u32(data.length),t,data,u32((crc^0xffffffff)>>>0)];}
+async function encodePNG(w,h,raw){
+ const ihdr=new Uint8Array(13);const v=new DataView(ihdr.buffer);v.setUint32(0,w);v.setUint32(4,h);ihdr[8]=8;ihdr[9]=6;
+ const stream=new Blob([raw]).stream().pipeThrough(new CompressionStream('deflate'));
+ const data=new Uint8Array(await new Response(stream).arrayBuffer());
+ return new Blob([new Uint8Array([137,80,78,71,13,10,26,10]),...pngChunk('IHDR',ihdr),...pngChunk('IDAT',data),...pngChunk('IEND',new Uint8Array(0))],{type:'image/png'});
+}
+async function pack(files,names,update){
+ if(!files.some(Boolean))throw new Error('Selecione pelo menos um mapa.');
+ let w=0,h=0,raw=null,stride=0;const canvas=document.createElement('canvas');
+ for(let c=0;c<4;c++){
+  if(!files[c])continue;
+  update('Lendo '+names[c]+'…');
+  let bmp=await createImageBitmap(files[c],{colorSpaceConversion:'none',premultiplyAlpha:'none'});
+  try{
+   if(!raw){
+    w=bmp.width;h=bmp.height;if(w>4096||h>4096)throw new Error('Use imagens de até 4096 × 4096 pixels neste utilitário.');
+    stride=w*4+1;raw=new Uint8Array(stride*h);
+    for(let y=0;y<h;y++)raw.fill(217,y*stride+1,(y+1)*stride);
+    canvas.width=w;canvas.height=h;
+   }
+   if(bmp.width!==w||bmp.height!==h)throw new Error(names[c]+': dimensões '+bmp.width+' × '+bmp.height+'; esperado '+w+' × '+h+'.');
+   const ctx=canvas.getContext('2d',{willReadFrequently:true});
+   ctx.clearRect(0,0,w,h);ctx.drawImage(bmp,0,0);
+   const src=ctx.getImageData(0,0,w,h).data;
+   for(let y=0;y<h;y++)for(let x=0;x<w;x++){
+    const off=(y*w+x)*4;
+    if(src[off+3]!==255)throw new Error(names[c]+': a imagem de entrada deve ser opaca.');
+    raw[y*stride+1+x*4+c]=src[off];
+   }
+  }finally{bmp.close();}
+ }
+ canvas.width=canvas.height=1;
+ update('Comprimindo PNG RGBA…');
+ const blob=await encodePNG(w,h,raw);
+ return {blob,w,h};
+}
+for(const g of configs){
+ const section=document.createElement('section');section.id='pack'+g.id;
+ const h=document.createElement('h2');h.textContent='Packed Roughness '+g.id;section.append(h);
+ const files=[];
+ for(let c=0;c<4;c++){
+  const row=document.createElement('div');row.className='field';const ch=document.createElement('span');ch.className='channel '+ 'rgba'[c];ch.textContent='RGBA'[c];
+  const input=document.createElement('input');input.type='file';input.accept='image/png,image/jpeg,image/webp';input.id=g.id+c;
+  const label=document.createElement('label');label.textContent=g.names[c];label.htmlFor=input.id;row.append(ch,label,input);section.append(row);files.push(input);
+ }
+ const actions=document.createElement('div');actions.className='actions';const btn=document.createElement('button');btn.textContent='Gerar pacote '+g.id;
+ const a=document.createElement('a');a.hidden=true;a.className='download';a.textContent='Salvar PNG '+g.id;a.download='INCA_Roughness_'+g.id+'.png';
+ const status=document.createElement('div');status.className='status';status.setAttribute('role','status');
+ let url=null;
+ function clear(){ if(url)URL.revokeObjectURL(url);url=null;a.hidden=true;status.textContent='';status.className='status';}
+ files.forEach(f=>f.addEventListener('change',clear));
+ btn.addEventListener('click',async()=>{
+  clear();btn.disabled=true;files.forEach(f=>f.disabled=true);
+  try{
+   const {blob,w,h}=await pack(files.map(f=>f.files[0]),g.names,msg=>status.textContent=msg);
+   url=URL.createObjectURL(blob);a.href=url;a.hidden=false;
+   status.textContent=w+' × '+h+' · '+(blob.size/1048576).toFixed(2)+' MB · pronto para salvar.';
+  }catch(err){status.className='status error';status.textContent='Erro: '+err.message;}
+  finally{ btn.disabled=false;files.forEach(f=>f.disabled=false); }
+ });
+ actions.append(btn,a);section.append(actions,status);document.getElementById('groups').append(section);
+}
+</script></body></html>
