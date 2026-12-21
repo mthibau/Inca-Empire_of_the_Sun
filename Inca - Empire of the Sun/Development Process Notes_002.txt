@@ -1,0 +1,28 @@
+1. Sistema de água — desenvolvimento suspenso
+
+Sistemas concluídos:
+
+Geometria dos rios por spline
+Adaptação automática às margens do terreno
+Correnteza direcional
+Ondulações e microdetalhes
+Refração e transparência
+Espuma das margens
+Espuma de contato com objetos
+Textura procedural da espuma
+
+Águas naturais — pendências:
+
+Turbulência
+Corredeiras
+Cachoeiras
+Lagos
+Oceanos
+
+Infraestrutura hidráulica — pendências:
+
+Água ascendente
+Água descendente
+Esgoto descendente
+
+Esses sistemas ficam suspensos, não cancelados.

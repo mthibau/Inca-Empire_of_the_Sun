@@ -26,7 +26,7 @@ RenderSettings:
   m_AmbientIntensity: 1
   m_AmbientMode: 0
   m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
-  m_SkyboxMaterial: {fileID: 10304, guid: 0000000000000000f000000000000000, type: 0}
+  m_SkyboxMaterial: {fileID: 2100000, guid: b8624df7485f39f4491ace830bf9d4c5, type: 2}
   m_HaloStrength: 0.5
   m_FlareStrength: 1
   m_FlareFadeSpeed: 3
@@ -119,6 +119,66 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &7613841
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7613843}
+  - component: {fileID: 7613842}
+  m_Layer: 0
+  m_Name: District_014
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &7613842
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7613841}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1d765fa6ecf33d47abaf643b2075e1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Inca_District
+  districtID: CUS_014
+  districtName: Qochapata
+  districtType: 1
+  biome: 3
+  prepared: 0
+  vertices:
+  - {x: 1524.8511, y: 1255.8359}
+  - {x: 1566.6877, y: 1422.1091}
+  - {x: 1662.977, y: 1516.6661}
+  - {x: 1759.1332, y: 1809.8367}
+  - {x: 2168.3357, y: 2212.417}
+  - {x: 2486.7527, y: 2251.6824}
+  - {x: 2702.441, y: 2069.9402}
+  - {x: 2525.8066, y: 1807.3755}
+  - {x: 2468.6558, y: 1541.2838}
+  - {x: 1988.5004, y: 1135.4138}
+--- !u!4 &7613843
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7613841}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3715.5686, y: 83.0899, z: 3951.2808}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &57910959
 GameObject:
   m_ObjectHideFlags: 0
@@ -229,6 +289,195 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -7144.7256, y: -0.00003, z: -6327.9756}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &69817141
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1837677005}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: c37c3ed54e38d0e4dbbb1726ce7b81d3, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 100.000015
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c37c3ed54e38d0e4dbbb1726ce7b81d3, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 100.000015
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c37c3ed54e38d0e4dbbb1726ce7b81d3, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 100.000015
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c37c3ed54e38d0e4dbbb1726ce7b81d3, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1138.31
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c37c3ed54e38d0e4dbbb1726ce7b81d3, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 62.37
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c37c3ed54e38d0e4dbbb1726ce7b81d3, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -244.53
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c37c3ed54e38d0e4dbbb1726ce7b81d3, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.5820744
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c37c3ed54e38d0e4dbbb1726ce7b81d3, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.5820745
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c37c3ed54e38d0e4dbbb1726ce7b81d3, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.4014839
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c37c3ed54e38d0e4dbbb1726ce7b81d3, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.4014839
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c37c3ed54e38d0e4dbbb1726ce7b81d3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c37c3ed54e38d0e4dbbb1726ce7b81d3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c37c3ed54e38d0e4dbbb1726ce7b81d3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 69.192
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: c37c3ed54e38d0e4dbbb1726ce7b81d3, type: 3}
+      propertyPath: m_Name
+      value: Casa_Terraco
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: c37c3ed54e38d0e4dbbb1726ce7b81d3, type: 3}
+--- !u!1 &70916570
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 70916572}
+  - component: {fileID: 70916571}
+  m_Layer: 0
+  m_Name: District_020
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &70916571
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 70916570}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1d765fa6ecf33d47abaf643b2075e1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Inca_District
+  districtID: CUS_020
+  districtName: Hanan Cusco
+  districtType: 1
+  biome: 2
+  prepared: 0
+  vertices:
+  - {x: 2254.8853, y: 2356.8196}
+  - {x: 2222.5254, y: 2392.2876}
+  - {x: 3351.4143, y: 3197.297}
+  - {x: 3718.4727, y: 2735.1758}
+  - {x: 3454.455, y: 2541.283}
+  - {x: 3177.6086, y: 2640.3413}
+  - {x: 2959.7668, y: 2478.0144}
+  - {x: 2691.0012, y: 2392.6428}
+  - {x: 2621.9543, y: 2523.3977}
+  - {x: 2419.8652, y: 2437.4812}
+--- !u!4 &70916572
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 70916570}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3715.5686, y: 83.0899, z: 3951.2808}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &112767952
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 112767954}
+  - component: {fileID: 112767953}
+  m_Layer: 0
+  m_Name: District_021
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &112767953
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 112767952}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1d765fa6ecf33d47abaf643b2075e1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Inca_District
+  districtID: CUS_021
+  districtName: Kallachaka
+  districtType: 1
+  biome: 3
+  prepared: 0
+  vertices:
+  - {x: 3619.8984, y: 2065.416}
+  - {x: 3405.346, y: 2461.0044}
+  - {x: 3187.7449, y: 2553.0513}
+  - {x: 3033.997, y: 2433.8088}
+  - {x: 2696.4167, y: 2346.055}
+  - {x: 2796.425, y: 2097.136}
+  - {x: 2566.778, y: 1765.5775}
+  - {x: 2527.6257, y: 1538.1393}
+  - {x: 3424.5327, y: 1291.0231}
+  - {x: 3707.2905, y: 1624.1082}
+--- !u!4 &112767954
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 112767952}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3715.5686, y: 83.0899, z: 3951.2808}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -347,7 +596,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &270665031
+--- !u!1 &215410503
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -355,135 +604,330 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 270665035}
-  - component: {fileID: 270665034}
-  - component: {fileID: 270665033}
-  - component: {fileID: 270665032}
+  - component: {fileID: 215410505}
+  - component: {fileID: 215410504}
   m_Layer: 0
-  m_Name: Waterfall Camera
+  m_Name: District_012
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &270665032
+--- !u!114 &215410504
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 270665031}
+  m_GameObject: {fileID: 215410503}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a79441f348de89743a2939f4d699eac1, type: 3}
+  m_Script: {fileID: 11500000, guid: a1d765fa6ecf33d47abaf643b2075e1f, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalCameraData
-  m_RenderShadows: 1
-  m_RequiresDepthTextureOption: 2
-  m_RequiresOpaqueTextureOption: 2
-  m_CameraType: 0
-  m_Cameras: []
-  m_RendererIndex: -1
-  m_VolumeLayerMask:
-    serializedVersion: 2
-    m_Bits: 1
-  m_VolumeTrigger: {fileID: 0}
-  m_VolumeFrameworkUpdateModeOption: 2
-  m_RenderPostProcessing: 0
-  m_Antialiasing: 0
-  m_AntialiasingQuality: 2
-  m_StopNaN: 0
-  m_Dithering: 0
-  m_ClearDepth: 1
-  m_AllowXRRendering: 1
-  m_AllowHDROutput: 1
-  m_UseScreenCoordOverride: 0
-  m_ScreenSizeOverride: {x: 0, y: 0, z: 0, w: 0}
-  m_ScreenCoordScaleBias: {x: 0, y: 0, z: 0, w: 0}
-  m_RequiresDepthTexture: 0
-  m_RequiresColorTexture: 0
-  m_TaaSettings:
-    m_Quality: 3
-    m_FrameInfluence: 0.1
-    m_JitterScale: 1
-    m_MipBias: 0
-    m_VarianceClampScale: 0.9
-    m_ContrastAdaptiveSharpening: 0
-  m_Version: 2
---- !u!81 &270665033
-AudioListener:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 270665031}
-  m_Enabled: 1
---- !u!20 &270665034
-Camera:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 270665031}
-  m_Enabled: 1
-  serializedVersion: 2
-  m_ClearFlags: 1
-  m_BackGroundColor: {r: 0.19215687, g: 0.3019608, b: 0.4745098, a: 0}
-  m_projectionMatrixMode: 1
-  m_GateFitMode: 2
-  m_FOVAxisMode: 0
-  m_Iso: 200
-  m_ShutterSpeed: 0.005
-  m_Aperture: 16
-  m_FocusDistance: 10
-  m_FocalLength: 20.78461
-  m_BladeCount: 5
-  m_Curvature: {x: 2, y: 11}
-  m_BarrelClipping: 0.25
-  m_Anamorphism: 0
-  m_SensorSize: {x: 36, y: 24}
-  m_LensShift: {x: 0, y: 0}
-  m_NormalizedViewPortRect:
-    serializedVersion: 2
-    x: 0
-    y: 0
-    width: 1
-    height: 1
-  near clip plane: 0.3
-  far clip plane: 1000
-  field of view: 60.000004
-  orthographic: 0
-  orthographic size: 5
-  m_Depth: 0
-  m_CullingMask:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_RenderingPath: -1
-  m_TargetTexture: {fileID: 0}
-  m_TargetDisplay: 0
-  m_TargetEye: 3
-  m_HDR: 1
-  m_AllowMSAA: 1
-  m_AllowDynamicResolution: 0
-  m_ForceIntoRT: 0
-  m_OcclusionCulling: 1
-  m_StereoConvergence: 10
-  m_StereoSeparation: 0.022
---- !u!4 &270665035
+  m_EditorClassIdentifier: Assembly-CSharp::Inca_District
+  districtID: CUS_012
+  districtName: Central Terrace Square
+  districtType: 1
+  biome: 2
+  prepared: 0
+  vertices:
+  - {x: 3695.9736, y: 4622.162}
+  - {x: 3504.6333, y: 4572.81}
+  - {x: 3550.2727, y: 4341.0063}
+  - {x: 3425.2139, y: 4383.132}
+  - {x: 3052.9404, y: 4453.336}
+  - {x: 2977.3354, y: 4460.4595}
+  - {x: 2924.096, y: 4585.7485}
+  - {x: 3254.2588, y: 4905.3228}
+  - {x: 3549.956, y: 4740.8853}
+  - {x: 3657.3315, y: 4731.7153}
+--- !u!4 &215410505
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 270665031}
+  m_GameObject: {fileID: 215410503}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.053106893, y: -0.78475714, z: 0.014507207, w: 0.6173537}
-  m_LocalPosition: {x: 769, y: 558, z: 5399}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3715.5686, y: 83.0899, z: 3951.2808}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 5.068, y: -103.784, z: -3.767}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &247640040
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 247640042}
+  - component: {fileID: 247640041}
+  m_Layer: 0
+  m_Name: District_013
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &247640041
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 247640040}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1d765fa6ecf33d47abaf643b2075e1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Inca_District
+  districtID: CUS_013
+  districtName: Machu Taukaray
+  districtType: 1
+  biome: 2
+  prepared: 0
+  vertices:
+  - {x: 4076.7075, y: 5230.9775}
+  - {x: 4297.0405, y: 4648.09}
+  - {x: 4450.733, y: 4570.1006}
+  - {x: 4683.4644, y: 4664.8135}
+  - {x: 4934.1274, y: 4721.5054}
+  - {x: 4878.4307, y: 5229.7803}
+  - {x: 4534.988, y: 5336.181}
+  - {x: 4424.8955, y: 5268.785}
+  - {x: 4321.5537, y: 5325.3936}
+  - {x: 4144.199, y: 5362.5264}
+--- !u!4 &247640042
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 247640040}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3715.5686, y: 83.0899, z: 3951.2808}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &252015585
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 252015587}
+  - component: {fileID: 252015586}
+  m_Layer: 0
+  m_Name: District_008
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &252015586
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 252015585}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1d765fa6ecf33d47abaf643b2075e1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Inca_District
+  districtID: CUS_008
+  districtName: Tambomachay
+  districtType: 1
+  biome: 4
+  prepared: 0
+  vertices:
+  - {x: 1818.0117, y: 294.63522}
+  - {x: 1886.4496, y: 427.4337}
+  - {x: 2067.2642, y: 417.85004}
+  - {x: 2140.623, y: 531.5754}
+  - {x: 2131.7676, y: 685.91736}
+  - {x: 2204.95, y: 792.5974}
+  - {x: 2465.7056, y: 684.9163}
+  - {x: 2590.64, y: 501.14215}
+  - {x: 2500.7332, y: 281.0307}
+  - {x: 2351.4185, y: 181.16061}
+--- !u!4 &252015587
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 252015585}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3715.5686, y: 83.0899, z: 3951.2808}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &274783285
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 274783286}
+  m_Layer: 0
+  m_Name: Inca_District_Connections
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &274783286
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 274783285}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3715.5686, y: 83.0899, z: 3951.2808}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &282453309
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 282453311}
+  - component: {fileID: 282453310}
+  m_Layer: 0
+  m_Name: District_011
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &282453310
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 282453309}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1d765fa6ecf33d47abaf643b2075e1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Inca_District
+  districtID: CUS_011
+  districtName: Waynataukaray
+  districtType: 1
+  biome: 2
+  prepared: 0
+  vertices:
+  - {x: 4259.784, y: 4638.7227}
+  - {x: 4164.657, y: 4534.1816}
+  - {x: 3891.523, y: 4437.2563}
+  - {x: 3804.9355, y: 4661.329}
+  - {x: 3718.9268, y: 4629.9697}
+  - {x: 3678.61, y: 4735.1055}
+  - {x: 3711.2378, y: 5194.911}
+  - {x: 3872.5833, y: 5170.517}
+  - {x: 3944.2827, y: 5225.62}
+  - {x: 4040.1885, y: 5223.647}
+--- !u!4 &282453311
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 282453309}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3715.5686, y: 83.0899, z: 3951.2808}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &300909766
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 300909767}
+  - component: {fileID: 300909768}
+  m_Layer: 0
+  m_Name: Inca_Districts
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &300909767
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 300909766}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3715.5686, y: 83.0899, z: 3951.2808}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &300909768
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 300909766}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d31c9a5e25495c14eb8a7e78457dc43f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Inca_DistrictPlaytest
+  selectionCamera: {fileID: 330585545}
+  highlightMaterial: {fileID: 0}
+  groundWidthMeters: 0.75
+  groundSampleDistance: 0.5
+  groundOffsetMeters: 0.05
+  allowRestoreNaturalInPlaytest: 1
+  commonColor: {r: 0.91, g: 0.83, b: 0.42, a: 1}
+  urbanColor: {r: 0.32, g: 0.73, b: 0.88, a: 1}
+  monumentColor: {r: 0.9, g: 0.61, b: 0.22, a: 1}
+  chala: {fileID: 2800000, guid: 582bcf43e2ecdb44da7e2cdf84f8a74e, type: 3}
+  yunga: {fileID: 2800000, guid: d04d55e348085e345ba0230c09492c14, type: 3}
+  quechua: {fileID: 2800000, guid: a033950ab7b617f449555f7a47b5f0b6, type: 3}
+  suni: {fileID: 2800000, guid: fedbe366df3948e45b351d2a3e212d9f, type: 3}
+  puna: {fileID: 2800000, guid: 628afa049979f84488ca50f65dea54ef, type: 3}
+  janca: {fileID: 2800000, guid: 3d7bea45944a61842a3ba3c77d335224, type: 3}
+  rupaRupa: {fileID: 2800000, guid: dcb81902b6c51284aa0ce542d06585d7, type: 3}
+  omagua: {fileID: 2800000, guid: 0bd651920729b904eafc23808d98dbb3, type: 3}
 --- !u!1 &308456463
 GameObject:
   m_ObjectHideFlags: 0
@@ -609,6 +1053,7 @@ GameObject:
   - component: {fileID: 330585545}
   - component: {fileID: 330585544}
   - component: {fileID: 330585547}
+  - component: {fileID: 330585548}
   m_Layer: 0
   m_Name: First Person View
   m_TagString: MainCamera
@@ -637,12 +1082,12 @@ Camera:
   m_BackGroundColor: {r: 0.19215687, g: 0.3019608, b: 0.4745098, a: 0}
   m_projectionMatrixMode: 1
   m_GateFitMode: 2
-  m_FOVAxisMode: 0
+  m_FOVAxisMode: 1
   m_Iso: 200
   m_ShutterSpeed: 0.005
   m_Aperture: 16
   m_FocusDistance: 10
-  m_FocalLength: 50
+  m_FocalLength: 40.500504
   m_BladeCount: 5
   m_Curvature: {x: 2, y: 11}
   m_BarrelClipping: 0.25
@@ -655,9 +1100,9 @@ Camera:
     y: 0
     width: 1
     height: 1
-  near clip plane: 0.3
-  far clip plane: 1000
-  field of view: 60
+  near clip plane: 0.1
+  far clip plane: 4000
+  field of view: 27.878437
   orthographic: 0
   orthographic size: 5
   m_Depth: -1
@@ -683,13 +1128,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 330585543}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.03289541, y: 0.800057, z: -0.04027769, w: -0.59766585}
-  m_LocalPosition: {x: 5521.7, y: 51.5, z: 4741}
+  m_LocalRotation: {x: 0.008857345, y: 0.94931376, z: 0.017851947, w: -0.3136976}
+  m_LocalPosition: {x: 2655, y: 168, z: 3800}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 5.956, y: 253.508, z: -0.259}
+  m_LocalEulerAnglesHint: {x: -2.261, y: 216.566, z: 0.322}
 --- !u!114 &330585547
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -734,6 +1179,26 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!114 &330585548
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 330585543}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bd2ee197909b4d42af1ef5a6a111e57, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Inca_PlaytestCamera
+  moveSpeed: 25
+  minSpeed: 2
+  maxSpeed: 300
+  sprintMultiplier: 4
+  precisionMultiplier: 0.2
+  mouseSensitivity: 0.15
+  groundClearance: 1.7
+  keepAboveTerrain: 1
 --- !u!1 &377467788
 GameObject:
   m_ObjectHideFlags: 0
@@ -770,7 +1235,7 @@ TerrainCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
-  m_TerrainData: {fileID: 15600000, guid: 6dd8dcb3c87a11047a20fd9539829511, type: 2}
+  m_TerrainData: {fileID: 15600000, guid: 54ad4c00229814c488b8347712f30008, type: 2}
   m_EnableTreeColliders: 1
 --- !u!218 &377467790
 Terrain:
@@ -781,20 +1246,20 @@ Terrain:
   m_GameObject: {fileID: 377467788}
   m_Enabled: 1
   serializedVersion: 6
-  m_TerrainData: {fileID: 15600000, guid: 6dd8dcb3c87a11047a20fd9539829511, type: 2}
+  m_TerrainData: {fileID: 15600000, guid: 54ad4c00229814c488b8347712f30008, type: 2}
   m_TreeDistance: 5000
   m_TreeBillboardDistance: 50
   m_TreeCrossFadeLength: 5
   m_TreeMaximumFullLODCount: 50
   m_DetailObjectDistance: 80
   m_DetailObjectDensity: 1
-  m_HeightmapPixelError: 5
+  m_HeightmapPixelError: 1
   m_SplatMapDistance: 1000
   m_HeightmapMinimumLODSimplification: 0
   m_HeightmapMaximumLOD: 0
   m_ShadowCastingMode: 2
   m_DrawHeightmap: 1
-  m_DrawInstanced: 0
+  m_DrawInstanced: 1
   m_DrawTreesAndFoliage: 1
   m_StaticShadowCaster: 0
   m_IgnoreQualitySettings: 0
@@ -856,8 +1321,8 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 1
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Intensity: 2
+  m_Color: {r: 1, g: 0.95686275, b: 0.8745098, a: 1}
+  m_Intensity: 1.8
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -866,7 +1331,7 @@ Light:
     m_Type: 2
     m_Resolution: -1
     m_CustomResolution: -1
-    m_Strength: 1
+    m_Strength: 0.85
     m_Bias: 0.05
     m_NormalBias: 0.4
     m_NearPlane: 0.2
@@ -900,7 +1365,7 @@ Light:
   m_LightShadowCasterMode: 0
   m_AreaSize: {x: 1, y: 1}
   m_BounceIntensity: 1
-  m_ColorTemperature: 5000
+  m_ColorTemperature: 4897
   m_UseColorTemperature: 1
   m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
   m_UseBoundingSphereOverride: 0
@@ -919,13 +1384,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 410087039}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.3715404, y: -0.22132342, z: 0.091675155, w: 0.8969779}
-  m_LocalPosition: {x: 2289, y: 2776, z: -3044}
+  m_LocalRotation: {x: 0.39652202, y: -0.21866845, z: 0.0978392, w: 0.8862178}
+  m_LocalPosition: {x: 3726, y: 2599, z: 184}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 45, y: -27.721, z: 0}
+  m_LocalEulerAnglesHint: {x: 48.21, y: -27.721, z: 0}
 --- !u!114 &410087042
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1068,7 +1533,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &724653647
+--- !u!1 &427761002
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1076,135 +1541,384 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 724653651}
-  - component: {fileID: 724653650}
-  - component: {fileID: 724653649}
-  - component: {fileID: 724653648}
+  - component: {fileID: 427761004}
+  - component: {fileID: 427761003}
   m_Layer: 0
-  m_Name: Riverrine Camera
+  m_Name: District_018
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &724653648
+--- !u!114 &427761003
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 724653647}
+  m_GameObject: {fileID: 427761002}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a79441f348de89743a2939f4d699eac1, type: 3}
+  m_Script: {fileID: 11500000, guid: a1d765fa6ecf33d47abaf643b2075e1f, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalCameraData
-  m_RenderShadows: 1
-  m_RequiresDepthTextureOption: 2
-  m_RequiresOpaqueTextureOption: 2
-  m_CameraType: 0
-  m_Cameras: []
-  m_RendererIndex: -1
-  m_VolumeLayerMask:
-    serializedVersion: 2
-    m_Bits: 1
-  m_VolumeTrigger: {fileID: 0}
-  m_VolumeFrameworkUpdateModeOption: 2
-  m_RenderPostProcessing: 0
-  m_Antialiasing: 0
-  m_AntialiasingQuality: 2
-  m_StopNaN: 0
-  m_Dithering: 0
-  m_ClearDepth: 1
-  m_AllowXRRendering: 1
-  m_AllowHDROutput: 1
-  m_UseScreenCoordOverride: 0
-  m_ScreenSizeOverride: {x: 0, y: 0, z: 0, w: 0}
-  m_ScreenCoordScaleBias: {x: 0, y: 0, z: 0, w: 0}
-  m_RequiresDepthTexture: 0
-  m_RequiresColorTexture: 0
-  m_TaaSettings:
-    m_Quality: 3
-    m_FrameInfluence: 0.1
-    m_JitterScale: 1
-    m_MipBias: 0
-    m_VarianceClampScale: 0.9
-    m_ContrastAdaptiveSharpening: 0
-  m_Version: 2
---- !u!81 &724653649
-AudioListener:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 724653647}
-  m_Enabled: 1
---- !u!20 &724653650
-Camera:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 724653647}
-  m_Enabled: 1
-  serializedVersion: 2
-  m_ClearFlags: 1
-  m_BackGroundColor: {r: 0.19215687, g: 0.3019608, b: 0.4745098, a: 0}
-  m_projectionMatrixMode: 1
-  m_GateFitMode: 2
-  m_FOVAxisMode: 0
-  m_Iso: 200
-  m_ShutterSpeed: 0.005
-  m_Aperture: 16
-  m_FocusDistance: 10
-  m_FocalLength: 50
-  m_BladeCount: 5
-  m_Curvature: {x: 2, y: 11}
-  m_BarrelClipping: 0.25
-  m_Anamorphism: 0
-  m_SensorSize: {x: 36, y: 24}
-  m_LensShift: {x: 0, y: 0}
-  m_NormalizedViewPortRect:
-    serializedVersion: 2
-    x: 0
-    y: 0
-    width: 1
-    height: 1
-  near clip plane: 0.3
-  far clip plane: 1000
-  field of view: 60
-  orthographic: 0
-  orthographic size: 5
-  m_Depth: 0
-  m_CullingMask:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_RenderingPath: -1
-  m_TargetTexture: {fileID: 0}
-  m_TargetDisplay: 0
-  m_TargetEye: 3
-  m_HDR: 1
-  m_AllowMSAA: 1
-  m_AllowDynamicResolution: 0
-  m_ForceIntoRT: 0
-  m_OcclusionCulling: 1
-  m_StereoConvergence: 10
-  m_StereoSeparation: 0.022
---- !u!4 &724653651
+  m_EditorClassIdentifier: Assembly-CSharp::Inca_District
+  districtID: CUS_018
+  districtName: South Agricultural Terraces
+  districtType: 1
+  biome: 2
+  prepared: 0
+  vertices:
+  - {x: 5945.961, y: 4900.366}
+  - {x: 5902.748, y: 5458.7705}
+  - {x: 5599.175, y: 5609.495}
+  - {x: 5015.6694, y: 5621.591}
+  - {x: 4895.0166, y: 5230.9277}
+  - {x: 4972.0005, y: 4708.873}
+  - {x: 5076.9307, y: 4786.728}
+  - {x: 5346.335, y: 4849.5176}
+  - {x: 5559.544, y: 4909.12}
+  - {x: 5720.2554, y: 4922.1816}
+--- !u!4 &427761004
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 724653647}
+  m_GameObject: {fileID: 427761002}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.06871698, y: 0.80423987, z: -0.15240522, w: -0.570306}
-  m_LocalPosition: {x: 5463.1, y: 28.2, z: 4777.6}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3715.5686, y: 83.0899, z: 3951.2808}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 18.876, y: -108.679, z: 3.836}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &497457062
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 497457064}
+  - component: {fileID: 497457063}
+  m_Layer: 0
+  m_Name: INCA Terrain States
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &497457063
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 497457062}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb4231e5970d43939bcf924a02b21374, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Inca_TerrainStateController
+  tiles:
+  - terrain: {fileID: 377467790}
+    natural: {fileID: 15600000, guid: f01564613bd864f40abd258ddaeff67d, type: 2}
+    prepared: {fileID: 15600000, guid: 54ad4c00229814c488b8347712f30008, type: 2}
+  - terrain: {fileID: 1840670756}
+    natural: {fileID: 15600000, guid: cd9d299385127b349968037cf7f69fea, type: 2}
+    prepared: {fileID: 15600000, guid: d9fb5255bbf770a49ae8777f21ddbfea, type: 2}
+  - terrain: {fileID: 1438899803}
+    natural: {fileID: 15600000, guid: ea992a041a5c0194baa5ff1ae3d50c80, type: 2}
+    prepared: {fileID: 15600000, guid: 425994669fc0a8b49a6a7b80540763bd, type: 2}
+  - terrain: {fileID: 1576640496}
+    natural: {fileID: 15600000, guid: 3dacbc5d967b72848af259b2626f5a0a, type: 2}
+    prepared: {fileID: 15600000, guid: 42543cd891d1705499bb2a64008e8928, type: 2}
+--- !u!4 &497457064
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 497457062}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &525639794
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 525639796}
+  - component: {fileID: 525639795}
+  - component: {fileID: 525639797}
+  m_Layer: 0
+  m_Name: District_001
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &525639795
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 525639794}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1d765fa6ecf33d47abaf643b2075e1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Inca_District
+  districtID: CUS_001
+  districtName: Saqsaywaman
+  districtType: 3
+  biome: 3
+  prepared: 0
+  vertices:
+  - {x: 2105.1624, y: 2374.7502}
+  - {x: 1756.3075, y: 1942.525}
+  - {x: 1624.3093, y: 1877.6758}
+  - {x: 1525.291, y: 1708.0896}
+  - {x: 1231.7174, y: 1851.3259}
+  - {x: 1089.6364, y: 1999.7106}
+  - {x: 961.0408, y: 2104.5396}
+  - {x: 811.4182, y: 2203.3845}
+  - {x: 923.58563, y: 2432.7207}
+  - {x: 1087.8104, y: 2434.1697}
+  - {x: 1173.3076, y: 2532.6736}
+  - {x: 1259.242, y: 2562.387}
+  - {x: 1348.2273, y: 2654.4724}
+  - {x: 1658.0963, y: 2760.6135}
+  - {x: 2005.3623, y: 2562.7356}
+--- !u!4 &525639796
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 525639794}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3715.5686, y: 83.0899, z: 3951.2808}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &525639797
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 525639794}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 984ec36ce7b18cb4ead6dfb18057d49f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Inca_DistrictPreparation
+  naturalEnvironment: {fileID: 0}
+  preparedEnvironment: {fileID: 0}
+--- !u!1 &578887145
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 578887147}
+  - component: {fileID: 578887146}
+  m_Layer: 0
+  m_Name: District_009
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &578887146
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 578887145}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1d765fa6ecf33d47abaf643b2075e1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Inca_District
+  districtID: CUS_009
+  districtName: Qhataqasapatallaqta
+  districtType: 1
+  biome: 4
+  prepared: 0
+  vertices:
+  - {x: 446.59317, y: 4609.8574}
+  - {x: 556.228, y: 4405.86}
+  - {x: 824.3179, y: 4190.6094}
+  - {x: 891.46625, y: 4218.4277}
+  - {x: 794.4994, y: 4544.079}
+  - {x: 558.3863, y: 4861.0464}
+  - {x: 500.84406, y: 5030.4434}
+  - {x: 142.66156, y: 4938.4897}
+  - {x: 36.172577, y: 4780.2656}
+  - {x: 234.95407, y: 4468.0234}
+--- !u!4 &578887147
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 578887145}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3715.5686, y: 83.0899, z: 3951.2808}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &700565788
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1837677005}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: c90e636a3a5839d43848b0df56e03646, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c90e636a3a5839d43848b0df56e03646, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c90e636a3a5839d43848b0df56e03646, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 100.000015
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c90e636a3a5839d43848b0df56e03646, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1137.05
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c90e636a3a5839d43848b0df56e03646, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 63.370003
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c90e636a3a5839d43848b0df56e03646, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -239.66
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c90e636a3a5839d43848b0df56e03646, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.13319144
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c90e636a3a5839d43848b0df56e03646, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.13319151
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c90e636a3a5839d43848b0df56e03646, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.69444954
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c90e636a3a5839d43848b0df56e03646, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.6944494
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c90e636a3a5839d43848b0df56e03646, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c90e636a3a5839d43848b0df56e03646, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c90e636a3a5839d43848b0df56e03646, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 158.286
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: c90e636a3a5839d43848b0df56e03646, type: 3}
+      propertyPath: m_Name
+      value: Kallanka
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: c90e636a3a5839d43848b0df56e03646, type: 3}
+--- !u!1 &801862070
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 801862072}
+  - component: {fileID: 801862071}
+  m_Layer: 0
+  m_Name: District_010
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &801862071
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 801862070}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1d765fa6ecf33d47abaf643b2075e1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Inca_District
+  districtID: CUS_010
+  districtName: Muyu Urqu
+  districtType: 1
+  biome: 3
+  prepared: 0
+  vertices:
+  - {x: 2882.3667, y: 4638.912}
+  - {x: 3224.2837, y: 4983.6455}
+  - {x: 3566.7854, y: 4762.978}
+  - {x: 3657.649, y: 4764.7524}
+  - {x: 3670.6453, y: 5220.953}
+  - {x: 3342.8079, y: 5457.5166}
+  - {x: 2930.847, y: 5494.6772}
+  - {x: 2815.5808, y: 5280.626}
+  - {x: 2943.4119, y: 5146.737}
+  - {x: 2658.546, y: 4927.5596}
+--- !u!4 &801862072
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 801862070}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3715.5686, y: 83.0899, z: 3951.2808}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &832575517
 GameObject:
   m_ObjectHideFlags: 0
@@ -1254,6 +1968,68 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &837202200
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1837677005}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: b8957f5679aa62a4da2c72692ccfbb61, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1127.76
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b8957f5679aa62a4da2c72692ccfbb61, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 61.14
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b8957f5679aa62a4da2c72692ccfbb61, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -240.34
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b8957f5679aa62a4da2c72692ccfbb61, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.57997155
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b8957f5679aa62a4da2c72692ccfbb61, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.5799717
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b8957f5679aa62a4da2c72692ccfbb61, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.40451574
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b8957f5679aa62a4da2c72692ccfbb61, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.4045157
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b8957f5679aa62a4da2c72692ccfbb61, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b8957f5679aa62a4da2c72692ccfbb61, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b8957f5679aa62a4da2c72692ccfbb61, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 69.79
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: b8957f5679aa62a4da2c72692ccfbb61, type: 3}
+      propertyPath: m_Name
+      value: Andenes_Escada
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: b8957f5679aa62a4da2c72692ccfbb61, type: 3}
+--- !u!4 &837202201 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: b8957f5679aa62a4da2c72692ccfbb61, type: 3}
+  m_PrefabInstance: {fileID: 837202200}
+  m_PrefabAsset: {fileID: 0}
 --- !u!43 &1045737126
 Mesh:
   m_ObjectHideFlags: 0
@@ -3326,6 +4102,66 @@ Mesh:
       - serializedVersion: 1
         m_IndexStart: 0
         m_IndexCount: 0
+--- !u!1 &1204591246
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1204591248}
+  - component: {fileID: 1204591247}
+  m_Layer: 0
+  m_Name: District_006
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1204591247
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1204591246}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1d765fa6ecf33d47abaf643b2075e1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Inca_District
+  districtID: CUS_006
+  districtName: Huacaypata
+  districtType: 1
+  biome: 2
+  prepared: 0
+  vertices:
+  - {x: 4577.3623, y: 3886.604}
+  - {x: 4003.6343, y: 3566.2085}
+  - {x: 3868.33, y: 3952.388}
+  - {x: 4021.907, y: 4000.9731}
+  - {x: 3929.336, y: 4296.343}
+  - {x: 4203.7896, y: 4397.3975}
+  - {x: 4285.8037, y: 4489.5493}
+  - {x: 4459.9087, y: 4431.7383}
+  - {x: 4507.2905, y: 4313.8594}
+  - {x: 4466.7896, y: 4125.298}
+--- !u!4 &1204591248
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1204591246}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3715.5686, y: 83.0899, z: 3951.2808}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!43 &1248648827
 Mesh:
   m_ObjectHideFlags: 0
@@ -3505,6 +4341,68 @@ Mesh:
       - serializedVersion: 1
         m_IndexStart: 0
         m_IndexCount: 0
+--- !u!1001 &1288788030
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1837677005}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 7b2fb4710d5a078408d36c46d89e27e2, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1137.3254
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7b2fb4710d5a078408d36c46d89e27e2, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 63.098213
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7b2fb4710d5a078408d36c46d89e27e2, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -234.74097
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7b2fb4710d5a078408d36c46d89e27e2, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.5715536
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7b2fb4710d5a078408d36c46d89e27e2, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.5715537
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7b2fb4710d5a078408d36c46d89e27e2, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.41632494
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7b2fb4710d5a078408d36c46d89e27e2, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.41632494
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7b2fb4710d5a078408d36c46d89e27e2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7b2fb4710d5a078408d36c46d89e27e2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7b2fb4710d5a078408d36c46d89e27e2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 72.14
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 7b2fb4710d5a078408d36c46d89e27e2, type: 3}
+      propertyPath: m_Name
+      value: Qollqa
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 7b2fb4710d5a078408d36c46d89e27e2, type: 3}
+--- !u!4 &1288788031 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 7b2fb4710d5a078408d36c46d89e27e2, type: 3}
+  m_PrefabInstance: {fileID: 1288788030}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1383585477
 GameObject:
   m_ObjectHideFlags: 0
@@ -4983,7 +5881,7 @@ TerrainCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
-  m_TerrainData: {fileID: 15600000, guid: 5d773aa47980a754bb93b213d1f66b13, type: 2}
+  m_TerrainData: {fileID: 15600000, guid: 425994669fc0a8b49a6a7b80540763bd, type: 2}
   m_EnableTreeColliders: 1
 --- !u!218 &1438899803
 Terrain:
@@ -4994,20 +5892,20 @@ Terrain:
   m_GameObject: {fileID: 1438899801}
   m_Enabled: 1
   serializedVersion: 6
-  m_TerrainData: {fileID: 15600000, guid: 5d773aa47980a754bb93b213d1f66b13, type: 2}
+  m_TerrainData: {fileID: 15600000, guid: 425994669fc0a8b49a6a7b80540763bd, type: 2}
   m_TreeDistance: 5000
   m_TreeBillboardDistance: 50
   m_TreeCrossFadeLength: 5
   m_TreeMaximumFullLODCount: 50
   m_DetailObjectDistance: 80
   m_DetailObjectDensity: 1
-  m_HeightmapPixelError: 5
+  m_HeightmapPixelError: 1
   m_SplatMapDistance: 1000
   m_HeightmapMinimumLODSimplification: 0
   m_HeightmapMaximumLOD: 0
   m_ShadowCastingMode: 2
   m_DrawHeightmap: 1
-  m_DrawInstanced: 0
+  m_DrawInstanced: 1
   m_DrawTreesAndFoliage: 1
   m_StaticShadowCaster: 0
   m_IgnoreQualitySettings: 0
@@ -5154,6 +6052,131 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1491579725
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1491579727}
+  - component: {fileID: 1491579726}
+  m_Layer: 0
+  m_Name: District_007
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1491579726
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1491579725}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1d765fa6ecf33d47abaf643b2075e1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Inca_District
+  districtID: CUS_007
+  districtName: Qorikancha
+  districtType: 3
+  biome: 2
+  prepared: 0
+  vertices:
+  - {x: 3963.6067, y: 3550.5647}
+  - {x: 3829.123, y: 3943.7063}
+  - {x: 3646.874, y: 3906.0466}
+  - {x: 3575.5715, y: 4192.6484}
+  - {x: 3466.1177, y: 4196.7065}
+  - {x: 3112.188, y: 3997.5854}
+  - {x: 3173.809, y: 3806.9597}
+  - {x: 3338.4084, y: 3499.2825}
+  - {x: 3352.6733, y: 3353.3005}
+  - {x: 3369.0808, y: 3254.0554}
+--- !u!4 &1491579727
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1491579725}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3740, y: 83.0899, z: 3951.2808}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!4 &1509962991 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: c90e636a3a5839d43848b0df56e03646, type: 3}
+  m_PrefabInstance: {fileID: 700565788}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1525354424
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1525354426}
+  - component: {fileID: 1525354425}
+  m_Layer: 0
+  m_Name: District_016
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1525354425
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1525354424}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1d765fa6ecf33d47abaf643b2075e1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Inca_District
+  districtID: CUS_016
+  districtName: Inkilltambo
+  districtType: 1
+  biome: 3
+  prepared: 0
+  vertices:
+  - {x: 2202.678, y: 827.4664}
+  - {x: 2028.2942, y: 1103.7643}
+  - {x: 2491.7578, y: 1498.107}
+  - {x: 3413.6921, y: 1244.6024}
+  - {x: 3250.108, y: 726.56323}
+  - {x: 2957.795, y: 443.89786}
+  - {x: 2839.301, y: 483.653}
+  - {x: 2812.6453, y: 694.9372}
+  - {x: 2604.1514, y: 546.70013}
+  - {x: 2499.6382, y: 704.32336}
+--- !u!4 &1525354426
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1525354424}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3715.5686, y: 83.0899, z: 3951.2808}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1576640494
 GameObject:
   m_ObjectHideFlags: 0
@@ -5190,7 +6213,7 @@ TerrainCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
-  m_TerrainData: {fileID: 15600000, guid: 0ad7c4f9838d14747818d666b45b84a2, type: 2}
+  m_TerrainData: {fileID: 15600000, guid: 42543cd891d1705499bb2a64008e8928, type: 2}
   m_EnableTreeColliders: 1
 --- !u!218 &1576640496
 Terrain:
@@ -5201,20 +6224,20 @@ Terrain:
   m_GameObject: {fileID: 1576640494}
   m_Enabled: 1
   serializedVersion: 6
-  m_TerrainData: {fileID: 15600000, guid: 0ad7c4f9838d14747818d666b45b84a2, type: 2}
+  m_TerrainData: {fileID: 15600000, guid: 42543cd891d1705499bb2a64008e8928, type: 2}
   m_TreeDistance: 5000
   m_TreeBillboardDistance: 50
   m_TreeCrossFadeLength: 5
   m_TreeMaximumFullLODCount: 50
   m_DetailObjectDistance: 80
   m_DetailObjectDensity: 1
-  m_HeightmapPixelError: 5
+  m_HeightmapPixelError: 1
   m_SplatMapDistance: 1000
   m_HeightmapMinimumLODSimplification: 0
   m_HeightmapMaximumLOD: 0
   m_ShadowCastingMode: 2
   m_DrawHeightmap: 1
-  m_DrawInstanced: 0
+  m_DrawInstanced: 1
   m_DrawTreesAndFoliage: 1
   m_StaticShadowCaster: 0
   m_IgnoreQualitySettings: 0
@@ -5248,6 +6271,192 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1627515030
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1627515032}
+  - component: {fileID: 1627515031}
+  m_Layer: 0
+  m_Name: District_015
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1627515031
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1627515030}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1d765fa6ecf33d47abaf643b2075e1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Inca_District
+  districtID: CUS_015
+  districtName: Puca Pucara
+  districtType: 1
+  biome: 4
+  prepared: 0
+  vertices:
+  - {x: 2511.7166, y: 266.0866}
+  - {x: 2622.5762, y: 76.06344}
+  - {x: 3881.3262, y: 58.454025}
+  - {x: 3397.1707, y: 391.6771}
+  - {x: 3441.5195, y: 600.60974}
+  - {x: 3257.3704, y: 699.53937}
+  - {x: 2958.164, y: 405.86664}
+  - {x: 2804.6692, y: 464.7409}
+  - {x: 2788.8289, y: 640.3662}
+  - {x: 2615.1892, y: 492.6896}
+--- !u!4 &1627515032
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1627515030}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3715.5686, y: 83.0899, z: 3951.2808}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1684486787
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1684486789}
+  - component: {fileID: 1684486788}
+  m_Layer: 0
+  m_Name: District_005
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1684486788
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1684486787}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1d765fa6ecf33d47abaf643b2075e1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Inca_District
+  districtID: CUS_005
+  districtName: Pumaqchupan
+  districtType: 1
+  biome: 2
+  prepared: 0
+  vertices:
+  - {x: 5323.058, y: 4313.808}
+  - {x: 5102.753, y: 4630.288}
+  - {x: 5257.754, y: 4644.8984}
+  - {x: 5349.3486, y: 4693.964}
+  - {x: 5622.229, y: 4751.1763}
+  - {x: 5777.582, y: 4783.6562}
+  - {x: 5866.771, y: 4788.975}
+  - {x: 5956.8447, y: 4726.497}
+  - {x: 5969.2666, y: 4706.528}
+  - {x: 5976.3096, y: 4669.4297}
+--- !u!4 &1684486789
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1684486787}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3715.5686, y: 83.0899, z: 3951.2808}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1698422110
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1698422112}
+  - component: {fileID: 1698422111}
+  m_Layer: 0
+  m_Name: District_019
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1698422111
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1698422110}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1d765fa6ecf33d47abaf643b2075e1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Inca_District
+  districtID: CUS_019
+  districtName: Suchuna
+  districtType: 1
+  biome: 3
+  prepared: 0
+  vertices:
+  - {x: 902.243, y: 2444.9058}
+  - {x: 791.69214, y: 2219.7812}
+  - {x: 362.87177, y: 2012.3276}
+  - {x: 88.80964, y: 2053.36}
+  - {x: 185.23787, y: 2510.3997}
+  - {x: 201.8567, y: 2680.3225}
+  - {x: 146.60295, y: 2759.705}
+  - {x: 194.88895, y: 2938.888}
+  - {x: 375.33267, y: 2880.142}
+  - {x: 577.35504, y: 2854.4314}
+  - {x: 644.9967, y: 2559.502}
+--- !u!4 &1698422112
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1698422110}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3715.5686, y: 83.0899, z: 3951.2808}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!4 &1731143581 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: c37c3ed54e38d0e4dbbb1726ce7b81d3, type: 3}
+  m_PrefabInstance: {fileID: 69817141}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1751719541
 GameObject:
   m_ObjectHideFlags: 0
@@ -6384,6 +7593,145 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1823366213
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1823366215}
+  - component: {fileID: 1823366214}
+  m_Layer: 0
+  m_Name: District_004
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1823366214
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1823366213}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1d765fa6ecf33d47abaf643b2075e1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Inca_District
+  districtID: CUS_004
+  districtName: Hatunrumiyok West
+  districtType: 1
+  biome: 2
+  prepared: 0
+  vertices:
+  - {x: 1690.3324, y: 3043.3916}
+  - {x: 1569.0072, y: 3080.6345}
+  - {x: 2102.2742, y: 3656.2834}
+  - {x: 2540.185, y: 4033.839}
+  - {x: 3091.454, y: 3988.2703}
+  - {x: 3150.6882, y: 3799.7083}
+  - {x: 2387.351, y: 3512.7712}
+  - {x: 2257.0342, y: 3472.0598}
+  - {x: 2029.1445, y: 3198.9216}
+  - {x: 1847.1683, y: 3187.5952}
+--- !u!4 &1823366215
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1823366213}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3715.5686, y: 83.0899, z: 3951.2808}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1837677003
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1837677005}
+  - component: {fileID: 1837677004}
+  - component: {fileID: 1837677006}
+  m_Layer: 0
+  m_Name: District_003
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1837677004
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1837677003}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1d765fa6ecf33d47abaf643b2075e1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Inca_District
+  districtID: CUS_003
+  districtName: Hatunrumiyok East
+  districtType: 1
+  biome: 2
+  prepared: 0
+  vertices:
+  - {x: 5304.678, y: 4303.007}
+  - {x: 5187.3457, y: 4233.354}
+  - {x: 4603.364, y: 3893.424}
+  - {x: 4499.33, y: 4111.639}
+  - {x: 4529.844, y: 4318.0713}
+  - {x: 4480.998, y: 4435.923}
+  - {x: 4646.0977, y: 4530.7817}
+  - {x: 4918.1597, y: 4548.6504}
+  - {x: 5082.3057, y: 4625.462}
+  - {x: 5189.8286, y: 4464.8027}
+--- !u!4 &1837677005
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1837677003}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3715.5686, y: 83.0899, z: 3951.2808}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1731143581}
+  - {fileID: 1509962991}
+  - {fileID: 837202201}
+  - {fileID: 1288788031}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1837677006
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1837677003}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 984ec36ce7b18cb4ead6dfb18057d49f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Inca_DistrictPreparation
+  naturalEnvironment: {fileID: 0}
+  preparedEnvironment: {fileID: 0}
 --- !u!1 &1840670754
 GameObject:
   m_ObjectHideFlags: 0
@@ -6420,7 +7768,7 @@ TerrainCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
-  m_TerrainData: {fileID: 15600000, guid: cb703aba526bf884e9629585eac25a3a, type: 2}
+  m_TerrainData: {fileID: 15600000, guid: d9fb5255bbf770a49ae8777f21ddbfea, type: 2}
   m_EnableTreeColliders: 1
 --- !u!218 &1840670756
 Terrain:
@@ -6431,20 +7779,20 @@ Terrain:
   m_GameObject: {fileID: 1840670754}
   m_Enabled: 1
   serializedVersion: 6
-  m_TerrainData: {fileID: 15600000, guid: cb703aba526bf884e9629585eac25a3a, type: 2}
+  m_TerrainData: {fileID: 15600000, guid: d9fb5255bbf770a49ae8777f21ddbfea, type: 2}
   m_TreeDistance: 5000
   m_TreeBillboardDistance: 50
   m_TreeCrossFadeLength: 5
   m_TreeMaximumFullLODCount: 50
   m_DetailObjectDistance: 80
   m_DetailObjectDensity: 1
-  m_HeightmapPixelError: 5
+  m_HeightmapPixelError: 1
   m_SplatMapDistance: 1000
   m_HeightmapMinimumLODSimplification: 0
   m_HeightmapMaximumLOD: 0
   m_ShadowCastingMode: 2
   m_DrawHeightmap: 1
-  m_DrawInstanced: 0
+  m_DrawInstanced: 1
   m_DrawTreesAndFoliage: 1
   m_StaticShadowCaster: 0
   m_IgnoreQualitySettings: 0
@@ -6473,6 +7821,66 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 3000}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1919992654
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1919992656}
+  - component: {fileID: 1919992655}
+  m_Layer: 0
+  m_Name: District_002
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1919992655
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1919992654}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1d765fa6ecf33d47abaf643b2075e1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Inca_District
+  districtID: CUS_002
+  districtName: Urban Center
+  districtType: 2
+  biome: 2
+  prepared: 0
+  vertices:
+  - {x: 2176.9177, y: 2393.5564}
+  - {x: 2137.9482, y: 2720.6316}
+  - {x: 2177.4878, y: 2918.7266}
+  - {x: 2410.3042, y: 3045.0127}
+  - {x: 2394.3926, y: 3490.3057}
+  - {x: 2764.094, y: 3622.3215}
+  - {x: 2983.9185, y: 3708.3035}
+  - {x: 3164.1125, y: 3778.978}
+  - {x: 3319.5027, y: 3490.5767}
+  - {x: 3343.67, y: 3238.224}
+--- !u!4 &1919992656
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1919992654}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3715.5686, y: 83.0899, z: 3951.2808}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -6593,13 +8001,71 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1947593549}
   m_Mesh: {fileID: 1045737126}
+--- !u!1 &2024723149
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2024723151}
+  - component: {fileID: 2024723150}
+  m_Layer: 0
+  m_Name: District_017
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &2024723150
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2024723149}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1d765fa6ecf33d47abaf643b2075e1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Inca_District
+  districtID: CUS_017
+  districtName: Hurin Cusco
+  districtType: 1
+  biome: 2
+  prepared: 0
+  vertices:
+  - {x: 5969.4043, y: 4641.0747}
+  - {x: 4616.282, y: 3867.584}
+  - {x: 4666.8086, y: 3706.8643}
+  - {x: 5147.6836, y: 3390.333}
+  - {x: 5388.289, y: 3400.133}
+  - {x: 5511.078, y: 3581.3018}
+  - {x: 5633.821, y: 3658.6958}
+  - {x: 5702.0166, y: 3948.9243}
+  - {x: 5861.5137, y: 4094.1191}
+  - {x: 5961.1826, y: 4297.8345}
+--- !u!4 &2024723151
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2024723149}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3715.5686, y: 83.0899, z: 3951.2808}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
   - {fileID: 330585546}
-  - {fileID: 270665035}
-  - {fileID: 724653651}
   - {fileID: 410087041}
   - {fileID: 832575519}
   - {fileID: 377467791}
@@ -6617,3 +8083,27 @@ SceneRoots:
   - {fileID: 308456467}
   - {fileID: 164733479}
   - {fileID: 1453866015}
+  - {fileID: 525639796}
+  - {fileID: 1919992656}
+  - {fileID: 1837677005}
+  - {fileID: 1823366215}
+  - {fileID: 1684486789}
+  - {fileID: 1204591248}
+  - {fileID: 1491579727}
+  - {fileID: 252015587}
+  - {fileID: 578887147}
+  - {fileID: 801862072}
+  - {fileID: 282453311}
+  - {fileID: 215410505}
+  - {fileID: 247640042}
+  - {fileID: 7613843}
+  - {fileID: 1627515032}
+  - {fileID: 1525354426}
+  - {fileID: 2024723151}
+  - {fileID: 427761004}
+  - {fileID: 1698422112}
+  - {fileID: 70916572}
+  - {fileID: 112767954}
+  - {fileID: 300909767}
+  - {fileID: 274783286}
+  - {fileID: 497457064}
