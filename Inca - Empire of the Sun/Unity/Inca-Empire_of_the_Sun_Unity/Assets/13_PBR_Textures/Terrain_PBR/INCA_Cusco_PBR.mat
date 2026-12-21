@@ -240,6 +240,14 @@ Material:
         m_Texture: {fileID: 2800000, guid: 90b2fc9d7d741da4593d4adf8f2798b5, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
+    - _INCARoughnessPackA:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _INCARoughnessPackB:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     - _INCARupaRupaMask:
         m_Texture: {fileID: 2800000, guid: 14e23f429a810e646b3bb66a79ca5f0f, type: 3}
         m_Scale: {x: 1, y: 1}
@@ -398,7 +406,7 @@ Material:
     - _Glossiness: 0
     - _GlossyReflections: 0
     - _HeightTransition: 0
-    - _INCAAO: 0.8
+    - _INCAAO: 0.7
     - _INCAAerialRocksNormalStrength: 1
     - _INCAAerialRocksSize: 5
     - _INCAAntiTiling: 0.85
@@ -421,6 +429,7 @@ Material:
     - _INCAColor: 0.9
     - _INCADetail: 1
     - _INCADryDecayLeavesNormalStrength: 0.65
+    - _INCADryDecayLeavesRoughnessOffset: 0
     - _INCADryDecayLeavesSize: 2
     - _INCADryGroundNormalStrength: 0.5
     - _INCADryGroundSize: 2
@@ -430,8 +439,10 @@ Material:
     - _INCAFlipX: 0
     - _INCAFlipZ: 0
     - _INCAForestLeaves03NormalStrength: 0.65
+    - _INCAForestLeaves03RoughnessOffset: 0
     - _INCAForestLeaves03Size: 2
     - _INCAForestLeaves04NormalStrength: 0.65
+    - _INCAForestLeaves04RoughnessOffset: 0
     - _INCAForestLeaves04Size: 2
     - _INCAJAerial: 0
     - _INCAJDry: 0
@@ -456,6 +467,7 @@ Material:
     - _INCAMixContrast: 3.2
     - _INCAMixFloor: 0.45
     - _INCAMudForestNormalStrength: 0.7
+    - _INCAMudForestRoughnessOffset: 0
     - _INCAMudForestSize: 2.5
     - _INCANormal: 1
     - _INCAOAerial: 0
@@ -525,16 +537,21 @@ Material:
     - _INCARSnow: 0
     - _INCARSparse: 0
     - _INCARedMudNormalStrength: 0.85
+    - _INCARedMudRoughnessOffset: 0
     - _INCARedMudSize: 3
     - _INCARockGround02NormalStrength: 1
+    - _INCARockGround02RoughnessOffset: 0
     - _INCARockGround02Size: 4
     - _INCARockSlope: 0.35
     - _INCARocksGroundNormalStrength: 1
     - _INCARocksGroundSize: 3
     - _INCARockyTerrainBaseNormalStrength: 1
+    - _INCARockyTerrainBaseRoughnessOffset: 0
     - _INCARockyTerrainBaseSize: 7
     - _INCARockyTerrainNormalStrength: 1
     - _INCARockyTerrainSize: 6
+    - _INCARoughnessInfluenceA: 0
+    - _INCARoughnessInfluenceB: 0
     - _INCASAerial: 20
     - _INCASDry: 5
     - _INCASDryLeaves: 0
@@ -552,6 +569,7 @@ Material:
     - _INCASSparse: 30
     - _INCASecondaryScale: 1.63
     - _INCASnowNormalStrength: 0.65
+    - _INCASnowRoughnessOffset: 0
     - _INCASnowSize: 4
     - _INCASuniNormalStrength: 0.8
     - _INCASuniSize: 3

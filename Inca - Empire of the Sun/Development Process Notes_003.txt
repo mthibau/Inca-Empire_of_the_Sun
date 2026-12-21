@@ -1,0 +1,52 @@
+INCA — Empire of the Sun
+Perfil PBR aprovado de Cusco — 2026-12-22
+
+Base estável escolhida pelo desenvolvedor:
+INCA_Terrain_PBR_V6_Diagnostico_A.zip
+Shader interno: INCA/Terrain PBR V3 (variante V6 Diagnóstico A).
+Manter esta versão. Não adotar V6B Roughness nem acrescentar todos os
+mapas de roughness ao shader universal. Futuras variantes de cidade
+devem ser especializadas conforme seus biomas e materiais efetivamente
+utilizados, preservando a base estável.
+
+Proporções aprovadas (pesos percentuais; somam 100 por bioma):
+Material               Quechua  Suni  Puna
+Leafy Grass                 45    10     0
+Sparse Grass                30    30    20
+Aerial Rocks 02              5    20     0
+Rocky Terrain 02             5    15    15
+Dry Ground 01               10     5    10
+Dry Ground Rocks             5    20    30
+Rocks Ground 01              0     0    25
+Total                      100   100   100
+
+Parâmetros adicionais observados na captura de aprovação:
+Secondary Texture Scale = 1.63
+Material Variation Size (m) = 14
+Material Variation Amount = 0.75
+Material Variation Warp = 2.5
+PBR Luminance Detail = 0.65
+Distribution Preview = Off
+
+Parâmetros exibidos em captura anterior aprovada (não reconfirmados
+na captura atual):
+PBR Color Influence = 0.9
+Micro Detail Strength = 1
+PBR Normal Strength = 1
+Gaea Normal Strength = 0.7
+AO Strength = 0.8
+Detail Fade Distance (m) = 400
+Biome Blend Width (m) = 30
+Biome Edge Variation (m) = 10
+Biome Variation Size (m) = 85
+Map Origin XZ = (0, 0)
+Map Size XZ = (6000, 6000)
+Mask Flip X/Z = 0/0 (máscaras já orientadas manualmente).
+
+Ambiente: Unity 6.6 (6000.6.12f1), URP 17.6.0, DX12.
+Cusco: quatro blocos de 3000 x 3000 m.
+Emendas: desenvolvedor informou que Terrain Settings > Reconnect
+resolveu as linhas entre blocos; preservar as conexões.
+Estas proporções substituem as sugestões anteriores para Quechua,
+Suni e Puna. Usá-las como referência para os mesmos biomas em
+outras cidades, com ajuste local apenas se necessário.
