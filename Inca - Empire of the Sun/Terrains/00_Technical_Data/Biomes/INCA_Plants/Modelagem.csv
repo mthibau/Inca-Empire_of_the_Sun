@@ -1,0 +1,39 @@
+﻿Grupo;Referência;Arquivo;Modelagem
+CHALA;Algarrobo;Individuais/1_CHALA_1_Algarrobo.png;Tronco torcido e copa horizontal. Use planos de folhagem descontínuos.
+CHALA;Tillandsias;Individuais/1_CHALA_2_Tillandsias.png;Rosetas de folhas curvas em grupos sobre areia.
+CHALA;Grama-salgada;Individuais/1_CHALA_3_Grama-salgada.png;Faixas baixas com estolões horizontais e tufos espaçados.
+CHALA;Totora;Individuais/1_CHALA_4_Totora.png;Hastes verticais agrupadas. Posicione a origem abaixo da lâmina de água.
+YUNGA;Cactos colunares;Individuais/2_YUNGA_1_Cactos_colunares.png;Varie a altura dos braços. Passe as nervuras e espinhos finos para o normal map.
+YUNGA;Tara;Individuais/2_YUNGA_2_Tara.png;Galhos abertos e planos de folíolos. Separe as vagens para o LOD próximo.
+YUNGA;Molle;Individuais/2_YUNGA_3_Molle.png;Reutilize o molle de Quéchua com copa mais aberta.
+QUÉCHUA;Amieiro-andino;Individuais/3_QUECHUA_1_Amieiro-andino.png;Tronco ereto, copa oval e bordas irregulares para margens.
+QUÉCHUA;Chilca;Individuais/3_QUECHUA_2_Chilca.png;Arbusto denso com ramos desde a base e flores claras em planos.
+QUÉCHUA;Molle;Individuais/3_QUECHUA_3_Molle.png;Modele os ramos pendentes. Separe os cachos de frutos da folhagem.
+QUÉCHUA;Cantuta;Individuais/3_QUECHUA_4_Cantuta.png;Flores tubulares voltadas para baixo. Preserve o vermelho na silhueta.
+SUNI;Queuña;Individuais/4_SUNI_1_Queuna.png;Dê prioridade ao tronco retorcido. Casca em lâminas no material PBR.
+SUNI;Chachacomo;Individuais/4_SUNI_2_Chachacomo.png;Copa compacta e pequenas folhas em grupos arredondados.
+SUNI;Baccharis;Individuais/4_SUNI_3_Baccharis.png;Forma baixa e irregular, com vazios entre os ramos.
+SUNI;Festucas;Individuais/4_SUNI_4_Festucas.png;Faça um tufo de lâminas estreitas em leque. Reutilize na Puna.
+PUNA;Ichu;Individuais/5_PUNA_1_Ichu.png;Tufos dourados em arcos com hastes altas e espigas leves.
+PUNA;Festucas;Individuais/5_PUNA_2_Festucas.png;Reutilize a festuca do Suni em grupos de densidade variável.
+PUNA;Tola;Individuais/5_PUNA_3_Tola.png;Base lenhosa cinzenta com pequenos pontos amarelos.
+PUNA;Distichia muscoides;Individuais/5_PUNA_4_Distichia_muscoides.png;Volumes convexos baixos em mosaico junto à água. Folhas no normal map.
+JANCA;Líquens;Individuais/6_JANCA_1_Liquens.png;Use uma máscara de manchas na pedra. Dispense mesh isolada.
+JANCA;Musgos;Individuais/6_JANCA_2_Musgos.png;Aplique material nas fendas úmidas. Use pequenos volumes só em primeiro plano.
+JANCA;Xenophyllum;Individuais/6_JANCA_3_Xenophyllum.png;Pequenas almofadas entre pedras, flores no LOD próximo.
+RUPA RUPA;Tornillo;Individuais/7_RUPA_RUPA_1_Tornillo.png;Tronco alto de copa elevada. Modele a estrutura dos ramos principais.
+RUPA RUPA;Balsa;Individuais/7_RUPA_RUPA_2_Balsa.png;Folhas grandes em planos curvos com nervura central.
+RUPA RUPA;Samambaia arborescente;Individuais/7_RUPA_RUPA_3_Samambaia_arborescente.png;Frondes radiais arqueadas em planos recortados e tronco fibroso.
+RUPA RUPA;Helicônia;Individuais/7_RUPA_RUPA_4_Heliconia.png;Lâminas largas e brácteas vermelhas separadas.
+RUPA RUPA;Bromélia;Individuais/7_RUPA_RUPA_5_Bromelia.png;Roseta com pivô na base para fixar em galhos e rochas.
+RUPA RUPA;Musgos;Individuais/7_RUPA_RUPA_6_Musgos.png;Máscara de umidade e pequenas franjas pendentes nos paredões.
+OMAGUA;Aguaje;Individuais/8_OMAGUA_1_Aguaje.png;Folhas em leque, tronco robusto e cachos separados.
+OMAGUA;Huasaí;Individuais/8_OMAGUA_2_Huasai.png;Tronco único esguio, folhas pinadas e cachos removíveis.
+OMAGUA;Lupuna;Individuais/8_OMAGUA_3_Lupuna.png;Modele as raízes tabulares como parte da silhueta do tronco.
+OMAGUA;Embaúba;Individuais/8_OMAGUA_4_Embauba.png;Copas abertas e folhas palmadas em conjuntos terminais.
+CULTIVOS;Milho;Individuais/9_CULTIVOS_1_Milho.png;Separe espigas e pendão da haste para representar maturação.
+CULTIVOS;Batata;Individuais/9_CULTIVOS_2_Batata.png;No campo use a folhagem. Reserve tubérculos para a colheita.
+CULTIVOS;Quinoa;Individuais/9_CULTIVOS_3_Quinoa.png;Destaque a panícula colorida para leitura à distância.
+CULTIVOS;Mandioca;Individuais/9_CULTIVOS_4_Mandioca.png;Folhas palmadas. Mostre as raízes somente na colheita.
+CULTIVOS;Cacau;Individuais/9_CULTIVOS_5_Cacau.png;Distribua os frutos diretamente no tronco e nos galhos grossos.
+CULTIVOS;Huasaí;Individuais/9_CULTIVOS_6_Huasai.png;Reaproveite a palmeira de Omagua e alterne os cachos por estágio.

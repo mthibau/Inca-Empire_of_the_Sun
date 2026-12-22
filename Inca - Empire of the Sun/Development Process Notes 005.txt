@@ -1,0 +1,137 @@
+AIs para viabilizar:
+https://chatgpt.com/share/6b059a9a-2a68-83e8-b8f1-56b7be728f96?ogimg=plain
+Ferramentas de AI		objetivo
+ChatGPT 		- Projeto e Conceitos
+ImageGen 		- ImageGen para imagens sem direitos autorais
+Meshy AI 		- Transformar imagens em Objetos 3D (.obj ou .FBX - recomendado para animacoes)
+Blender 		- Corrigir e toques manuais nos Objetos 3D.
+Unity 			- Importar os Objetos e programar
+Gaea 			- Geracao de Terrenos e Montanhas
+Codex ou Cursor 	- Assistencia na programacao
+GitHub			- Controle de Versoes
+
+Construcao de objetos modulares
+categoria 			numero
+residencias 			15
+edificios industriais 		25
+edificios administrativos 	10
+construcoes religiosas 		10
+Monumentos			12
+Pecas Modulares do Palacio	30
+Muros, Terracos e escadarias	25
+Vegetacao			20
+Personagens e animais		20
+Objetos decorativos		40
+
+total				207
+
+Armazens Simples(Qollqas); Armazens Estrategicos
+
+Estilo Grafico -> Fotorealismo Estilizado
+
+Construcao de cidades vertical em Montanhas
+Regioes Ecologicas 8
+Cidades Jogaveis 7
+
+lista das 7 principais = 1. Cusco; 2.Machu Picchu; 3.Ollantaytambo; 4.Tomebamba; 5.Huanuco Pampa;
+6.Vilcashuaman; 7.Chan Chan; 8.Antisuyu;
+
+Monumentos nas Cidades 8 + Monumentos fora das Cidades 4 = Total 12
+
+Monumento nas cidades: 1.Coricancha(Cusco); 2.Sacsayhuaman(Cusco); 3.Complexo Real de Machu Picchu(Machu Picchu); 4.Templo do Sol de Ollantaytambo; 5.Pumapungo(Tomebamba); 6.Grande Complexo de Huánuco Pampa(Huánuco Pampa); 7.Ushnu de Vilcashuaman(Vilcashuaman); 8.Palacio de Nik An(Chan Chan);
+
+Monumentos Independentes: 9.Moray(Complexo Rural); 10.Tipon(Complexo Hidraulico); 11.Templo de Wiracocha em Raqchi(Complexo Religioso); 12.Qhapaq Nan(Complexo Logistico);
+
+Assentamentos Nao Jogaveis:
+
+1.Posto de Mineracao;
+2.Posto Pastoril;
+3.Posto Florestal;
+4.Posto Naval;
+5.Posto de Pedreiras;
+6.Tambos(Posto de Rota Logistica);
+
+Lista de Cidades: Quito, Riobamba, Hatun Canar, Tomebamba, Tumbes, Solana, Huancabamba, Chiquitoy, Cajamarca, Huánuco Pampa, Jauja, Pachacamac, Puka Tampu, Nazca, Paramonga, Incawasi, Chan Chan, Vilcas Huaman, Machu Picchu, Cusco, Tiahuanaco, Paria, Pica, Catarpe, Tupiza, Tilcara, La Paya, Pucara de Andgala, Chilecito, Ranchillos, Santiago, Talca
+
+Cidade Ficticia: Antisuyu
+
+Produtos Unicos 90
+
+Periodos Historicos 5
+1. 1425 - 1437 - 2.400 pessoas(max) Reino de Cusco: Residencia Real Modesta, Autoridades locais, recursos locais e administracao rudimentar;
+2. 1438 - 1470 - 24.800 pessoas(max) Legado de Pachacutec: Palacio Ampliado, Mais Administracao, Sacerdotes e comandantes militares;
+3. 1471 - 1492 - 86.500 pessoas(max) Expansao de Tupac Yupanqui: Representantes Provinciais, recursos exoticos, diversidade cultural;
+4. 1493 - 1527 - 182.000 pessoas(max) Apogeu do Tawantinsuyu Huayna Capac: Maxima Expressao Arquitetonica e de Desenvolvimento do Imperio;
+5. 1527 - 1532+ - 182.000 pessoas(max) Declinio: Doencas e Guerra Civil; Chegada dos Europeus na Zona Inca (apos 1532+ Survival City Builder);
+
+
+Classes Sociais 
+1.Nobreza Inca	(Elite mais alta); 		-> Generais(Militar), Oficiais(Administracao)*, Diplomatas(Envoy), 							   Escribas(Educacao)*; Engenheiros(Seguranca)*; Arquitetos(Construcao);
+2.Sacerdotes	(Elite mais baixa);		-> Sacerdotes(Religiao)*, Organizadores de Festival(Entretenimento)*; 							   Professores(Educacao)*;
+3.Guerreiros	(Escravos tipo Thrall);		-> Vigias(Seguranca)*; Soldados(Militar); Bombeiros(Seguranca)*; 							   Atletas(Entretenimento)*;
+4.Hatun Runa	(Trabalhadores normais);	-> Musicos(Entretenimento)*; Atores(Entretenimento)*; 									   Dancarinos(Entretenimento)*; Trabalhadores(Trabalho Local)***;
+5.Mitmaqkuna	(Escravos de Mita);		-> Mi'ta(Trabalho Global)***;
+
+Zonas de Cultivo
+1. Janca 	(Gelo e Minerais);
+2. Puna 	(Camelideos e Minerais);
+3. Suni 	(Batata e Quinoa);
+4. Quechua	(Milho e Vegetais);
+5. Yunga	(Coca e Frutas);
+6. Rupa Rupa 	(Cacau e Penas);
+7. Omagua 	(Selva Amazonica, Recursos Tropicais);
+8. Chala	(Costa do Pacifico, Peixe, Sal, Guano e Conchas);
+
+
+* 	Servicos a populacao 	- Educacao, Religiao, Administracao, Seguranca e Entretenimento;
+**	Produtos a populacao 	- Comidas, Bebidas, Roupas, Moveis, Luxo;
+***	Trabalho e Tempo	- Trabalho Local; Trabalho Global;
+
+Animais essenciais:
+Lhama, Alpaca, Vicunha, Guanaco, Cuy(Porquinho da India), Pato, Taruca, Viscacha, Arara, Flamingo, Condor, Papagaio
+
+Recursos 90**
+
+***Primarios
+Agricultura 16
+1. Milho(Maize); 2. Batata; 3.Quinoa; 4.Oca; 5.Ulluco; 6.Mandioca; 7.Feijao; 8.Abobora; 9.Amendoim; 10.Pimenta; 11.Coca(Cocaina); 12.Cacau; 13.Algodao; 14.Abacate; 15.Frutas Tropicais; 16.Hervas Medicinais;
+
+Pecuaria, Caca e Pesca 12
+Lhamas(Carne, Couro, La Simples, Transporte, Pets);
+Alpacas(Carne, Couro, La Fina, Transporte);
+Vicunha(Carne, Couro, La Fina);
+Guanaco(Carne, Couro, La Simples);
+Taruca(Carne, Couro);
+Viscacha(Carne, Pets);
+Cuys(Carne, Pets);
+Patos(Carne, Ovos, Penas Simples);
+Peixes(Carne);
+Mariscos(Carne, Conchas);
+Arara(Carne, Ovos, Penas Exoticas, Pets);
+Papagaio(Carne, Ovos, Penas Simples, Pets);
+Guano(Fertilizantes Marinhos);
+
+12->Carne, Couro, La Simples, La Fina, Transporte, Pets, Ovos, Penas Simples, Penas Exoticas, Conchas, Fetilizantes Marinhos;
+
+Minerais 14
+
+1.Ouro; 2.Prata; 3.Cobra; 4.Estanho; 5.Obsidiana; 6.Turquesa; 7.Pedras Verdes; 8.Quartzo; 9.Sal; 10.Cinabrio; 11.Hematita; 12.Crisocola; 13.Granito; 14.Andesito;
+
+Naturais e Comerciais 8
+1.Madeira; 2.Carvao; 3.Palha; 4.Argila; 5.Pedras; 6.Fibras Vegetais; 7.Conchas Spondylus; 8. Resinas Naturais; 
+
+***Secundarios
+Alimentos Processados 10
+
+Artesanato 10
+
+Luxo 5
+1. Joias de Ouro; 2.Joias de Prata; 3.Ceramica Simples; 4. Adornos de Penas; 5. Adornos de Conchas;
+
+***Terciarios
+Elite 8
+1. Ferramentas; 2.Armas; 3.Tecidos Comuns; 4.Tecidos Finos; 5.Roupas Comuns; 6.Roupas Finas; 7.Moveis Simples; 8.Ceramica Fina;
+
+***Quaternarios
+Elite 7
+1. Tecidos Qumpi; 2.Roupas Cerimoniais; 3.Estatuas; 4.Ornamentos; 5.Chocolate; 6.Idolos Religiosos; 7.Moveis Finos;

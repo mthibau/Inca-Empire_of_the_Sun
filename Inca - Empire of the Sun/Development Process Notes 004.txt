@@ -1,0 +1,206 @@
+INCA — EMPIRE OF THE SUN
+NOTAS DE DESENVOLVIMENTO 002   /   22 DE DEZEMBRO DE 2026
+Revisão de design e produção • Base 001 preservada em separado
+
+NOTA DE DESENVOLVIMENTO  /  O ano começa antes da colheita
+
+Em Cusco, a decisão mais importante antes da safra pode ser construir uma Pirwa. Uma grande área de milho emprega relativamente pouca gente, mas entrega de uma vez o alimento que deverá atravessar as estações. Se o estoque não couber, o rendimento no campo deixa de representar a segurança alimentar da cidade. A regra para o excedente ainda precisa de decisão.
+
+A moeda central é o trabalho. Uma população bem abastecida e com uma dieta variada gera mais unidades de trabalho. O jogador precisa distribuir essa capacidade entre a lavoura, a construção, as estradas e os serviços. A Mita abre novas frentes antes da chegada de moradores. Os Tambos mantêm os distritos conectados depois da ocupação.
+
+Meta para a próxima versão jogável de Cusco
+Concluir um ciclo de preparo, cultivo, colheita e consumo. Acompanhar consumo diário por residência, dias de cobertura por gênero, capacidade livre nas Pirwas, trabalho disponível e custo de cada conexão. Verificar a mesma área nas câmeras de cidade e de proximidade. São objetivos de desenvolvimento, sem alegação de implementação.
+
+01   /   ESCOPO
+
+City-builder de montanha com construção vertical, gestão da corte, mapa do império e dez cidades jogáveis. Abertura de uma primeira cidade revela seu suyu. Cada distrito tem um bioma, um administrador e uma imagem. A área autorizada pelo designer define onde construir, inclusive em paredões. A inclinação pode orientar a arte e a implantação de terraços. Não bloqueia a obra por si só.
+
+Cidades e biomas
+01 Cusco — Quéchua, Suni, Puna
+02 Machu Picchu — Quéchua e Rupa Rupa
+03 Ollantaytambo — Quéchua, Suni, Puna, Janca
+04 Tomebamba — Quéchua
+05 Huánuco Pampa — Quéchua, Suni, Puna
+06 Vilcashuamán — Quéchua e Suni
+07 Chan Chan — Chala
+08 Timpia — Yunga, Rupa Rupa e Omagua
+09 Chinkana — Suni e Puna
+10 Azapa — Chala e Yunga
+
+Timpia ocupa a entrada antes provisória de Antisuyu. A Yunga de Timpia usa a referência visual de Azapa. Em Machu Picchu, a faixa úmida é Rupa Rupa. A pintura técnica define as divisas.
+
+02   /   RESIDÊNCIAS E TRABALHO
+
+Panaka — nobreza e sacerdotes. Corte, comando, diplomacia, administração, religião e ensino.
+Kancha — Hatun Runa e trabalhadores comuns. Produção, construção e atividades locais.
+Awqa Wasi — militares. Defesa e vigilância.
+Wasi — trabalhadores da Mita. Força de trabalho imperial deslocável.
+A nomenclatura representa as classes do jogo. O Palácio Imperial integra os monumentos de Cusco e Machu Picchu.
+
+A população ativa de referência é de 13 a 60 anos. A população determina a base de trabalho. Condições de vida e dieta alteram a produção de trabalho por habitante. Coeficientes e limites ainda em balanceamento.
+Um residente comum pode mudar de residência, trabalhar e construir em qualquer distrito alcançável pela rede de ruas. A–B–C permite atuar em C a partir de A. A Mita pode atuar em distritos isolados em todo o império.
+
+03   /   INFRAESTRUTURA E ESTOQUES
+
+O acesso normal ao estoque global depende de um caminho válido até o Ushnu do centro urbano. Nos mapas com Ushnu monumental, basta alcançar esse distrito, inclusive no estado Natureza. O designer posiciona o Ushnu. O desenvolvimento do terreno revela a estrutura. Não há edifício de mercado.
+
+Cusco começa com Tambo. Na fundação de outra cidade, a Mita prepara o centro e pode construir o Tambo sem moradores. Obras isoladas da Mita precisam consumir recursos globais antes da abertura da via. Proposta técnica — reservar os insumos na ordem de obra e descontar apenas uma vez. A autorização pertence à obra e não libera consumo geral do distrito.
+
+Tambo integrado ao conector da estrada. Uma instalação por distrito que o recebe. Sem Tambo nas duas pontas, a conexão é inválida. Uma ponta equipada assume 100% da mão de obra. Com duas, dividir o custo de trabalho em partes iguais. O bônus é de 5% por Tambo conectado. Duas ligações com vizinhos equipados somam 10% no distrito central. Validar se o bônus acumulado também alcança vias com vizinho sem Tambo. A redução de materiais existe para via com as duas pontas equipadas, com taxa a definir. Sem teto próprio de trabalhadores ou insumos.
+Nível do Tambo             I     II     III     IV     V
+Conexões permitidas        1      3       5      7    10
+
+Pirwa recebe alimentos e bebidas estocáveis. Qollqa recebe materiais, ferramentas, produtos secos não alimentares e demais bens. A decisão de 18/12 prevalece sobre a versão anterior que atribuía indústria à Qollqa.
+Incamisana produz bens comuns. Acllahuasi produz bens de luxo. Os seis bens de tecidos, roupas e móveis mantêm variantes comuns e finas. Atribuições por produto no catálogo são sugestões de produção quando faltava oficina definida.
+Água e esgoto funcionam por acesso. Os demais recursos materiais são contáveis. O guano é fertilizante acumulável. Acesso a esgoto pode fornecer bônus de fertilidade no sistema do jogo.
+
+04   /   AGRICULTURA E CONSUMO
+
+Poucos trabalhadores, grande área agrícola, colheita concentrada em sua época e estação. Cultivo incompatível com o bioma fica bloqueado. Não há bônus de bioma ideal. Água, esgoto e guano influenciam a produtividade. Antes de plantar, exibir área, produção prevista, data de colheita e espaço exigido. Meses, rendimento por hectare e perdas permanecem em aberto.
+
+Cada cidadão consome uma unidade de cada gênero distinto disponível por dia. Um alimento já conta para sobrevivência. Uma bebida, uma proteína e um carboidrato formam a dieta neutra. Variedade excedente aumenta felicidade, libera níveis e amplia a capacidade de trabalho. Sobrevivência de um dia sem bebida e três sem comida. Definir prioridade de distribuição em escassez e o grupo nutricional dos processados.
+Com acesso à água e fonte, a residência recebe diariamente uma unidade de bebida por morador. Quatro moradores recebem quatro unidades. Se um sair, no dia seguinte recebem três. A cota se renova e não ocupa armazém. O excedente não vira estoque.
+Exemplo de planejamento — 100 habitantes durante 30 dias exigem 3.000 porções de carboidrato e 3.000 de proteína na dieta neutra. Com fonte funcional, as 3.000 porções de água vêm do acesso residencial. Reservar espaço adicional para variedades.
+
+05   /   RECURSOS E CONTAGEM
+
+A meta de 90 permanece um orçamento de design. A versão 001 previa 16 + 12 + 14 + 8 primários e 10 + 10 + 5 + 8 + 7 transformados. Sua linha de pecuária misturava animais, saídas e funções. Nesta revisão há 17 categorias agrícolas com o açaí. O total definitivo depende de como transporte, mascotes, pescado e mariscos serão contabilizados.
+
+Proposta para fechar 90 sem contar serviços como produtos
+17 cultivos + 11 saídas animais e marinhas + 14 minerais + 8 naturais + 40 produtos = 90.
+11 saídas propostas — carne, pescado, couro, lã simples, lã fina, ovos, penas simples, penas exóticas, conchas comuns, guano e animais de companhia. Transporte é função. Pescado reúne peixe e marisco comestível. Spondylus fica separado das conchas comuns. Se mascotes forem entidades individuais, rever esta conta.
+14 minerais — ouro, prata, cobre, estanho, obsidiana, turquesa, pedras verdes, quartzo, sal, cinábrio, hematita, crisocola, granito e andesito.
+8 naturais e comerciais — madeira, carvão, palha, argila, pedras, fibras vegetais, conchas Spondylus e resinas naturais.
+O catálogo abaixo preserva os níveis da 001 como classificação de origem. A cerâmica simples permaneceu no grupo original para rastreabilidade. Recomenda-se produzi-la na Incamisana. Chocolate é bebida de luxo. Milho e quinoa no campo e seus derivados na oficina ocupam registros distintos.
+
+06   /   CIDADES, MONUMENTOS E PROGRESSÃO
+
+Referências urbanas — Coricancha e Sacsayhuamán em Cusco, Complexo Real de Machu Picchu, Templos do Sol e da Lua de Ollantaytambo, Pumapungo em Tomebamba, Grande Complexo de Huánuco Pampa, Ushnu de Vilcashuamán e Palácio de Nik An em Chan Chan. Chinkana inclui a Rocha Titikala. Timpia não tem monumento exclusivo definido. Azapa permanece em aberto.
+Referências independentes — Moray, Tipón, Templo de Wiracocha em Raqchi e Qhapaq Ñan. O último corresponde à estrada máxima. Revisar o orçamento antigo de 12 monumentos antes de contar separadamente conjuntos, palácios e rotas.
+Postos externos — mineração, pastoreio, floresta, navegação e pedreiras. Tambos integram as conexões.
+Outros edifícios — Kallanka, Yachay Wasi, Hampi Wasi, Chullpa, Pucará, santuários, Peskay Wasi, fonte, latrina e reservatório. Grandes templos integram monumentos. Canal é referência visual.
+
+Períodos e tetos herdados para balanceamento
+1425–1437    2.400   Reino de Cusco e corte inicial
+1438–1470   24.800   Legado de Pachacútec e ampliação da corte
+1471–1492   86.500   Expansão de Túpac Yupanqui e províncias
+1493–1527  182.000   Apogeu de Huayna Cápac
+1527–1532+ 182.000   Doenças, guerra civil, chegada europeia e sobrevivência
+O ano de transição de 1527 precisa de um único gatilho. São marcos de campanha.
+
+07   /   PRODUÇÃO VISUAL
+
+Fotorrealismo. Gaea para relevo e cor geral. Para Cusco, quatro quadrantes de 3.000 m com cor de 4.096² e heightmap R16 de 4.097² com bordas compartilhadas. Blender para modelagem low poly, UV, pivôs e identificação de faces. FBX para Unity 6 URP. Materiais PBR compartilhados do Poly Haven. GitHub para versões.
+O shader INCA/Terrain PBR V1 combina a cor do Gaea e uma camada de detalhe. Padrões do arquivo — 5 m, força 0,65, normal 1, redução entre 75 e 150 m e metalicidade zero. Uma paleta por bioma ainda requer configuração de mistura. Manter a vegetação tridimensional separada do solo. As 38 referências da paleta vegetal anterior incluem repetições e a primeira seleção de cultivos.
+A previsão original de 207 peças é uma estimativa, não uma contagem de arquivos concluídos. As pranchas de 28 referências arquitetônicas incluem níveis e módulos. Revisar custos por família, variantes e níveis de detalhe.
+
+Previsão 001 — 15 residências, 25 industriais, 10 administrativos, 10 religiosos, 12 monumentos, 30 peças de palácio, 25 muros, terraços e escadarias, 20 peças vegetais, 20 personagens e animais, 40 objetos decorativos. Para a revisão, contar modelos únicos, variações e ícones separadamente. Peixes e mariscos são grupos. As referências de fauna já superam a previsão conjunta de personagens e animais.
+
+08   /   CATÁLOGO DE PRODUÇÃO
+Os códigos correspondem aos PNGs do pacote. Ilustrações conceituais sem escala comum. Os usos econômicos são regras do jogo. Biomas citados nos cultivos são referências confirmadas, com matriz completa por fechar. Para produtos, insumos e oficinas indicam propostas de produção. Os recipientes das imagens só identificam os produtos.
+
+CULTIVOS
+17 categorias e 18 imagens. Goiaba e aguaje dividem C15. Muña representa C16. Biomas citados são referências parciais.
+C01   Milho [Lista 001] — Quéchua • Espiga madura, palha e grãos. Base de humita e chicha propostas.
+C02   Batata [Lista 001] — Suni • Tubérculos sob a folhagem. Base proposta para chuño e tunta.
+C03   Quinoa [Lista 001] — Suni • Panículas densas. Diferenciar a cor da planta madura.
+C04   Oca [Lista 001] — Tubérculos alongados e folhas trifoliadas.
+C05   Ulluco [Lista 001] — Tubérculos lisos manchados e folhas arredondadas.
+C06   Mandioca [Lista 001] — Raízes longas em feixe e folhas palmadas.
+C07   Feijão [Lista 001] — Vagens e grãos. Fonte vegetal de proteína sugerida.
+C08   Abóbora [Lista 001] — Ramas rasteiras, folhas largas e fruto junto ao solo.
+C09   Amendoim [Lista 001] — Vagens subterrâneas. Mostrar a planta arrancada na colheita.
+C10   Pimenta (ají) [Lista 001] — Frutos pendentes em diferentes estágios de maturação.
+C11   Coca [Lista 001] — Yunga • Colheita de folhas. O recurso do jogo é a folha de coca.
+C12   Cacau [Lista 001] — Rupa Rupa e Omagua • Frutos no tronco. Matéria-prima do chocolate.
+C13   Algodão [Lista 001] — Capulhos brancos. Fibra para a cadeia têxtil.
+C14   Abacate [Lista 001] — Copa densa, frutos verdes e caroço grande.
+C15a   Frutas tropicais · goiaba [Exemplo proposto] — Goiabeira e fruto de polpa rosada. Variante visual de C15.
+C15b   Frutas tropicais · aguaje [Exemplo proposto] — Palmeira de folhas em leque e fruto escamoso. Variante visual de C15.
+C16   Ervas medicinais · muña [Exemplo proposto] — Ramos herbáceos para representar a categoria medicinal.
+C17   Açaí (huasaí) [Adição aprovada] — Omagua de Timpia • Palmeira de estipe solitário e cachos escuros.
+
+FAUNA DOS BIOMAS
+Um mamífero e uma ave por bioma. As funções econômicas seguem as notas de design.
+A01   Raposa-de-Sechura [Dupla aprovada] — Chala • Mamífero
+A02   Alcaravão-peruano [Dupla aprovada] — Chala • Ave
+A03   Guanaco [Dupla aprovada] — Yunga • Mamífero. Carne, couro e lã simples.
+A04   Beija-flor-do-norte [Dupla aprovada] — Yunga • Ave
+A05   Lhama [Dupla aprovada] — Quéchua • Mamífero. Carne, couro, lã simples, transporte e companhia.
+A06   Sabiá-chiguanco [Dupla aprovada] — Quéchua • Ave
+A07   Vizcacha-peruana [Dupla aprovada] — Suni • Mamífero. Carne e companhia.
+A08   Pica-pau-andino [Dupla aprovada] — Suni • Ave
+A09   Vicunha [Dupla aprovada] — Puna • Mamífero. Carne, couro e lã fina.
+A10   Ganso-andino (huallata) [Dupla aprovada] — Puna • Ave
+A11   Gato-andino [Dupla aprovada] — Janca • Mamífero
+A12   Condor-dos-Andes [Dupla aprovada] — Janca • Ave
+A13   Onça-pintada (jaguar) [Dupla aprovada] — Rupa Rupa • Mamífero
+A14   Galo-da-serra-andino [Dupla aprovada] — Rupa Rupa • Ave
+A15   Anta-amazônica [Dupla aprovada] — Omagua • Mamífero
+A16   Arara-canindé [Dupla aprovada] — Omagua • Ave. A categoria arara fornece carne, ovos, penas exóticas e companhia.
+
+FAUNA COMPLEMENTAR
+Criação, caça, pesca e referências adicionais. São registros separados da dupla que aparece livre em cada bioma.
+A17   Alpaca [Lista 001] — Carne, couro, lã fina e transporte.
+A18   Cuy (porquinho-da-índia) [Lista 001] — Carne e companhia.
+A19   Pato [Lista 001] — Carne, ovos e penas simples.
+A20   Taruca [Lista 001] — Carne e couro.
+A21   Flamingo [Lista 001] — Referência visual da 001. Função e localização em aberto.
+A22   Papagaio [Lista 001] — Carne, ovos, penas simples e companhia.
+A23   Peixes [Lista 001] — Pesca. Pescado para consumo ou conservação.
+A24   Mariscos [Lista 001] — Coleta. Parte comestível e conchas.
+
+ALIMENTOS E BEBIDAS
+Dez propostas para preencher as vagas de processados.
+P01   Chuño [Produto proposto] — Batata • Tubérculos secos escuros • Incamisana → Pirwa
+P02   Tunta [Produto proposto] — Batata • Tubérculos secos claros • Incamisana → Pirwa
+P03   Charqui [Produto proposto] — Carne • Tiras secas atadas • Incamisana → Pirwa
+P04   Peixe salgado [Produto proposto] — Pescado e sal • Peixe aberto • Incamisana → Pirwa
+P05   Milho torrado [Produto proposto] — Milho • Grãos dourados • Incamisana → Pirwa
+P06   Farinha de quinoa [Produto proposto] — Quinoa • Farinha clara • Incamisana → Pirwa
+P07   Humita [Produto proposto] — Milho • Massa envolta em palha • Incamisana → Pirwa
+P08   Pasta de pimenta [Produto proposto] — Pimenta • Pasta vermelha no pilão • Incamisana → Pirwa
+P09   Chicha de milho [Produto proposto] — Milho e acesso à água • Bebida • Incamisana → Pirwa
+P10   Bebida de açaí [Produto proposto] — Açaí e acesso à água • Bebida • Incamisana → Pirwa
+
+ARTESANATO
+Dez propostas para preencher as vagas de artesanato.
+P11   Corda de fibras [Produto proposto] — Fibras vegetais • Rolo torcido • Incamisana → Qollqa
+P12   Cesto [Produto proposto] — Fibras vegetais • Trama aberta • Incamisana → Qollqa
+P13   Esteira [Produto proposto] — Palha • Trama plana enrolada • Incamisana → Qollqa
+P14   Sandálias [Produto proposto] — Couro • Tiras e sola • Incamisana → Qollqa
+P15   Bolsa de couro [Produto proposto] — Couro • Aba e alça • Incamisana → Qollqa
+P16   Chuspa [Produto proposto] — Tecido comum • Pequena bolsa tecida • Incamisana → Qollqa
+P17   Fuso de fiar [Produto proposto] — Madeira e argila • Haste com disco • Incamisana → Qollqa
+P18   Caixa de madeira [Produto proposto] — Madeira • Tampa ajustada • Incamisana → Qollqa
+P19   Balsa de totora [Produto proposto] — Fibras vegetais • Feixes amarrados • Incamisana → Qollqa
+P20   Tochas [Produto proposto] — Madeira e resina • Feixe com cabeças escuras • Incamisana → Qollqa
+
+LUXO
+Cinco itens da lista original. A cerâmica simples continua neste grupo para preservar a classificação da 001.
+P21   Joias de ouro [Lista 001] — Ouro • Par de discos • Acllahuasi → Qollqa
+P22   Joias de prata [Lista 001] — Prata • Alfinete de manto • Acllahuasi → Qollqa
+P23   Cerâmica simples [Lista 001] — Argila • Pote sem pintura • Incamisana → Qollqa
+P24   Adornos de penas [Lista 001] — Penas exóticas e fibras • Leque colorido • Acllahuasi → Qollqa
+P25   Adornos de conchas [Lista 001] — Spondylus e fibras • Colar • Acllahuasi → Qollqa
+
+BENS TERCIÁRIOS
+Oito itens da lista original. Tecidos, roupas e móveis têm versões comuns e finas.
+P26   Ferramentas [Lista 001] — Pedra e madeira • Utensílios de trabalho • Incamisana → Qollqa
+P27   Armas [Lista 001] — Madeira e pedra • Equipamento militar • Incamisana → Qollqa
+P28   Tecidos comuns [Lista 001] — Algodão ou lã simples • Trama utilitária • Incamisana → Qollqa
+P29   Tecidos finos [Lista 001] — Lã fina • Faixas decorativas • Acllahuasi → Qollqa
+P30   Roupas comuns [Lista 001] — Tecidos comuns • Túnica de uso diário • Incamisana → Qollqa
+P31   Roupas finas [Lista 001] — Tecidos finos • Túnica ornamentada • Acllahuasi → Qollqa
+P32   Móveis simples [Lista 001] — Madeira • Assento baixo • Incamisana → Qollqa
+P33   Cerâmica fina [Lista 001] — Argila e pigmentos minerais • Vaso decorado • Acllahuasi → Qollqa
+
+BENS QUATERNÁRIOS
+Sete itens da lista original. O chocolate entra como bebida de luxo.
+P34   Tecidos Qumpi [Lista 001] — Lã fina e pigmentos minerais • Painéis geométricos • Acllahuasi → Qollqa
+P35   Roupas cerimoniais [Lista 001] — Qumpi • Túnica quadriculada • Acllahuasi → Qollqa
+P36   Estátuas [Lista 001] — Andesito • Figura esculpida • Acllahuasi → Qollqa
+P37   Ornamentos [Lista 001] — Ouro • Disco solar • Acllahuasi → Qollqa
+P38   Chocolate [Lista 001] — Cacau e acesso à água • Bebida de luxo • Acllahuasi → Pirwa
+P39   Ídolos religiosos [Lista 001] — Ouro • Figura ritual • Acllahuasi → Qollqa
+P40   Móveis finos [Lista 001] — Madeira e tecido fino • Assento decorado • Acllahuasi → Qollqa
