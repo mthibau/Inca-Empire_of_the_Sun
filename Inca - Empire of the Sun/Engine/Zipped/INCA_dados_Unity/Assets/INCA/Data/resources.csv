@@ -1,0 +1,91 @@
+id;nome;categoria;nivel;estoque;biomas;status;icone
+C01;Milho;Cultivo;Primario;Pirwa;Quechua;Lista 001;C01
+C02;Batata;Cultivo;Primario;Pirwa;Suni;Lista 001;C02
+C03;Quinoa;Cultivo;Primario;Pirwa;Suni;Lista 001;C03
+C04;Oca;Cultivo;Primario;Pirwa;;Lista 001;C04
+C05;Ulluco;Cultivo;Primario;Pirwa;;Lista 001;C05
+C06;Mandioca;Cultivo;Primario;Pirwa;;Lista 001;C06
+C07;Feijão;Cultivo;Primario;Pirwa;;Lista 001;C07
+C08;Abóbora;Cultivo;Primario;Pirwa;;Lista 001;C08
+C09;Amendoim;Cultivo;Primario;Pirwa;;Lista 001;C09
+C10;Pimenta (ají);Cultivo;Primario;Pirwa;;Lista 001;C10
+C11;Coca;Cultivo;Primario;Qollqa;Yunga;Lista 001;C11
+C12;Cacau;Cultivo;Primario;Pirwa;RupaRupa|Omagua;Lista 001;C12
+C13;Algodão;Cultivo;Primario;Qollqa;;Lista 001;C13
+C14;Abacate;Cultivo;Primario;Pirwa;;Lista 001;C14
+C15;Frutas tropicais;Cultivo;Primario;Pirwa;;Exemplo proposto;C15a
+C16;Ervas medicinais · muña;Cultivo;Primario;Qollqa;;Exemplo proposto;C16
+C17;Açaí (huasaí);Cultivo;Primario;Pirwa;Omagua;Adição aprovada;C17
+S01;Carne;SaidaAnimal;Primario;Pirwa;;Proposta;
+S02;Pescado;SaidaAnimal;Primario;Pirwa;;Proposta;
+S03;Couro;SaidaAnimal;Primario;Qollqa;;Proposta;
+S04;Lã simples;SaidaAnimal;Primario;Qollqa;;Proposta;
+S05;Lã fina;SaidaAnimal;Primario;Qollqa;;Proposta;
+S06;Ovos;SaidaAnimal;Primario;Pirwa;;Proposta;
+S07;Penas simples;SaidaAnimal;Primario;Qollqa;;Proposta;
+S08;Penas exóticas;SaidaAnimal;Primario;Qollqa;;Proposta;
+S09;Conchas comuns;SaidaAnimal;Primario;Qollqa;;Proposta;
+S10;Guano;SaidaAnimal;Primario;Qollqa;;Proposta;
+S11;Animais de companhia;SaidaAnimal;Primario;Nenhum;;Proposta;
+M01;Ouro;Mineral;Primario;Qollqa;;Notas 002;
+M02;Prata;Mineral;Primario;Qollqa;;Notas 002;
+M03;Cobre;Mineral;Primario;Qollqa;;Notas 002;
+M04;Estanho;Mineral;Primario;Qollqa;;Notas 002;
+M05;Obsidiana;Mineral;Primario;Qollqa;;Notas 002;
+M06;Turquesa;Mineral;Primario;Qollqa;;Notas 002;
+M07;Pedras verdes;Mineral;Primario;Qollqa;;Notas 002;
+M08;Quartzo;Mineral;Primario;Qollqa;;Notas 002;
+M09;Sal;Mineral;Primario;Qollqa;;Notas 002;
+M10;Cinábrio;Mineral;Primario;Qollqa;;Notas 002;
+M11;Hematita;Mineral;Primario;Qollqa;;Notas 002;
+M12;Crisocola;Mineral;Primario;Qollqa;;Notas 002;
+M13;Granito;Mineral;Primario;Qollqa;;Notas 002;
+M14;Andesito;Mineral;Primario;Qollqa;;Notas 002;
+N01;Madeira;Natural;Primario;Qollqa;;Notas 002;
+N02;Carvão;Natural;Primario;Qollqa;;Notas 002;
+N03;Palha;Natural;Primario;Qollqa;;Notas 002;
+N04;Argila;Natural;Primario;Qollqa;;Notas 002;
+N05;Pedras;Natural;Primario;Qollqa;;Notas 002;
+N06;Fibras vegetais;Natural;Primario;Qollqa;;Notas 002;
+N07;Conchas Spondylus;Natural;Primario;Qollqa;;Notas 002;
+N08;Resinas naturais;Natural;Primario;Qollqa;;Notas 002;
+P01;Chuño;AlimentoBebida;Secundario;Pirwa;;Produto proposto;P01
+P02;Tunta;AlimentoBebida;Secundario;Pirwa;;Produto proposto;P02
+P03;Charqui;AlimentoBebida;Secundario;Pirwa;;Produto proposto;P03
+P04;Peixe salgado;AlimentoBebida;Secundario;Pirwa;;Produto proposto;P04
+P05;Milho torrado;AlimentoBebida;Secundario;Pirwa;;Produto proposto;P05
+P06;Farinha de quinoa;AlimentoBebida;Secundario;Pirwa;;Produto proposto;P06
+P07;Humita;AlimentoBebida;Secundario;Pirwa;;Produto proposto;P07
+P08;Pasta de pimenta;AlimentoBebida;Secundario;Pirwa;;Produto proposto;P08
+P09;Chicha de milho;AlimentoBebida;Secundario;Pirwa;;Produto proposto;P09
+P10;Bebida de açaí;AlimentoBebida;Secundario;Pirwa;;Produto proposto;P10
+P11;Corda de fibras;Artesanato;Secundario;Qollqa;;Produto proposto;P11
+P12;Cesto;Artesanato;Secundario;Qollqa;;Produto proposto;P12
+P13;Esteira;Artesanato;Secundario;Qollqa;;Produto proposto;P13
+P14;Sandálias;Artesanato;Secundario;Qollqa;;Produto proposto;P14
+P15;Bolsa de couro;Artesanato;Secundario;Qollqa;;Produto proposto;P15
+P16;Chuspa;Artesanato;Secundario;Qollqa;;Produto proposto;P16
+P17;Fuso de fiar;Artesanato;Secundario;Qollqa;;Produto proposto;P17
+P18;Caixa de madeira;Artesanato;Secundario;Qollqa;;Produto proposto;P18
+P19;Balsa de totora;Artesanato;Secundario;Qollqa;;Produto proposto;P19
+P20;Tochas;Artesanato;Secundario;Qollqa;;Produto proposto;P20
+P21;Joias de ouro;Bem;Luxo;Qollqa;;Lista 001;P21
+P22;Joias de prata;Bem;Luxo;Qollqa;;Lista 001;P22
+P23;Cerâmica simples;Bem;Luxo;Qollqa;;Lista 001;P23
+P24;Adornos de penas;Bem;Luxo;Qollqa;;Lista 001;P24
+P25;Adornos de conchas;Bem;Luxo;Qollqa;;Lista 001;P25
+P26;Ferramentas;Bem;Terciario;Qollqa;;Lista 001;P26
+P27;Armas;Bem;Terciario;Qollqa;;Lista 001;P27
+P28;Tecidos comuns;Bem;Terciario;Qollqa;;Lista 001;P28
+P29;Tecidos finos;Bem;Terciario;Qollqa;;Lista 001;P29
+P30;Roupas comuns;Bem;Terciario;Qollqa;;Lista 001;P30
+P31;Roupas finas;Bem;Terciario;Qollqa;;Lista 001;P31
+P32;Móveis simples;Bem;Terciario;Qollqa;;Lista 001;P32
+P33;Cerâmica fina;Bem;Terciario;Qollqa;;Lista 001;P33
+P34;Tecidos Qumpi;Bem;Quaternario;Qollqa;;Lista 001;P34
+P35;Roupas cerimoniais;Bem;Quaternario;Qollqa;;Lista 001;P35
+P36;Estátuas;Bem;Quaternario;Qollqa;;Lista 001;P36
+P37;Ornamentos;Bem;Quaternario;Qollqa;;Lista 001;P37
+P38;Chocolate;Bem;Quaternario;Pirwa;;Lista 001;P38
+P39;Ídolos religiosos;Bem;Quaternario;Qollqa;;Lista 001;P39
+P40;Móveis finos;Bem;Quaternario;Qollqa;;Lista 001;P40

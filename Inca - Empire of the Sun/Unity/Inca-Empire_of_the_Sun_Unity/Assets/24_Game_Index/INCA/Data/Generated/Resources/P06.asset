@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31c318288b070794895518c9171869be, type: 3}
+  m_Name: P06
+  m_EditorClassIdentifier: Assembly-CSharp::Inca.Data.ResourceDefinition
+  id: P06
+  displayName: Farinha de quinoa
+  category: 4
+  tier: 1
+  storage: 1
+  biomes: 
+  status: Produto proposto
+  icon: {fileID: 21300000, guid: 6314a430ab8e5da45b5791432c47a347, type: 3}

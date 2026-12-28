@@ -1,0 +1,25 @@
+id;nome;bioma;saidas;transporte;icone
+A01;Raposa-de-Sechura;Chala;;0;A01
+A02;Alcaravão-peruano;Chala;;0;A02
+A03;Guanaco;Yunga;S01|S03|S04;0;A03
+A04;Beija-flor-do-norte;Yunga;;0;A04
+A05;Lhama;Quechua;S01|S03|S04|S11;1;A05
+A06;Sabiá-chiguanco;Quechua;;0;A06
+A07;Vizcacha-peruana;Suni;S01|S11;0;A07
+A08;Pica-pau-andino;Suni;;0;A08
+A09;Vicunha;Puna;S01|S03|S05;0;A09
+A10;Ganso-andino (huallata);Puna;;0;A10
+A11;Gato-andino;Janca;;0;A11
+A12;Condor-dos-Andes;Janca;;0;A12
+A13;Onça-pintada (jaguar);RupaRupa;;0;A13
+A14;Galo-da-serra-andino;RupaRupa;;0;A14
+A15;Anta-amazônica;Omagua;;0;A15
+A16;Arara-canindé;Omagua;S01|S06|S08|S11;0;A16
+A17;Alpaca;;S01|S03|S05;1;A17
+A18;Cuy (porquinho-da-índia);;S01|S11;0;A18
+A19;Pato;;S01|S06|S07;0;A19
+A20;Taruca;;S01|S03;0;A20
+A21;Flamingo;;;0;A21
+A22;Papagaio;;S01|S06|S07|S11;0;A22
+A23;Peixes;;S02;0;A23
+A24;Mariscos;;S02|S09;0;A24

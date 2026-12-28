@@ -1,0 +1,24 @@
+INCA - estrutura de dados (não testada no Unity)
+
+Instalação
+1. Faça um commit no GitHub antes.
+2. Copie a pasta Assets/INCA para dentro da pasta Assets do projeto.
+3. Espere compilar e use o menu INCA > Importar dados.
+
+Regras
+- Os CSV em Data são a fonte oficial. Reimportar sobrescreve edições feitas no Inspector.
+- Não mude um ID depois de usado.
+- Data/Generated é criada pelo importador.
+
+Conteúdo
+- 90 recursos: C (17 cultivos), S (11 saídas animais), M (14 minerais), N (8 naturais), P (40 produtos).
+- 24 registros de fauna (A01-A24) e 40 receitas.
+
+A confirmar
+- IDs S, M e N são novos; a divisão em 11 saídas animais ainda é proposta nas notas.
+- Todas as quantidades de receita valem 1 (provisório).
+- Pigmentos minerais = cinábrio, hematita ou crisocola (sugestão).
+- Estoque dos cultivos: coca, algodão e ervas na Qollqa, demais na Pirwa (interpretação).
+- Saídas de alguns animais (vicunha, guanaco, taruca, patos etc.) seguem as notas; animais sem uso definido ficam vazios.
+- Cultivos sem bioma confirmado ficam vazios.
+- C15 usa o ícone da goiaba; recursos S, M e N não têm ícone.

@@ -33,9 +33,9 @@ public class Inca_TerrainSculptor : EditorWindow
         foreach(var t in tiles) foreach(bool p in new[]{false,true}) {
             var copy = Instantiate(t.terrainData); copy.name=t.name; AssetDatabase.CreateAsset(copy,Path(t,p));
         }
-        AssetDatabase.SaveAssets(); Show(false);
+        AssetDatabase.SaveAssets(); ShowTerrain(false);
     }
-    void Show(bool prepared)
+    void ShowTerrain(bool prepared)
     {
         if(!Ready) return;
         Undo.IncrementCurrentGroup(); int group=Undo.GetCurrentGroup(); Undo.SetCurrentGroupName("INCA Terrain State");
@@ -53,8 +53,8 @@ public class Inca_TerrainSculptor : EditorWindow
         EditorGUILayout.LabelField("Cusco tiles",Tiles.Length.ToString());
         if(!Ready){if(GUILayout.Button("Initialize Terrain States")) Initialize(); return;}
         EditorGUILayout.LabelField("Editor preview",Prepared?"Prepared (all)":Tiles.All(t=>t.terrainData==State(t,false))?"Natural (all)":"Mixed / original");
-        if(GUILayout.Button("Show Natural Terrain")) Show(false);
-        if(GUILayout.Button("Show Prepared Terrain")) Show(true);
+        if(GUILayout.Button("Show Natural Terrain")) ShowTerrain(false);
+        if(GUILayout.Button("Show Prepared Terrain")) ShowTerrain(true);
         if(GUILayout.Button("Save Prepared Terrain")){AssetDatabase.SaveAssets(); Debug.Log("INCA: terrain assets saved. Save scene with Ctrl+S.");}
         if(GUILayout.Button("Configure Playtest Terrain States")) ConfigurePlaytest();
         EditorGUILayout.Space();
@@ -101,7 +101,7 @@ public class Inca_TerrainSculptor : EditorWindow
     void ConfigurePlaytest()
     {
         if(!Ready)return;
-        var existing=Object.FindObjectsByType<Inca_TerrainStateController>(FindObjectsInactive.Include,FindObjectsSortMode.None);
+        var existing=Object.FindObjectsByType<Inca_TerrainStateController>(FindObjectsInactive.Include);
         if(existing.Length>1){Debug.LogError("INCA: more than one Terrain State Controller; keep just one.");return;}
         var entries=Tiles.Select(t=>new Inca_TerrainStateController.Tile{
             terrain=t,natural=State(t,false),prepared=State(t,true)
@@ -231,7 +231,7 @@ public class Inca_TerrainSculptor : EditorWindow
         Rect bounds=Inca_TerrainRegion.Bounds(district.vertices);
         if(Tiles.Any(t=>State(t,false).heightmapResolution!=State(t,true).heightmapResolution || State(t,false).size!=State(t,true).size))
         {Debug.LogError("INCA: state dimensions mismatch.");return;}
-        var neighbors=Object.FindObjectsByType<Inca_District>(FindObjectsSortMode.None)
+        var neighbors=Object.FindObjectsByType<Inca_District>()
             .Where(d=>d!=district && d.districtType!=Inca_DistrictType.Nature &&
                 Inca_TerrainRegion.Touches(Inca_TerrainRegion.Bounds(d.vertices),bounds)).ToArray();
         Undo.IncrementCurrentGroup();int group=Undo.GetCurrentGroup();

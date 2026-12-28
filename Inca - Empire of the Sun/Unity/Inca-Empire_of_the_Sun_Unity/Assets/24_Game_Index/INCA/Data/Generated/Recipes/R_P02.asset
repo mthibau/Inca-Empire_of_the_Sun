@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5784e204eb210af4889340cb9c0b3f55, type: 3}
+  m_Name: R_P02
+  m_EditorClassIdentifier: Assembly-CSharp::Inca.Data.RecipeDefinition
+  output: {fileID: 11400000, guid: 4f42be2c545473445a56e1b137702c0b, type: 2}
+  outputAmount: 1
+  workshop: Incamisana
+  requiresWater: 0
+  inputs:
+  - options:
+    - {fileID: 11400000, guid: 1a29699d2d88ec241af18b6e76ef3bd8, type: 2}
+    amount: 1

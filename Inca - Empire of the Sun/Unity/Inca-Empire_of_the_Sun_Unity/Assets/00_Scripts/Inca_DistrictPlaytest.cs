@@ -44,7 +44,7 @@ public class Inca_DistrictPlaytest : MonoBehaviour
     private Material material;
     private string draft = "";
     private string status = "Clique no terreno para selecionar.";
-    private Rect Panel => new Rect(12, 12, Mathf.Min(340, Screen.width - 24), Mathf.Min(selected == null ? 80 : 510, Screen.height - 24));
+    private Rect Panel => new Rect(12, Screen.height * 0.08f, Mathf.Min(340, Screen.width - 24), Mathf.Min(selected == null ? 80 : 510, Screen.height - 24));
     private Vector2 panelScroll;
     private readonly Dictionary<Inca_District,string> names = new Dictionary<Inca_District,string>();
 
@@ -80,7 +80,7 @@ public class Inca_DistrictPlaytest : MonoBehaviour
         }
         if (float.IsPositiveInfinity(nearest)) { Select(null); return; }
         Inca_District found = null;
-        foreach (var d in FindObjectsByType<Inca_District>(FindObjectsSortMode.None))
+        foreach (var d in FindObjectsByType<Inca_District>())
         {
             if (d.districtType == Inca_DistrictType.Nature || !Inside(d.vertices, new Vector2(point.x, point.z))) continue;
             if (found != null) { Select(null); status = "Sobreposicao: corrija os distritos no Editor."; return; }

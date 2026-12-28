@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5784e204eb210af4889340cb9c0b3f55, type: 3}
+  m_Name: R_P33
+  m_EditorClassIdentifier: Assembly-CSharp::Inca.Data.RecipeDefinition
+  output: {fileID: 11400000, guid: e27de54be543b3649875047fddc1837d, type: 2}
+  outputAmount: 1
+  workshop: Acllahuasi
+  requiresWater: 0
+  inputs:
+  - options:
+    - {fileID: 11400000, guid: 8ecf5d3eb5d1f694c9adeca2f5f2d132, type: 2}
+    amount: 1
+  - options:
+    - {fileID: 11400000, guid: f9348f0b204711e45a88f8be4499edd1, type: 2}
+    - {fileID: 11400000, guid: 766aa436facbd9a4797665b08bc2c389, type: 2}
+    - {fileID: 11400000, guid: 13c9ce78cd526e248be6103661d7f97e, type: 2}
+    amount: 1

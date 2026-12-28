@@ -42,7 +42,7 @@ public sealed class Inca_TerrainStateController : MonoBehaviour
         }
 
         // Start with authored flags, never with the Editor's global preview state.
-        foreach (Inca_District d in FindObjectsByType<Inca_District>(FindObjectsSortMode.None))
+        foreach (Inca_District d in FindObjectsByType<Inca_District>())
         {
             if (!d.prepared || d.districtType == Inca_DistrictType.Nature) continue;
             if (!TrySetDistrictPrepared(d, true, out error))
